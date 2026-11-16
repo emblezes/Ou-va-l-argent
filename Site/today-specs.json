@@ -1,135 +1,21 @@
 {
   "actuShort": [
-    {
-      "slug": "ubs-dette-france-138-pib-2033",
-      "photo": "european central bank euro building",
-      "headline": "La France prélève plus que ses voisins mais dépense encore davantage.",
-      "reveal": "<big>138 %</big> du PIB : la dette que la France pourrait atteindre en 2033 selon UBS, sans nouvelles économies.",
-      "source": "UBS, repris par BFM Business, 12 septembre 2026",
-      "theme": "Dette",
-      "caption": "La dette publique française atteint déjà 117,5 % du PIB au premier trimestre 2026, un record. Selon UBS, elle pourrait grimper jusqu'à 138 % du PIB en 2033 si aucun effort budgétaire supplémentaire n'est engagé. Le paradoxe souligné par la banque : la France prélève déjà plus que tous ses voisins européens, mais dépense encore davantage qu'eux. #Dette #FinancesPubliques #France"
-    },
-    {
-      "slug": "oat-10-ans-record-2008",
-      "photo": "stock market interest rates graph",
-      "headline": "Le coût de la dette française s'envole avec la remontée des taux.",
-      "reveal": "<big>4,4 %</big> : le taux d'emprunt à 10 ans de la France a atteint son plus haut niveau depuis 2008.",
-      "source": "Agence France Trésor, 10 septembre 2026",
-      "theme": "Dette",
-      "caption": "Le taux des obligations d'État françaises à 10 ans (OAT) a grimpé à environ 4,4 % cette semaine, un niveau plus vu depuis la crise financière de 2008. L'écart avec le taux allemand (Bund) dépasse désormais 90 points de base, signe de la défiance des investisseurs. Chaque point de taux supplémentaire renchérit durablement le coût du refinancement de la dette française. #Dette #TauxDintérêt #FinancesPubliques"
-    },
-    {
-      "slug": "bce-part-dette-francaise-30-20",
-      "photo": "hedge fund trading floor screens",
-      "headline": "Les fonds spéculatifs prennent une place croissante dans la dette française.",
-      "reveal": "<big>de 30 % à 20 %</big> : la chute en 4 ans de la part de la BCE dans la détention de la dette française, au profit des hedge funds.",
-      "source": "Banque de France, repris par Le Monde, 12 septembre 2026",
-      "theme": "Dette",
-      "caption": "Selon la Banque de France, la part de la BCE dans la détention de la dette publique française est passée de 30 % à 20 % en quatre ans, et va continuer de baisser jusqu'en 2030. Cette place est progressivement occupée par des acteurs plus instables et opaques : les fonds spéculatifs. Une dépendance croissante aux marchés qui inquiète, alors que les taux d'emprunt flambent. #Dette #HedgeFunds #BanqueDeFrance"
-    },
-    {
-      "slug": "croissance-2026-revisee-0-5",
-      "photo": "french economy factory decline",
-      "headline": "Le gouvernement acte le décrochage de l'économie française.",
-      "reveal": "<big>0,5 %</big> : la prévision de croissance pour 2026, divisée par près de deux depuis avril, quand le déficit dépassera les 5 % du PIB.",
-      "source": "Ministère de l'Économie, Roland Lescure, 11 septembre 2026",
-      "theme": "Croissance",
-      "caption": "Troisième révision à la baisse de l'année : après 0,9 % en avril puis 0,7 % en juin, le gouvernement table désormais sur seulement 0,5 % de croissance pour 2026. L'inflation est elle revue à la hausse, à 2,1 %, et l'objectif d'un déficit contenu à 5 % du PIB est déjà abandonné. #Croissance #Déficit #Économie"
-    },
-    {
-      "slug": "budget-essence-137-euros-mensuel",
-      "photo": "gas station fuel pump car",
-      "headline": "Le plein pèse de plus en plus lourd dans le budget des automobilistes.",
-      "reveal": "<big>137 €</big> par mois : le budget essence moyen des automobilistes français, en hausse de 25 € depuis janvier.",
-      "source": "Roole Data, 5 septembre 2026",
-      "theme": "Fiscalité",
-      "caption": "Entre janvier et septembre 2026, le budget carburant mensuel des automobilistes essence est passé de 112 € à 137 €, sous l'effet de la remontée des prix à la pompe. C'est près de trois fois le coût mensuel d'une recharge électrique (46 €). Une facture qui ravive les tensions sur le pouvoir d'achat, taxes comprises. #Carburant #PouvoirDachat #Essence"
-    },
-    {
-      "slug": "retraites-meres-famille-majoration-2026",
-      "photo": "mother family portrait warm light",
-      "headline": "Les nouvelles retraitées mères de famille mieux traitées, les autres oubliées.",
-      "reveal": "<big>+50 %</big> en moyenne : la hausse de pension de base promise aux mères partant à la retraite depuis le 1er septembre 2026 — rien pour celles déjà retraitées.",
-      "source": "Loi de financement de la Sécurité sociale 2026, en vigueur depuis le 1er septembre 2026",
-      "theme": "Retraites",
-      "caption": "Depuis le 1er septembre 2026, les trimestres accordés pour enfants sont mieux pris en compte dans le calcul de la pension de base des mères de famille, avec une hausse moyenne annoncée de 50 %. Mais la mesure ne concerne que les nouvelles pensions liquidées à partir de cette date : aucune revalorisation n'est prévue pour les femmes déjà retraitées. #Retraites #Famille #SécuritéSociale"
-    },
-    {
-      "slug": "tarifs-fourriere-hausse-5-8",
-      "photo": "tow truck impound lot car",
-      "headline": "Les tarifs de fourrière augmentent pour la deuxième fois en deux ans.",
-      "reveal": "<big>+5,8 %</big> : la hausse des tarifs réglementés de fourrière actée le 3 septembre 2026, portant l'enlèvement à 135 €.",
-      "source": "Protocole FNA-Mobilians / ministères, 3 septembre 2026",
-      "theme": "Fiscalité",
-      "caption": "Le tarif maximal d'enlèvement d'un véhicule en fourrière passe de 127,65 € à 135 €, et celui de la garde journalière de 6,75 € à 7,15 €, soit une hausse de 5,8 %. C'est la deuxième revalorisation en deux ans, après celle de 2024 (+5,26 %) — une révision annuelle est même prévue à partir de 2027. #Fourrière #Automobilistes #Tarifs"
-    },
-    {
-      "slug": "lcl-fermeture-agences-2026",
-      "photo": "bank branch closed storefront",
-      "headline": "LCL referme le maillage de ses agences bancaires.",
-      "reveal": "<big>60 à 90</big> agences LCL vont fermer, sur un réseau de 1 400, après 250 fermetures en cinq ans.",
-      "source": "Moneyvox, 11 septembre 2026",
-      "theme": "Économie",
-      "caption": "La banque LCL, filiale du Crédit agricole, va fermer entre 60 et 90 agences supplémentaires, principalement en Île-de-France, Auvergne-Rhône-Alpes et sur le pourtour méditerranéen. Le réseau a déjà perdu 250 agences en cinq ans, dans la continuité d'un plan engagé en 2021 pour s'adapter à la baisse de fréquentation physique. #Banque #LCL #Agences"
-    },
-    {
-      "slug": "arnault-sort-top10-fortunes-2026",
-      "photo": "luxury fashion store paris",
-      "headline": "Bernard Arnault sort du top 10 des plus grandes fortunes mondiales.",
-      "reveal": "<big>143 Md$</big> : la fortune de Bernard Arnault, en baisse de 65 Md$ depuis janvier, le faisant sortir du top 10 mondial pour la première fois.",
-      "source": "Bloomberg Billionaires Index, 10 septembre 2026",
-      "theme": "International",
-      "caption": "Pour la première fois, le top 10 mondial des fortunes est intégralement composé d'Américains, emmenés par Elon Musk (918,8 Md$). Bernard Arnault, longtemps seul non-Américain à y figurer, a vu sa fortune fondre de 65 Md$ depuis janvier, tombant à 143 Md$ et sortant du classement. #Milliardaires #Bloomberg #LVMH"
-    },
-    {
-      "slug": "alstom-contrat-royaume-uni-1-2-milliard",
-      "photo": "electric train railway platform",
-      "headline": "Alstom décroche un contrat majeur pour les trains à batterie britanniques.",
-      "reveal": "<big>1,2 Md€</big> : le montant du contrat signé par Alstom avec TransPennine Express pour 29 trains à batterie au Royaume-Uni.",
-      "source": "Alstom / TransPennine Express, 11 septembre 2026",
-      "theme": "Économie",
-      "caption": "Alstom va fournir 29 trains électriques à batterie Adessia Stream au réseau britannique, pour un contrat de plus de 1,2 milliard d'euros incluant maintenance et infrastructure de recharge. L'accord doit générer 5 500 emplois dans la chaîne d'approvisionnement au Royaume-Uni, avec une production assurée à Derby. #Alstom #Industrie #Export"
-    }
+    {"slug":"smic-bas-salaires-cout-1-milliard-2026","photo":"french government ministry building paris","theme":"Dépense publique","headline":"Le gouvernement a chiffré la hausse du Smic et des bas salaires publics.","reveal":"<big>1 Md€</big> pour les finances publiques.","source":"Challenges / franceinfo · 15/11/2026","caption":"Revalorisation anticipée du Smic de 1,6 % au 1er décembre (1 502 € net) et mesures d'urgence pour les bas salaires des fonctionnaires : la facture dépasse « un peu » le milliard d'euros, selon le ministre des Comptes publics David Amiel. L'essentiel pèse sur la fonction publique. Le ministre du Travail promet d'ajuster les allègements de charges début 2027 pour limiter le coût du travail. #Smic #DépensePublique #FonctionPublique"},
+    {"slug":"ralentisseurs-hors-normes-5-7-milliards","photo":"speed bump road france","theme":"Collectivités","headline":"La quasi-totalité des 450 000 ralentisseurs de France serait hors normes.","reveal":"<big>5 à 7 Md€</big> pour les remettre aux normes.","source":"France 2 / franceinfo · 15/11/2026","caption":"Près de 450 000 dos-d'âne en France, dont 90 % ne respecteraient pas la hauteur réglementaire de 10 cm, selon les associations d'automobilistes. Les remettre aux normes coûterait entre 5 et 7 milliards d'euros aux collectivités. Faute de budget, une régularisation en bloc est envisagée. #Collectivités #DépensePublique #Routes"},
+    {"slug":"maileva-la-poste-cyberattaque-22-millions","photo":"cyber security hacker data","theme":"Entreprises","headline":"Maileva, filiale de La Poste, s'est fait voler des données personnelles.","reveal":"<big>22 millions</big> de personnes concernées.","source":"Le Figaro / Challenges · 15/11/2026","caption":"Cyberattaque mi-septembre chez Maileva, la plateforme de Docaposte (groupe La Poste) qui expédie bulletins de paie, factures et recommandés pour les entreprises : les coordonnées de 22 millions de personnes ont été dérobées, soit un tiers de la population. La Poste avait déjà été visée l'hiver dernier. #Cybersécurité #LaPoste #DonnéesPersonnelles"},
+    {"slug":"vulcan-echec-40-satellites-amazon-leo","photo":"rocket launch night","theme":"Espace","headline":"La fusée Vulcan a échoué à placer la constellation d'Amazon en orbite.","reveal":"<big>40</big> satellites Amazon Leo perdus.","source":"Le Monde / La Tribune · 16/11/2026","caption":"Le lanceur Vulcan d'United Launch Alliance (Boeing-Lockheed Martin) a subi une anomalie une dizaine de minutes après le décollage, pour son premier vol depuis neuf mois. Amazon perd 40 satellites de son réseau Internet concurrent de Starlink, et le Pentagone voit son accès à l'orbite fragilisé. #Espace #Amazon #Industrie"},
+    {"slug":"mais-grain-recolte-chute-50-pourcent-2026","photo":"corn field drought","theme":"Agriculture","headline":"La sécheresse et les canicules ont ravagé la récolte de maïs française.","reveal":"<big>−50 %</big> sur la récolte de maïs grain.","source":"Le Monde · 16/11/2026","caption":"La récolte de maïs grain a été divisée par deux cette année, et celle de maïs fourrage a chuté de plus de 30 %. Or une grande partie du bétail français en dépend. Une culture pilier du modèle agricole se retrouve en question face au climat. #Agriculture #Climat #Économie"},
+    {"slug":"epargne-salariale-17100-euros-moyenne-2026","photo":"office employees savings","theme":"Épargne","headline":"13,2 millions de Français ont une épargne salariale en entreprise.","reveal":"<big>17 100 €</big> détenus en moyenne.","source":"BFM Business · 16/11/2026","caption":"Intéressement, participation, plans d'épargne entreprise : plus de 13,2 millions de salariés en bénéficient en 2026, avec un montant moyen de 17 100 €. Alors que l'idée d'un déblocage anticipé revient pour soutenir le pouvoir d'achat, beaucoup y voient une fausse bonne idée pour l'épargne longue. #ÉpargneSalariale #Épargne #PouvoirDAchat"},
+    {"slug":"philippe-4-millions-logements-10-ans","photo":"housing construction crane","theme":"Logement","headline":"Édouard Philippe dévoile son plan logement pour 2027.","reveal":"<big>4 millions</big> de logements en dix ans.","source":"franceinfo / Le Parisien · 15/11/2026","caption":"« Le pire ennemi du pouvoir d'achat des Français aujourd'hui, c'est le logement », affirme le candidat Horizons, qui veut construire 4 millions de logements supplémentaires en dix ans grâce à des normes simplifiées et une fiscalité avantageuse. Objectif : faire baisser les prix et aider les jeunes à devenir propriétaires. #Logement #Présidentielle2027 #Immobilier"},
+    {"slug":"alimentation-7-francais-sur-10-changent-courses","photo":"supermarket shopping cart groceries","theme":"Pouvoir d'achat","headline":"Face à la hausse des prix, les Français changent leur assiette.","reveal":"<big>7 sur 10</big> ont modifié leur consommation.","source":"BFM Business · 16/11/2026","caption":"Selon une étude relayée par BFM Business, 7 Français sur 10 ont modifié leurs habitudes alimentaires face à la baisse du pouvoir d'achat. Viande et poisson frais reculent, les marques distributeurs gagnent du terrain. #PouvoirDAchat #Inflation #Consommation"},
+    {"slug":"vols-annules-etats-unis-18000-novembre-2026","photo":"airport departures board cancelled","theme":"International","headline":"Une panne de câbles vétustes a cloué le ciel américain au sol.","reveal":"<big>18 000</big> vols supprimés en deux jours.","source":"Le Monde / 20 Minutes · 15/11/2026","caption":"Plus de 18 000 vols ont été annulés vendredi et samedi aux États-Unis, puis près de 2 000 dimanche, après le remplacement raté d'anciennes lignes de communication en cuivre. Un rappel du coût du sous-investissement dans les infrastructures. #Infrastructures #ÉtatsUnis #Aérien"},
+    {"slug":"hospices-beaune-vente-14-millions-2026","photo":"burgundy vineyard wine barrels","theme":"Vin","headline":"La vente des Hospices de Beaune résiste à de maigres vendanges.","reveal":"<big>14 M€</big> récoltés, deux fois moins qu'en 2022.","source":"Le Monde · 16/11/2026","caption":"La célèbre vente aux enchères caritative a rapporté près de 14 millions d'euros dimanche, loin du record de 29 millions de 2022, mais un résultat jugé satisfaisant vu la chute des récoltes. #Vin #Bourgogne #Économie"}
   ],
   "graphics": [
-    {
-      "id": "renouvelables-charge-double-2025",
-      "type": "bars",
-      "title": "Le soutien aux renouvelables <em>repart</em> à la hausse.",
-      "metric": "Charge annuelle de soutien public à l'éolien et au solaire, Md€",
-      "source": "CRE / Cour des comptes, avril 2026",
-      "accent": "#ff9f43",
-      "unit": " Md€",
-      "bars": [
-        { "label": "2024", "value": 3.9 },
-        { "label": "2025", "value": 7.3, "hi": true }
-      ],
-      "caption": "Après des années où la flambée des prix de marché avait rendu les charges de soutien aux énergies renouvelables négatives, la facture pour les finances publiques a bondi de 3,9 Md€ en 2024 à 7,3 Md€ en 2025. Fin 2024, l'ensemble des contrats en cours représentait un engagement total de 87 Md€ pour l'État. #Énergie #Renouvelables #FinancesPubliques"
-    },
-    {
-      "id": "cir-efficacite-tpe-vs-grandes-entreprises",
-      "type": "bars",
-      "title": "Le crédit d'impôt recherche profite <em>mieux</em> aux petites entreprises.",
-      "metric": "Brevets déposés par million d'euros de CIR",
-      "source": "Conseil des prélèvements obligatoires, rapport CIR, février 2022",
-      "accent": "#00d4ff",
-      "unit": "",
-      "bars": [
-        { "label": "TPE", "value": 1.165, "hi": true },
-        { "label": "Grandes entreprises", "value": 0.464 }
-      ],
-      "caption": "Le crédit d'impôt recherche coûte environ 6 Md€ par an à l'État. Selon le Conseil des prélèvements obligatoires, un million d'euros de CIR génère 1,165 brevet chez les très petites entreprises, contre seulement 0,464 chez les grandes entreprises : un rendement 2,5 fois supérieur pour les plus petites structures, qui plaide pour un recentrage du dispositif. #Recherche #CréditImpôt #Innovation"
-    }
+    {"id":"per-encours-repartition-2025","type":"bars","title":"150 milliards placés <em>en capitalisation</em>.","metric":"Encours des plans d'épargne retraite fin 2025, en Md€","source":"Ministère de l'Économie, mai 2026","accent":"#00ff88","unit":"Md€","bars":[{"label":"PER individuel","value":88.5,"hi":true},{"label":"PER collectif","value":33.9},{"label":"PER obligatoire","value":28.0}],"caption":"Fin 2025, les PER totalisaient 150,4 milliards d'euros d'encours (+20 % en un an, +46 % en deux ans), selon Bercy. Le PER individuel pèse 88,5 Md€, devant les PER d'entreprise collectifs (33,9 Md€) et obligatoires (28 Md€). Plus de 12,9 millions de Français en détiennent un : la capitalisation progresse, sans bruit. #PER #Retraite #Épargne"},
+    {"id":"lancements-orbitaux-pays-2025","type":"bars","title":"L'Europe <em>absente</em> de la course à l'orbite.","metric":"Lancements orbitaux en 2025, par pays du lanceur","source":"BryceTech, Orbital Launches 2025","accent":"#00d4ff","unit":"","bars":[{"label":"États-Unis","value":193},{"label":"Chine","value":93},{"label":"Russie","value":17},{"label":"Europe","value":7,"hi":true}],"caption":"En 2025, les lanceurs américains ont réalisé 193 des 325 lancements orbitaux mondiaux (59 %), contre 93 pour la Chine, 17 pour la Russie et 7 seulement pour l'Europe. L'échec du Vulcan rappelle que l'accès à l'espace est une question de souveraineté. #Espace #Souveraineté #Europe"}
   ],
   "micro": [
-    {
-      "id": "desert-medical-6-3-millions-francais",
-      "headline": "Des millions de Français vivent dans un désert médical.",
-      "figure": "6,3 M",
-      "detail": "Nombre de Français, soit 9 % de la population, vivant dans une commune classée « sous-dense » en médecins généralistes selon l'indicateur officiel d'accessibilité potentielle localisée (APL).",
-      "source": "DREES, données 2024",
-      "accent": "#ff4757",
-      "caption": "Selon la DREES, 6,3 millions de Français — près d'un sur dix — vivent dans une zone où l'accès à un médecin généraliste est structurellement insuffisant. Un chiffre qui grimpe bien plus haut si l'on inclut les zones à accessibilité seulement « intermédiaire ». #DésertMédical #Santé #Territoires"
-    }
+    {"id":"france-2030-projets-termines-10-pourcent","headline":"Le plan France 2030 a encore très peu de projets achevés.","figure":"< 10 %","detail":"Seuls 642 projets financés étaient terminés fin 2025, pour un plan doté de 54 Md€ dont l'évaluation est jugée « peu robuste ».","source":"Cour des comptes, rapport France 2030, novembre 2026","accent":"#ff4757","caption":"France 2030 est doté de 54 milliards d'euros, mais seuls 642 projets, moins de 10 % des projets financés, étaient terminés fin 2025. La Cour des comptes juge le dispositif d'évaluation « peu robuste » : le système de suivi centralisé n'est pleinement opérationnel que depuis mars 2025. #France2030 #CourDesComptes #DépensePublique"}
   ]
 }
