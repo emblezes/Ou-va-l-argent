@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Série M · Santé, France et Pays-Bas : analyse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* fonds */
+  --bg-deep:#0a1220; --bg-mid:#142b48; --bg-ink:#05080f; --bg-ink2:#0d1622;
+  /* textes */
+  --text-primary:#f2f6fa; --text-secondary:#8fa3b6; --text-muted:#4a5a6a;
+  /* accents */
+  --red:#ff4757; --cyan:#00d4ff; --gold:#ffd700; --green:#00ff88; --orange:#ff9f43; --violet:#a855f7;
+  --border:rgba(255,255,255,.10);
+  /* typographie (variante F : logo serif historique + titres grotesque) */
+  --font-logo:'Instrument Serif',serif;
+  --font-display:'Bricolage Grotesque',sans-serif;
+  --font-body:'Inter',sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0b0b12;font-family:var(--font-body);padding:2rem;display:flex;flex-direction:column;align-items:center;gap:2rem}
+.vlabel{color:#6f8296;font-family:var(--font-mono);font-size:.95rem;letter-spacing:2.5px;text-transform:uppercase}
+
+/* ===================== SOCLE COMMUN ===================== */
+.slide{width:1080px;height:1080px;position:relative;overflow:hidden;color:var(--text-primary)}
+.bg{position:absolute;inset:0;background:linear-gradient(145deg,var(--bg-deep) 0%,var(--bg-mid) 50%,var(--bg-deep) 100%)}
+.slide.ink .bg{background:linear-gradient(160deg,var(--bg-ink) 0%,var(--bg-ink2) 55%,#050a12 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.04) 1px,transparent 1px);background-size:40px 40px}
+.slide.ink .grid{opacity:.5}
+.glow{position:absolute;border-radius:50%}
+.glow.a{width:780px;height:780px;top:-250px;right:-230px;background:radial-gradient(circle,rgba(255,71,87,.13) 0%,transparent 70%)}
+.glow.b{width:540px;height:540px;bottom:-180px;left:-170px;background:radial-gradient(circle,rgba(0,212,255,.07) 0%,transparent 70%)}
+.slide.cyan-mood .glow.a{background:radial-gradient(circle,rgba(0,212,255,.13) 0%,transparent 70%)}
+.slide.gold-mood .glow.a{background:radial-gradient(circle,rgba(255,215,0,.11) 0%,transparent 70%)}
+
+.wrap{position:relative;z-index:2;height:100%;padding:40px 52px 26px;display:flex;flex-direction:column}
+.logo{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.logo i{font-family:var(--font-logo);font-size:4.2rem;color:var(--cyan);line-height:.9;font-style:normal}
+.logo b{font-family:var(--font-logo);font-size:2rem;font-style:italic;font-weight:400;color:#fff;line-height:1}
+
+.foot{display:flex;justify-content:space-between;align-items:flex-end;padding-top:16px;margin-top:auto;border-top:1px solid var(--border);flex-shrink:0}
+.foot .src{font-size:1.22rem;color:var(--text-muted);max-width:640px;line-height:1.4}
+.foot .src span{color:var(--text-secondary)}
+.foot .site{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.foot .url{font-family:var(--font-mono);font-size:1.65rem;font-weight:700;color:var(--cyan)}
+.foot .hdl{font-family:var(--font-mono);font-size:1.1rem;color:var(--text-secondary)}
+
+.kicker{font-family:var(--font-mono);font-size:1.75rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--text-secondary);font-weight:500}
+.red{color:var(--red)} .cy{color:var(--cyan)} .gd{color:var(--gold)} .gr{color:var(--green)}
+/* unité collée au chiffre (évite l'espace large des chiffres mono) */
+.pc{font-size:.5em;font-style:normal;margin-left:.1em;opacity:.7;letter-spacing:0}
+.eu{font-size:.66em;font-style:normal;margin-left:.12em;letter-spacing:0}
+
+/* ===================== F1 · MANIFESTE ===================== */
+.f-manifeste .body{flex:1;display:flex;flex-direction:column;justify-content:center;margin:26px 0 18px}
+.f-manifeste .inner{padding-left:32px;border-left:5px solid var(--red)}
+.f-manifeste .txt{font-family:var(--font-display);font-weight:800;font-size:7.1rem;line-height:.97;letter-spacing:-3.5px}
+.f-manifeste .after{font-family:var(--font-body);font-size:3.1rem;font-weight:700;color:var(--text-secondary);line-height:1.25;margin-top:44px}
+
+/* ===================== F2 · MEGA-CHIFFRE ===================== */
+.f-mega .body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.f-mega .n{font-family:var(--font-mono);font-weight:800;font-size:19rem;line-height:.82;letter-spacing:-14px;color:var(--red);text-shadow:0 0 90px rgba(255,71,87,.45)}
+.f-mega .u{font-family:var(--font-display);font-weight:700;font-size:4.6rem;letter-spacing:-1px;margin-top:-6px}
+.f-mega .what{font-family:var(--font-display);font-weight:700;font-size:3.4rem;text-align:center;line-height:1.15;margin-top:34px;max-width:900px;letter-spacing:-1px}
+.f-mega .cmp{font-family:var(--font-body);font-size:1.45rem;color:var(--text-secondary);margin-top:20px;text-align:center}
+.f-mega .cmp b{color:var(--text-primary);font-weight:700}
+
+/* ===================== F3 · DUEL ===================== */
+.f-duel .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.6px;text-align:center;margin-top:22px}
+.f-duel .body{flex:1;display:flex;align-items:stretch;gap:0;margin:10px 0 0;position:relative}
+.f-duel .side{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:20px 30px}
+.f-duel .side + .side{border-left:1px solid var(--border)}
+.f-duel .flag{width:116px;height:78px;border-radius:5px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.2)}
+.f-duel .flag svg{width:100%;height:100%;display:block}
+.f-duel .badge{width:116px;height:78px;border-radius:5px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.06);box-shadow:0 0 0 1px rgba(255,255,255,.15);font-family:var(--font-mono);font-weight:700;font-size:1.35rem;color:var(--text-secondary);letter-spacing:1px}
+.f-duel .who{font-family:var(--font-display);font-weight:700;font-size:2.6rem;letter-spacing:-.4px}
+.f-duel .val{font-family:var(--font-mono);font-weight:800;font-size:8.4rem;line-height:1;letter-spacing:-6px}
+.f-duel .side.hot .val{color:var(--red);text-shadow:0 0 70px rgba(255,71,87,.4)}
+.f-duel .side.cold .val{color:var(--text-secondary)}
+.f-duel .unit{font-family:var(--font-mono);font-size:1.5rem;color:var(--text-muted);letter-spacing:1.5px;text-transform:uppercase;margin-top:-10px}
+.f-duel .tag{font-family:var(--font-body);font-size:1.3rem;font-weight:600;color:var(--text-secondary);text-align:center;margin-top:10px}
+.f-duel .side.hot .tag{color:var(--red)}
+.f-duel .ecart{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:5px;background:#0e1e33;border:1px solid rgba(255,215,0,.35);border-radius:100px;padding:16px 26px;box-shadow:0 0 50px rgba(0,0,0,.5)}
+.f-duel .ecart .e{font-family:var(--font-mono);font-weight:800;font-size:2.6rem;color:var(--gold);line-height:1}
+.f-duel .ecart .l{font-family:var(--font-mono);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted)}
+
+/* ===================== F4 · ISOTYPE ===================== */
+.f-iso .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.6px;text-align:center;margin-top:18px}
+.f-iso .sub{text-align:center;margin-top:13px}
+.f-iso .rows{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:8px 0}
+.f-iso .row{display:flex;flex-direction:column;gap:9px}
+.f-iso .head{display:flex;align-items:center;gap:14px}
+.f-iso .flag{width:48px;height:32px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.18);flex-shrink:0}
+.f-iso .flag svg{width:100%;height:100%;display:block}
+.f-iso .cty{font-family:var(--font-display);font-weight:700;font-size:2.1rem}
+.f-iso .n{margin-left:auto;font-family:var(--font-mono);font-weight:800;font-size:3.3rem;line-height:1}
+.f-iso .row.hl .cty,.f-iso .row.hl .n{color:var(--red)}
+.f-iso .icons{display:flex;gap:3px}
+.f-iso .ic{width:51px;height:47px;flex-shrink:0}
+.f-iso .ic svg{width:100%;height:100%;display:block}
+.f-iso .ic.off{opacity:.15}
+
+/* ===================== F5 · GRILLE 100 ===================== */
+.f-grid100 .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-2.4px;margin-top:20px;max-width:640px}
+.f-grid100 .body{flex:1;display:flex;align-items:center;gap:44px;padding:14px 0}
+.f-grid100 .left{flex:1;display:flex;flex-direction:column;gap:20px}
+.f-grid100 .big{font-family:var(--font-mono);font-weight:800;font-size:10rem;line-height:.9;letter-spacing:-7px;color:var(--red)}
+.f-grid100 .leg{font-family:var(--font-body);font-size:2.1rem;font-weight:700;color:var(--text-secondary);line-height:1.35;max-width:400px}
+.f-grid100 .leg b{color:var(--text-primary)}
+.f-grid100 .sq{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;width:492px;flex-shrink:0}
+.f-grid100 .sq i{display:block;width:100%;aspect-ratio:1;border-radius:5px;background:rgba(255,255,255,.09)}
+.f-grid100 .sq i.on{background:var(--red);box-shadow:0 0 16px rgba(255,71,87,.35)}
+
+/* ===================== F6 · CHRONOLOGIE ===================== */
+.f-time .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.6px;text-align:center;margin-top:18px}
+.f-time .sub{text-align:center;margin-top:13px}
+.f-time .body{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:0;padding:6px 0}
+.f-time .step{display:flex;align-items:center;gap:28px;position:relative;min-height:104px}
+.f-time .step:not(:last-child)::after{content:"";position:absolute;left:127px;top:52px;height:100%;width:2px;background:linear-gradient(180deg,rgba(255,71,87,.6),rgba(255,71,87,.15))}
+.f-time .yr{font-family:var(--font-mono);font-weight:700;font-size:2.2rem;color:var(--text-secondary);width:108px;flex-shrink:0;text-align:right}
+.f-time .dot{width:22px;height:22px;border-radius:50%;background:var(--red);flex-shrink:0;box-shadow:0 0 0 7px rgba(255,71,87,.14);z-index:1;margin-left:8px}
+.f-time .step .val{font-family:var(--font-mono);font-weight:800;font-size:5rem;line-height:1;letter-spacing:-2.5px;min-width:190px}
+.f-time .step .cap{font-family:var(--font-body);font-size:1.35rem;color:var(--text-secondary)}
+.f-time .step.last .val{color:var(--red);font-size:6.6rem}
+.f-time .step.last .dot{width:30px;height:30px;margin-left:4px;box-shadow:0 0 0 10px rgba(255,71,87,.18)}
+.f-time .step.last .yr{color:var(--text-primary)}
+
+/* ===================== F7 · CLASSEMENT ===================== */
+.f-rank .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.6px;margin-top:18px}
+.f-rank .sub{margin-top:13px}
+.f-rank .body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:52px;padding:16px 0}
+.f-rank .r{display:flex;align-items:center;gap:18px}
+.f-rank .flag{width:64px;height:43px;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.2);flex-shrink:0}
+.f-rank .flag svg{width:100%;height:100%;display:block}
+.f-rank .nm{font-family:var(--font-display);font-weight:700;font-size:2.4rem;width:245px;flex-shrink:0}
+.f-rank .track{display:block;flex:1;height:92px;position:relative;background:rgba(255,255,255,.04);border-radius:5px}
+.f-rank .fill{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,rgba(143,163,182,.75),rgba(143,163,182,.32))}
+.f-rank .r.hl .fill{background:linear-gradient(90deg,var(--red),rgba(255,71,87,.45));box-shadow:0 0 30px rgba(255,71,87,.3)}
+.f-rank .r.hl .nm{color:var(--red)}
+.f-rank .v{font-family:var(--font-mono);font-weight:800;font-size:3.6rem;width:150px;text-align:right;flex-shrink:0}
+.f-rank .r.hl .v{color:var(--red)}
+
+/* ===================== F8 · GRAPHIQUE (complexe) ===================== */
+.f-chart .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.5px;text-align:center;margin-top:18px}
+.f-chart .sub{text-align:center;margin-top:12px}
+.f-chart .body{flex:1;display:flex;padding:16px 0 0}
+.f-chart svg{width:100%;height:100%;overflow:visible}
+.f-chart .ax{font-family:var(--font-mono);font-size:28px;fill:#c3d2df}
+.f-chart .lbl{font-family:var(--font-body);font-size:27px;font-weight:800}
+.f-chart .lblv{font-family:var(--font-mono);font-size:34px;font-weight:800}
+
+/* ===================== F9 · FLUX 100 € ===================== */
+.f-flux .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.5px;margin-top:18px}
+.f-flux .sub{margin-top:12px}
+.f-flux .body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:14px 0}
+.f-flux .stack{display:flex;height:76px;border-radius:6px;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.4)}
+.f-flux .stack i{display:block;height:100%}
+.f-flux .lines{display:flex;flex-direction:column;gap:23px}
+.f-flux .ln{display:flex;align-items:center;gap:16px}
+.f-flux .sw{width:22px;height:22px;border-radius:5px;flex-shrink:0}
+.f-flux .nm{font-family:var(--font-body);font-size:2.1rem;font-weight:700;flex:1}
+.f-flux .amt{font-family:var(--font-mono);font-weight:800;font-size:2.7rem;width:165px;text-align:right}
+.f-flux .bill{font-family:var(--font-display);font-weight:800;font-size:2.6rem;letter-spacing:-1px;margin-bottom:2px}
+
+
+/* ===================== F10 · MOSAÏQUE EUROPE ===================== */
+.f-map .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.8px;text-align:center;margin-top:18px}
+.f-map .sub{text-align:center;margin-top:14px}
+.f-map .body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:8px 0}
+.f-map .band{display:flex;gap:16px;justify-content:center}
+.f-map .tile{width:340px;height:150px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10)}
+.f-map .tile.wide{width:696px;height:186px;background:rgba(255,71,87,.16);border-color:rgba(255,71,87,.5);box-shadow:0 0 60px rgba(255,71,87,.22)}
+.f-map .tile .top{display:flex;align-items:center;gap:12px}
+.f-map .tile .fl{width:46px;height:31px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
+.f-map .tile .fl svg{width:100%;height:100%;display:block}
+.f-map .tile .nm{font-family:var(--font-display);font-weight:700;font-size:1.9rem}
+.f-map .tile .vl{font-family:var(--font-mono);font-weight:800;font-size:3.2rem;line-height:1;color:var(--text-secondary)}
+.f-map .tile.wide .fl{width:62px;height:42px}
+.f-map .tile.wide .nm{font-size:2.5rem;color:var(--red)}
+.f-map .tile.wide .vl{font-size:5rem;color:var(--red);text-shadow:0 0 60px rgba(255,71,87,.4)}
+
+.slide .title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.6px;text-align:center;margin-top:18px}
+.f-mega .n{font-size:15rem}
+.f-mega .u{margin-top:22px;text-align:center}
+.f-manifeste .txt{font-size:6rem;text-align:center}
+.f-manifeste .inner{border-left:none;padding-left:0}
+.f-time .body{padding:24px 0}
+.f-time .yr{width:230px;font-size:2rem}
+.f-time .step:not(:last-child)::after{left:249px}
+.f-rank .body{gap:56px}
+.f-rank .nm{width:300px}
+.f-flux .body{gap:40px}
+.f-flux .stack{height:96px}
+.f-flux .amt{width:230px}
+.f-duel .badge{width:auto;padding:0 22px;font-size:2rem}
+.f-duel .val{font-size:7.6rem}
+.f-duel .unit{font-family:var(--font-body);font-weight:600;font-size:2rem;margin-top:0;text-transform:none;letter-spacing:0;color:var(--text-secondary)}
+.f-iso .rows{justify-content:center;gap:60px}
+.f-iso .ic{width:88px;height:88px}
+.f-iso .icons{gap:10px}
+.f-iso .cty{font-size:2.4rem}
+.f-iso .n{font-size:3.6rem}
+.f-grid100 .title{max-width:none}
+/* ===================== SÉRIE M · analyse santé ===================== */
+.f-ana .handle{font-family:var(--font-mono);font-weight:700;font-size:2.3rem;color:var(--cyan);line-height:1;padding:6px 0 0;flex-shrink:0}
+.f-ana .title{margin-top:22px}
+.f-ana .body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:18px 0 10px}
+.f-ana .foot .src{max-width:none}
+.f-ana .note{font-family:var(--font-body);font-weight:700;font-size:2.15rem;line-height:1.25;color:var(--text-secondary);text-align:center;margin-top:34px}
+.f-ana .note b{color:var(--gold);font-weight:800}
+/* barres horizontales */
+.hb{display:flex;flex-direction:column;gap:26px}
+.hb .r{display:flex;align-items:center;gap:20px}
+.hb .nm{font-family:var(--font-display);font-weight:700;font-size:2.3rem;width:250px;flex-shrink:0}
+.hb .tr{flex:1;height:86px;position:relative}
+.hb .fl{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,rgba(143,163,182,.8),rgba(143,163,182,.4))}
+.hb .v{font-family:var(--font-mono);font-weight:800;font-size:3.4rem;width:200px;text-align:right;flex-shrink:0;letter-spacing:-2px}
+.hb .r.fr .fl{background:linear-gradient(90deg,var(--red),rgba(255,71,87,.5));box-shadow:0 0 30px rgba(255,71,87,.28)}
+.hb .r.fr .nm,.hb .r.fr .v{color:var(--red)}
+.hb .r.nl .fl{background:linear-gradient(90deg,var(--cyan),rgba(0,212,255,.45));box-shadow:0 0 30px rgba(0,212,255,.22)}
+.hb .r.nl .nm,.hb .r.nl .v{color:var(--cyan)}
+.hb.big .tr{height:118px} .hb.big{gap:34px} .hb.big .v{font-size:4.6rem;width:270px} .hb.big .nm{font-size:2.8rem}
+/* barres groupées */
+.gb{display:flex;flex-direction:column;gap:20px}
+.gb .g{display:flex;align-items:center;gap:18px}
+.gb .cat{font-family:var(--font-display);font-weight:700;font-size:2.1rem;line-height:1.1;width:280px;flex-shrink:0}
+.gb .bars{flex:1;display:flex;flex-direction:column;gap:6px}
+.gb .b{display:flex;align-items:center;gap:14px}
+.gb .b i{display:block;height:38px;border-radius:5px}
+.gb .b span{font-family:var(--font-mono);font-weight:800;font-size:2.2rem;letter-spacing:-1px}
+.gb .b.fr i{background:var(--red)} .gb .b.fr span{color:var(--red)}
+.gb .b.nl i{background:var(--cyan)} .gb .b.nl span{color:var(--cyan)}
+.leg{display:flex;justify-content:center;gap:44px;margin-bottom:26px;font-family:var(--font-body);font-weight:700;font-size:2rem}
+.leg span{display:flex;align-items:center;gap:12px}
+.leg i{display:block;width:26px;height:26px;border-radius:5px}
+/* isotype */
+.iso{display:flex;flex-direction:column;gap:44px}
+.iso .hd{display:flex;align-items:baseline;gap:20px;margin-bottom:16px}
+.iso .who{font-family:var(--font-display);font-weight:700;font-size:2.6rem}
+.iso .n{font-family:var(--font-mono);font-weight:800;font-size:4.4rem;line-height:1;letter-spacing:-3px}
+.iso .u{font-family:var(--font-body);font-weight:600;font-size:2rem;color:var(--text-secondary)}
+.iso .dots{display:flex;flex-wrap:wrap;gap:9px}
+.iso .dots i{display:block;width:40px;height:40px;border-radius:50%}
+.iso .fr .who,.iso .fr .n{color:var(--red)} .iso .fr .dots i{background:var(--red)}
+.iso .nl .who,.iso .nl .n{color:var(--cyan)} .iso .nl .dots i{background:var(--cyan)}
+/* duel */
+.duo{display:flex;align-items:stretch}
+.duo .s{flex:1;display:flex;flex-direction:column;align-items:center;gap:14px;padding:10px 20px}
+.duo .s + .s{border-left:1px solid var(--border)}
+.duo .who{font-family:var(--font-display);font-weight:700;font-size:2.8rem}
+.duo .val{font-family:var(--font-mono);font-weight:800;font-size:12rem;line-height:1;letter-spacing:-8px}
+.duo .fr .who,.duo .fr .val{color:var(--red)} .duo .nl .who,.duo .nl .val{color:var(--cyan)}
+</style>
+</head>
+<body>
+<div class="vlabel">M1-DEPENSE</div><div class="slide f-ana cyan-mood" data-name="M1-DEPENSE"><div class="bg"></div><div class="grid"></div><div class="glow a"></div><div class="glow b"></div><div class="wrap"><div class="handle">@emblezes</div><div class="title">Santé : les Pays-Bas<br>y consacrent <span class="cy">1,2 point<br>de PIB de moins</span></div><div class="body"><div class="hb big"><div class="r fr"><div class="nm">France</div><div class="tr"><span class="fl" style="width:94.4%"></span></div><div class="v">11,3<em class="pc">%</em></div></div><div class="r nl"><div class="nm">Pays-Bas</div><div class="tr"><span class="fl" style="width:84.2%"></span></div><div class="v">10,1<em class="pc">%</em></div></div></div><div class="note">À l'échelle de la France, l'écart représente <b>36 Md€ par an</b></div></div><div class="foot"><div class="src">Source : <span>dépense courante de santé en % du PIB, 2024 · Eurostat, comptes de la santé · calcul : 1,23 point × PIB français 2024 (2 935 Md€)</span></div></div></div></div>
+<div class="vlabel">M2-POSTES</div><div class="slide f-ana " data-name="M2-POSTES"><div class="bg"></div><div class="grid"></div><div class="glow a"></div><div class="glow b"></div><div class="wrap"><div class="handle">@emblezes</div><div class="title">L'écart vient des soins,<br>des <span class="red">médicaments</span><br>et de la <span class="red">gestion</span></div><div class="body"><div class="leg"><span><i style="background:var(--red)"></i>France</span><span><i style="background:var(--cyan)"></i>Pays-Bas</span></div><div class="gb"><div class="g"><div class="cat">Soins courants</div><div class="bars"><div class="b fr"><i style="width:474px"></i><span>6,1<em class="pc">%</em></span></div><div class="b nl"><i style="width:398px"></i><span>5,1<em class="pc">%</em></span></div></div></div><div class="g"><div class="cat">Médicaments et<br>biens médicaux</div><div class="bars"><div class="b fr"><i style="width:154px"></i><span>2,0<em class="pc">%</em></span></div><div class="b nl"><i style="width:77px"></i><span>1,0<em class="pc">%</em></span></div></div></div><div class="g"><div class="cat">Gestion<br>du système</div><div class="bars"><div class="b fr"><i style="width:45px"></i><span>0,6<em class="pc">%</em></span></div><div class="b nl"><i style="width:24px"></i><span>0,3<em class="pc">%</em></span></div></div></div><div class="g"><div class="cat">Dépendance</div><div class="bars"><div class="b fr"><i style="width:138px"></i><span>1,8<em class="pc">%</em></span></div><div class="b nl"><i style="width:231px"></i><span>3,0<em class="pc">%</em></span></div></div></div></div></div><div class="foot"><div class="src">Source : <span>dépense courante de santé par fonction, en % du PIB, 2024 · Eurostat, comptes de la santé (soins curatifs et de réadaptation, biens médicaux, administration, soins de longue durée)</span></div></div></div></div>
+<div class="vlabel">M3-GESTION</div><div class="slide f-ana " data-name="M3-GESTION"><div class="bg"></div><div class="grid"></div><div class="glow a"></div><div class="glow b"></div><div class="wrap"><div class="handle">@emblezes</div><div class="title">Frais de gestion :<br>la France, <span class="red">numéro 1</span><br>de l'Union européenne</div><div class="body"><div class="hb"><div class="r fr"><div class="nm">France</div><div class="tr"><span class="fl" style="width:90.9%"></span></div><div class="v">5,1<em class="pc">%</em></div></div><div class="r "><div class="nm">Allemagne</div><div class="tr"><span class="fl" style="width:74.5%"></span></div><div class="v">4,2<em class="pc">%</em></div></div><div class="r "><div class="nm">Moyenne UE</div><div class="tr"><span class="fl" style="width:62.5%"></span></div><div class="v">3,5<em class="pc">%</em></div></div><div class="r nl"><div class="nm">Pays-Bas</div><div class="tr"><span class="fl" style="width:54.6%"></span></div><div class="v">3,1<em class="pc">%</em></div></div></div></div><div class="foot"><div class="src">Source : <span>gouvernance et administration du système de santé, en % de la dépense courante de santé, 2024 · Eurostat, comptes de la santé</span></div></div></div></div>
+<div class="vlabel">M4-RENONCEMENT</div><div class="slide f-ana " data-name="M4-RENONCEMENT"><div class="bg"></div><div class="grid"></div><div class="glow a"></div><div class="glow b"></div><div class="wrap"><div class="handle">@emblezes</div><div class="title">On renonce <span class="red">7 fois plus</span><br>aux soins en France<br>qu'aux Pays-Bas</div><div class="body"><div class="iso"><div class="fr"><div class="hd"><span class="who">France</span><span class="n">37</span><span class="u">adultes sur 1 000</span></div><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="nl"><div class="hd"><span class="who">Pays-Bas</span><span class="n">5</span><span class="u">adultes sur 1 000</span></div><div class="dots"><i></i><i></i><i></i><i></i><i></i></div></div></div></div><div class="foot"><div class="src">Source : <span>besoins d'examen ou de soins médicaux non satisfaits pour raison de coût, de distance ou de délai, 16 ans et plus, 2025 (3,7 % et 0,5 %) · Eurostat, EU-SILC</span></div></div></div></div>
+<div class="vlabel">M5-RESULTATS</div><div class="slide f-ana cyan-mood" data-name="M5-RESULTATS"><div class="bg"></div><div class="grid"></div><div class="glow a"></div><div class="glow b"></div><div class="wrap"><div class="handle">@emblezes</div><div class="title">Et les soins y sauvent<br><span class="cy">autant de vies</span></div><div class="body"><div class="duo"><div class="s fr"><div class="who">France</div><div class="val">59</div></div><div class="s nl"><div class="who">Pays-Bas</div><div class="val">60</div></div></div><div class="note">décès qu'un système de soins efficace aurait pu éviter,<br>pour 100 000 habitants</div></div><div class="foot"><div class="src">Source : <span>mortalité évitable par traitement, taux standardisé pour 100 000 habitants, 2023 (58,8 et 60,0) · Eurostat</span></div></div></div></div>
+</body>
+</html>
