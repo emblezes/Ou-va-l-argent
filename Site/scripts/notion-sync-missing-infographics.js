@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-sync-missing-infographics.js');
 /**
  * Synchronise le Calendrier Publications Notion avec les infographies permanentes locales.
  * Pour chaque N° manquant : upload du PNG (Image + Insta 1), création de l'entrée

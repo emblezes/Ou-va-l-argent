@@ -14,8 +14,8 @@
  *   R3  Aération : deux textes qui se recouvrent horizontalement doivent être
  *       séparés d'au moins AERATION_MIN px verticalement.
  *
- * (R4 « un seul niveau d'information » et R5 « titre auto-suffisant » relèvent
- *  de la relecture humaine, elles ne sont pas automatisables.)
+ * Le contenu éditorial (titre, quantité de texte) est libre : seules ces règles
+ * visuelles sont contrôlées.
  *
  * Usage :
  *   node scripts/validate-charte-v2.js <fichier.html> [autres.html ...]

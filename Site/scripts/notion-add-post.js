@@ -1,3 +1,4 @@
+require('./notion-guard').exitIfNotionDisabled('notion-add-post.js');
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');

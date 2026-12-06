@@ -1,3 +1,4 @@
+require('./notion-guard').exitIfNotionDisabled('add-guyane-posts.js');
 /**
  * Batch ajout des 13 infographies Guyane au calendrier Notion
  * Usage: cd Site && node scripts/add-guyane-posts.js

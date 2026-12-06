@@ -246,6 +246,7 @@ async function fetchAllRSS() {
 // ── Notion File Upload ──────────────────────────────
 
 async function uploadFileToNotion(filePath) {
+  if (!require('../notion-guard').NOTION_ENABLED) return null;
   const { execSync } = require('child_process');
   const os = require('os');
   const filename = path.basename(filePath);

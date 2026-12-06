@@ -67,8 +67,8 @@ function footer(src){
   return `
   <line x1="60" y1="1006" x2="1020" y2="1006" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
   <text x="60" y="1042" font-family="${SY}" font-size="15" fill="${C.textMuted}">Source : <tspan fill="${C.textSecondary}">${src}</tspan></text>
-  <text x="1020" y="1036" text-anchor="end" font-family="${JB}" font-size="22" font-weight="600" fill="${C.elec}">ouvalargent.com</text>
-  <text x="1020" y="1060" text-anchor="end" font-family="${JB}" font-size="18" fill="${C.textSecondary}">@ouvalargentfr</text>`;
+  <text x="1020" y="1036" text-anchor="end" font-family="${JB}" font-size="22" font-weight="600" fill="${C.elec}">@emblezes</text>
+  `;
 }
 
 // title: array of lines; each line = array of {t, accent?, color?}

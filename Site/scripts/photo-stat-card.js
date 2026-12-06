@@ -2,7 +2,7 @@
  * photo-stat-card.js — Générateur de visuels "photo-stat" autonomes (style BasicOptimism / OVLA)
  *
  * Format : photo réelle plein cadre + énoncé serif blanc + punchline chiffrée en or
- *          + logo OVLA (€ Où Va l'Argent ?) + ouvalargent.com en bas à gauche.
+ *          + logo OVLA (€ Où Va l'Argent ?) + @emblezes en bas à gauche.
  * Chaque carte est INDÉPENDANTE (pas de carrousel) : publiable une par une.
  *
  * Usage :
@@ -47,7 +47,7 @@ function buildHTML(cards) {
     <div class="headline">${esc(c.headline)}</div>
     <div class="reveal">${esc(c.reveal)}</div>
   </div>
-  <div class="brand"><div class="lockup"><span class="euro">€</span><span class="name">Où Va l'Argent ?</span></div><span class="url">ouvalargent.com</span></div>
+  <div class="brand"><div class="lockup"><span class="euro">€</span><span class="name">Où Va l'Argent ?</span></div><span class="url">@emblezes</span></div>
 </div>`).join('\n');
 
   return `<!DOCTYPE html>

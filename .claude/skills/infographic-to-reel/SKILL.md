@@ -113,7 +113,7 @@ Exception tolérée : dans le sous-titre, "Charge de la dette publique" peut se 
 | Handle footer        | 2.2rem                       |
 
 ### Charte OVLA — footer Reel
-- **Double mention centrée** : `ouvalargent.com` (couleur accent JetBrains Mono 2.6rem) + `@ouvalargentfr` (blanc JetBrains Mono 2.2rem) — **empilées au centre** (flex-direction column align-items center)
+- **Double mention centrée** : `@emblezes` (couleur accent JetBrains Mono 2.6rem) — **empilées au centre** (flex-direction column align-items center)
 - Source officielle en dessous, centrée et discrète (font 0.85rem) — INSEE, Banque de France, OCDE, Eurostat...
 - Pas de tag thématique en haut-droite
 - Pas de bloc "× N" / multiplicateur dramatique en post-courbe : le chiffre final on-chart suffit
@@ -155,8 +155,7 @@ Overlay fullscreen `.cta-screen { position: absolute; inset: 0; z-index: 10 }` a
    Abonne-toi.   (Instrument Serif 9rem, blanc)
    PARTAGE.      (Syne 2.8rem UPPERCASE, blanc 70%)
    
-   ouvalargent.com   (JetBrains Mono 4.2rem, accent)
-   @ouvalargentfr    (JetBrains Mono 3.6rem, blanc)
+   @emblezes   (JetBrains Mono 4.2rem, accent)
 ```
 
 Le background du CTA : `radial-gradient(ellipse at center, #142b48 0%, #0a1220 70%, #06080c 100%)`.
@@ -182,14 +181,13 @@ Générée automatiquement par `reel-generator.js`. Structure :
 │   │       └── endpoint r=22 + anchor-end (pop massif à la fin)
 │   └── .footer (flex column align-items center, opacity 1)
 │       ├── .cta (column gap 4px)
-│       │   ├── .cta-url (ouvalargent.com, accent 2.6rem)
-│       │   └── .cta-handle (@ouvalargentfr, blanc 2.2rem)
+│       │   ├── .cta-url (@emblezes, accent 2.6rem)
 │       └── .source (centrée, 0.85rem discrète)
 └── .cta-screen (overlay fullscreen, activée à 8s)
     ├── .cta-screen-logo (€)
     ├── .cta-screen-title (Abonne-toi.)
     ├── .cta-screen-tag (PARTAGE.)
-    └── .cta-screen-urls (ouvalargent.com + @ouvalargentfr)
+    └── .cta-screen-urls (@emblezes)
 ```
 
 ### ViewBox SVG : 960×1380

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('upload-167-notion.js');
 /**
  * Upload infographie 167 (Socialiste / Libéral — pyramide) vers Notion Calendrier Publications
  * Crée l'entrée + uploade le PNG dans Insta 1 et Image. Statut "Idee" (pas de publi auto).

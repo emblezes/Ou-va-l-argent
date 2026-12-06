@@ -1,3 +1,4 @@
+require('./notion-guard').exitIfNotionDisabled('notion-create-sources-db.js');
 /**
  * Crée une base Notion avec les sources slide par slide
  * du rapport "Potentiel minier de la Guyane"

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-create-articles-db.js');
 /**
  * Crée la base Notion "Articles News" pour le pipeline journaliste
  *

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-reupload-images.js');
 /**
  * Re-upload all infographic images to Notion using native File Upload API
  * Handles carousels (bis/ter/quater → Insta 2/3/4)

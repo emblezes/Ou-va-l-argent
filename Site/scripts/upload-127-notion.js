@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('upload-127-notion.js');
 /**
  * Upload carousel 127 (Intermittents) to Notion Calendrier Publications
  * - Insta 1-5: 5 slides Instagram

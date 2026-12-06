@@ -24,6 +24,7 @@ const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 const { parseStringPromise } = require('xml2js');
+const { EDITORIAL_LINE } = require('./editorial-line');
 
 // ── Chemins ──────────────────────────────────────────
 const BASE = '/Users/emmanuelblezes/Documents/08_Où va l\'argent ';
@@ -262,6 +263,8 @@ async function extractCarouselIdeas(articles, count = 3) {
   ).join('\n\n');
 
   const prompt = `Tu es un analyste économique pour "Où va l'argent" (ouvalargent.com).
+
+${EDITORIAL_LINE}
 
 Voici les NOUVELLES actualités économiques de la dernière heure :
 
@@ -641,8 +644,7 @@ function generateInfographicHTML(slide, tagColor, tag, source, slideNum, totalSl
             <div style="display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid ${t.borderColor};">
                 <span style="font-size:1rem;color:${t.footerDim};">Sources : <span style="color:${t.footerLight};">${source}</span></span>
                 <span style="display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;line-height:1.1;">
-                    <span style="font-family:'JetBrains Mono',monospace;font-size:1.35rem;font-weight:600;color:${t.urlColor};">ouvalargent.com</span>
-                    <span style="font-family:'JetBrains Mono',monospace;font-size:1.15rem;font-weight:500;color:${t.footerLight};letter-spacing:0.3px;">@ouvalargentfr</span>
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:1.35rem;font-weight:600;color:${t.urlColor};">@emblezes</span>
                 </span>
             </div>
         </div>

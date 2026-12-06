@@ -1,6 +1,6 @@
 ---
 name: photo-stat-card
-description: Produit des visuels "photo-stat" autonomes au format Instagram 1080×1080 (style BasicOptimism adapté OVLA) — photo réelle plein cadre + énoncé en serif blanc + punchline chiffrée en or + logo OVLA et ouvalargent.com en bas à gauche. Chaque visuel est INDÉPENDANT (pas de carrousel), publiable un par un. À utiliser pour un bilan chiffré d'une personnalité/pays/secteur en plusieurs images séparées, une série de "chiffres choc" sur photo, ou la reprise du style "photo + texte blanc/jaune". Déclencheurs : "fais des visuels sur photo", "format BasicOptimism", "photo + chiffre", "images indépendantes sur le bilan de X", "carte photo-stat", "visuel photo avec citation/chiffre", "série de visuels photo".
+description: Produit des visuels "photo-stat" autonomes au format Instagram 1080×1080 (style BasicOptimism adapté OVLA) — photo réelle plein cadre + énoncé en serif blanc + punchline chiffrée en or + logo OVLA et @emblezes en bas à gauche. Chaque visuel est INDÉPENDANT (pas de carrousel), publiable un par un. À utiliser pour un bilan chiffré d'une personnalité/pays/secteur en plusieurs images séparées, une série de "chiffres choc" sur photo, ou la reprise du style "photo + texte blanc/jaune". Déclencheurs : "fais des visuels sur photo", "format BasicOptimism", "photo + chiffre", "images indépendantes sur le bilan de X", "carte photo-stat", "visuel photo avec citation/chiffre", "série de visuels photo".
 ---
 
 # photo-stat-card
@@ -9,7 +9,7 @@ Génère des visuels **autonomes** (un par fichier) combinant une **photo réell
 1. **Énoncé** en serif **blanc** (le contexte, le « avant »).
 2. **Punchline chiffrée** en serif **or** `#ffcf33` (la révélation, le chiffre choc).
 
-Logo OVLA (€ Où Va l'Argent ?) + `ouvalargent.com` en **bas à gauche**. Format **1080×1080**, exporté en PNG **2160×2160** (retina 2×).
+Logo OVLA (€ Où Va l'Argent ?) + `@emblezes` en **bas à gauche**. Format **1080×1080**, exporté en PNG **2160×2160** (retina 2×).
 
 Inspiration : carrousels « BasicOptimism » (photo + titre blanc + corps jaune). Différence clé OVLA : **images indépendantes**, pas de carrousel narratif, pas de numérotation « 1/5 », pas de « swipe ». Chacune doit tenir seule.
 

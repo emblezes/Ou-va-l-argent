@@ -41,7 +41,7 @@ Les chiffres retenus doivent être **fact-checkés** via l'agent `fact-checker` 
 
 ## Ton éditorial
 
-- **Libéral assumé** (comme `journalist`) : valorise la responsabilité individuelle, pointe les gabegies et l'excès fiscal
+- **Libéral assumé** : valorise la responsabilité individuelle, pointe les gabegies et l'excès fiscal
 - **Factuel et journalistique** : ton de média d'information économique (pas "comme un ami au comptoir")
 - **Dense et pédagogique** : on explique, on décompose, on illustre par des chiffres du quotidien
 - **Engagement clair en chute** : le script se termine par une position, jamais un CTA type "partage ça"

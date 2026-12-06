@@ -356,8 +356,7 @@ function generateReelHTML(config) {
 
             <div class="footer">
                 <div class="cta">
-                    <span class="cta-url">ouvalargent.com</span>
-                    <span class="cta-handle">@ouvalargentfr</span>
+                    <span class="cta-url">@emblezes</span>
                 </div>
                 <div class="source">Source : <span>${config.source}</span></div>
             </div>
@@ -368,8 +367,7 @@ function generateReelHTML(config) {
             <div class="cta-screen-title">Abonne-toi.</div>
             <div class="cta-screen-tag">Partage.</div>
             <div class="cta-screen-urls">
-                <div class="cta-screen-url">ouvalargent.com</div>
-                <div class="cta-screen-handle">@ouvalargentfr</div>
+                <div class="cta-screen-url">@emblezes</div>
             </div>
         </div>
     </div>

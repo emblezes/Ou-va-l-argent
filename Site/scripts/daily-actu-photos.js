@@ -30,6 +30,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 const { parseStringPromise } = require('xml2js');
 const puppeteer = require('puppeteer');
+const { EDITORIAL_LINE } = require('./editorial-line');
 
 // ── Chemins ──────────────────────────────────────────
 const BASE = '/Users/emmanuelblezes/Documents/08_Où va l\'argent ';
@@ -177,6 +178,8 @@ async function extractIdeas(articles, count = 3) {
 
   const prompt = `Tu es analyste économique pour "Où va l'argent" (ouvalargent.com), un média éco/finance pédagogique au ton direct.
 
+${EDITORIAL_LINE}
+
 Voici les actualités économiques récentes :
 
 ${articlesText}
@@ -291,7 +294,7 @@ function generateIllustrationHTML(idea) {
         <span class="brand-euro">€</span>
         <span class="brand-name">Où Va l'Argent ?</span>
       </div>
-      <div class="brand-site">ouvalargent.com</div>
+      <div class="brand-site">@emblezes</div>
     </div>
   </div>
 </body>

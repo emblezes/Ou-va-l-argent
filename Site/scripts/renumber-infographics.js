@@ -1013,6 +1013,7 @@ async function updateInfographiesPage(planData) {
 }
 
 async function updateNotion(planData) {
+  if (!require('./notion-guard').NOTION_ENABLED) return;
   log('Notion update…');
   const updates = planData.notion_updates.filter(u => u.status === 'mapped');
   let ok = 0;
@@ -1047,6 +1048,7 @@ async function updateInspectReferences(planData) {
 }
 
 async function cleanupNotionReupload() {
+  if (!require('./notion-guard').NOTION_ENABLED) return;
   if (!fs.existsSync(NOTION_REUPLOAD_FILE)) return;
   const src = fs.readFileSync(NOTION_REUPLOAD_FILE, 'utf8');
   // Cherche un objet de mappings hardcodés du type "'118-...': 118," et le commente

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-generate-linkedin.js');
 /**
  * Génère le texte d'accompagnement LinkedIn (voix Emmanuel Blézès) pour des
  * infographies, à partir du contenu réel de leur HTML source, et l'écrit dans

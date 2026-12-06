@@ -16,6 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 const { parseStringPromise } = require('xml2js');
+const { EDITORIAL_LINE } = require('./editorial-line');
 
 // ── Config ──────────────────────────────────────────────
 const CONFIG_PATH = path.join(__dirname, 'telegram-config.json');
@@ -198,6 +199,8 @@ async function main() {
   ).join('\n\n');
 
   const synthesisPrompt = `Tu es un analyste économique pour le média "Où va l'argent" (ouvalargent.com).
+
+${EDITORIAL_LINE}
 
 Voici les articles économiques du jour :
 

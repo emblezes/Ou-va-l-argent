@@ -5,48 +5,55 @@ Rendus : `png/` + planche de contact `png/PLANCHE-10-FORMATS.png`
 
 ## Principe directeur
 
-**Le graphique n'est qu'un format parmi dix.** La v1 imposait 6 patterns de graphiques ;
-en pratique, cela produisait toujours la même slide. La v2 pose l'inverse : on choisit
-d'abord **la forme qui sert le mieux le fait**, et le format « graphique » n'est retenu
-que quand une évolution ou une comparaison fine l'exige.
+**Cette charte fixe l'identité visuelle, pas le contenu.** Elle dit à quoi ressemble une
+slide Où Va l'Argent (logo, couleurs, typographie, formats, graphiques, lisibilité). Elle
+ne dit pas quoi écrire ni comment le formuler : c'est le travail de l'agent, une fois le
+sujet donné.
 
-Quatre règles seulement sont non négociables :
+**Le graphique n'est qu'un format parmi dix.** On choisit d'abord la forme qui sert le
+mieux le fait ; le format « graphique » est retenu quand une évolution ou une comparaison
+fine l'exige.
+
+Ce qui est fixe (identité) :
 
 1. **Le logo** (€ cyan 4,2 rem + « Où Va l'Argent ? » en Instrument Serif italique 2 rem) en haut à gauche.
-2. **Le footer** : source à gauche, `ouvalargent.com` à droite. **Pas de @ouvalargentfr sur les infographies.**
-3. **Une source vérifiée** pour chaque chiffre affiché.
-4. **Tout doit être lisible sans zoomer** (voir ci-dessous).
+2. **Le footer** : source à gauche, `@emblezes` (pseudo X/Twitter) à droite. Plus de `ouvalargent.com` ni de `@ouvalargentfr`.
+3. **Le titre est centré.**
+4. **Une source vérifiée** pour chaque chiffre affiché.
+5. **Tout est lisible sans zoomer** (tailles plancher ci-dessous).
+6. **Les graphiques suivent `GRAPHIQUES.md`** (20 types, tailles et positions des valeurs figées).
 
-Tout le reste (fond, couleur d'accent, composition, présence ou non d'un graphique)
-est libre et doit varier d'une publication à l'autre.
+Tout le reste (fond, accent, composition, présence ou non d'un graphique) varie d'une
+publication à l'autre.
+
+## Contenu : libre mais épuré
+
+Une fois le sujet donné, l'agent choisit librement l'angle et la formulation du titre ;
+aucune formule n'est imposée. La slide reste **épurée** : un titre et le visuel. Un
+sous-titre ou une note d'une ligne seulement si c'est indispensable, jamais de paragraphe
+ni de chapô. Ton d'un média d'expertise, sérieux et sourcé, jamais celui d'un tract.
+Référence : `serie-E-lisnard-10.html` (la série F, plus chargée en texte, a été écartée).
 
 ## Propreté : contrôle automatique avant livraison
 
-Les cinq règles de propreté (zéro texte flottant, valeurs du même côté d'une courbe,
-aération, un seul niveau d'information, titre auto-suffisant) sont détaillées dans
-`GRAPHIQUES.md` et vérifiées par `Site/scripts/validate-charte-v2.js`. Aucune
-infographie n'est livrée sans que ce script rende « Tout est conforme ».
+Trois règles visuelles sont vérifiées par `Site/scripts/validate-charte-v2.js` : zéro
+texte flottant dans la zone de dessin d'un graphique, valeurs du même côté d'une courbe,
+aucun chevauchement de textes. Aucune infographie n'est livrée sans que ce script rende
+« Tout est conforme ».
 
-## Lisibilité : la règle qui prime sur tout
+## Lisibilité
 
-Une slide se lit à bout de bras, dans un fil, sans zoomer. D'où :
+Une slide se lit à bout de bras, dans un fil, sans zoomer :
 
 | Élément | Taille plancher |
 |---------|-----------------|
-| Titre | **5 rem, plancher absolu** (7 rem sur le format manifeste) |
-| Sous-titre / kicker | 1,75 rem |
+| Titre | 5 rem |
 | Tout autre texte de la slide | 2 rem |
 | Labels et axes d'un graphique | 26-28 px |
-| Source du footer | 1,22 rem (seule exception basse, mention légale) |
+| Source du footer | 1,22 rem (mention légale) |
 
-**Corollaire : on coupe.** Si un texte ne peut pas être écrit en gros, c'est qu'il ne
-devrait pas être là. Une slide = un titre, éventuellement un sous-titre, le visuel, rien
-d'autre. Pas de phrase d'explication, pas de note de lecture, pas de commentaire par
-jalon, pas de double chiffrage du même fait (le titre annonce, le visuel montre).
-
-À 5 rem, un titre tient en **deux lignes de 24 caractères maximum**. C'est la contrainte
-qui commande l'écriture : on raccourcit le titre, on ne réduit jamais la taille.
-Coupure par `<br>` explicite, jamais de mot orphelin, jamais trois lignes.
+Pas de nombre de lignes imposé : on ajuste la taille du titre et la longueur du texte
+pour que tout respire, sans jamais passer sous ces planchers.
 
 ## Typographie
 
@@ -89,7 +96,7 @@ Toujours utiliser `<em class="pc">%</em>` ou `<em class="eu">€</em>`.
 
 - Réutiliser deux fois de suite le même format sur le fil.
 - Un encart rectangulaire flottant **à l'intérieur** d'une zone graphique.
-- Une phrase narrative posée dans un graphique (les formats 01 et 02 sont là pour ça).
+- Une phrase posée à l'intérieur de la zone de dessin d'un graphique (le texte se met autour : au-dessus, à côté ou en dessous).
 - Un chiffre sans source.
 
 ## Inventer un 11e format

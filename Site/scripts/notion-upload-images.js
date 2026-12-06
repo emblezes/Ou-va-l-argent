@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-upload-images.js');
 /**
  * Upload toutes les images (Instagram, TikTok V, TikTok H) vers Notion "Liste des infographies"
  *

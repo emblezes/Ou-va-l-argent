@@ -14,6 +14,27 @@
 
 ---
 
+## Ligne éditoriale (v2, décembre 2026)
+
+Le compte n'est plus seulement un fil d'infographies. Il garde les graphiques, mais publie désormais **cinq types de contenus** :
+
+| Type | Ce que c'est | Format |
+|------|--------------|--------|
+| **Graphiques** | Infographies data (charte v2), comme avant | Visuel 1080×1080 / TikTok |
+| **Threads** | Fils X/Twitter de 5 à 12 posts qui déroulent un raisonnement chiffré | Texte, avec 1 à 3 visuels en appui |
+| **Politiques publiques étrangères** | Comprendre comment un autre pays organise un système (ex. la sécurité sociale en Suisse, les retraites en Suède, la santé aux Pays-Bas) et ce que la France peut en tirer | Thread ou article long + carrousel |
+| **Textes d'analyse** | Notes et articles où le texte prime sur le visuel | Article site / newsletter / post long |
+| **Programme de David Lisnard** | Mise en valeur sous l'angle data : analyse des propositions de David Lisnard, chiffrage, ce que chaque mesure changerait concrètement (budget, ménages, entreprises), comparaison avec la situation actuelle et les autres pays | Thread, article, graphiques |
+
+### Règles pour ces nouveaux formats
+
+- **Programme Lisnard** : mettre en valeur ses mesures sous l'angle data et expertise du média, jamais comme un tract. Formulation libre. Les chiffres restent sourcés et vérifiés, les calculs indiqués en source, et on n'attribue à Lisnard que des mesures vérifiées dans ses textes. Référence : série E dans `Templates/Réseaux sociaux/charte-v2/`.
+- **Comparaisons internationales** : toujours décrire le système étranger tel qu'il fonctionne (financement, prestations, gouvernance), puis le coût et les résultats, puis l'écart avec la France. Sources officielles du pays concerné, OCDE, Eurostat.
+- **Threads** : premier post autonome (le fait le plus fort), un chiffre sourcé par post, dernier post = conclusion + source principale.
+- **Signature** : le nom « Où Va l'Argent ? » reste en haut des visuels ; en bas, le pseudo **`@emblezes`** (X/Twitter) remplace `ouvalargent.com` et `@ouvalargentfr`.
+
+---
+
 ## Sécurité — Clés API
 
 Toutes les clés API et tokens sont stockés dans **`~/.zshrc`** (variables d'environnement). Les fichiers JSON de config (`telegram-config.json`, `notion-config.json`) **ne contiennent plus de secrets**.
@@ -31,6 +52,14 @@ Toutes les clés API et tokens sont stockés dans **`~/.zshrc`** (variables d'en
 | `FB_USER_TOKEN_LONGLIVED` | Long-lived user token (backup) |
 
 Les scripts utilisent le pattern : `process.env[KEY] || config_file_value` pour charger les clés.
+
+---
+
+## Notion (désactivé)
+
+Depuis décembre 2026, **plus aucun script ne remplit Notion**. Toutes les écritures passent par `Site/scripts/notion-guard.js`, coupé par défaut : les scripts `notion-*.js` et `upload-*-notion.js` s'arrêtent sans rien faire, et les pipelines (vidéo, OWID, WTF, renumérotation) sautent l'étape Notion. Pour réactiver ponctuellement : `OVLA_NOTION=on node scripts/<script>.js`.
+
+Pipelines supprimés en décembre 2026 : journaliste (articles + analyses), machine de contenu hebdomadaire, brief du matin.
 
 ---
 
@@ -126,7 +155,6 @@ Les agents sont situés dans `.claude/agents/` :
 4. **search-specialist** — Recherche les données les plus récentes et sources officielles
 5. **trend-scout** — Identifie les sujets tendance éco/finance
 6. **news-monitor** — Gère le pipeline automatisé (RSS → carrousels → Telegram)
-7. **journalist** — Journaliste économique, produit 2-3 articles/jour (news + analyses)
 
 ### Protocole de vérification
 
@@ -154,8 +182,6 @@ Tous dans `Site/scripts/` :
 | `notion-reupload-images.js` | Upload images (Instagram, TikTok V/H) vers Notion Calendrier Publications via API native Notion File Upload |
 | `notion-create-sources-db.js` | Créer/gérer la base Notion des sources |
 | `notion-update-sources-urls.js` | Mettre à jour les URLs des sources dans Notion |
-| `weekly-content-machine.js` | **Machine hebdomadaire** : veille profonde → 21 infographies/semaine → Notion + Telegram |
-| `article-journalist.js` | **Pipeline journaliste** : RSS → articles (Sonnet) → fact-check → hero + carousel Instagram → Telegram + Notion |
 | `owid-infographic.js` | **Infographie OWID** : URL Our World in Data → CSV → HTML style OVLA → 3 PNG → Notion |
 | `video-journalist.js` | **Pipeline vidéo** : sujet → script (Sonnet) → voix off ElevenLabs → Pexels + Kling (fal.ai) → Remotion MP4 1080×1920 + miniature Flux → Telegram + Notion |
 | `daily-photostat.js` | **Pipeline quotidien actu-short** : RSS 24h + banque stat choc OVLA → 10 infographies photo-stat (Pexels) → Telegram (8h, GitHub Actions) |
@@ -183,137 +209,6 @@ node scripts/daily-photostat.js               # run complet (Telegram + email)
 - Cloud : `.github/workflows/daily-photostat.yml` (cron `0 6 * * *` UTC + `workflow_dispatch`).
 - Secrets GitHub requis : `ANTHROPIC_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `PEXELS_API_KEY`.
 - Détails : agent `.claude/agents/daily-photostat.md`. **Remplace** l'ancien `daily-actu-photos.js` (cron 7h à retirer).
-
----
-
-## Pipeline Journaliste (Articles News)
-
-Le projet dispose d'un **pipeline journaliste** qui produit 2-3 articles/jour à partir de l'actualité RSS.
-
-### Types d'articles
-
-| Type | Longueur | Source | Fréquence |
-|------|----------|--------|-----------|
-| **News** | 500-800 mots | Actualité RSS | 2-3/jour |
-| **Analyse** | 1000-2000 mots | Infographies existantes | 2/semaine |
-
-### Script principal
-
-```bash
-cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site"
-
-# Pipeline complet (2-3 articles news)
-node scripts/article-journalist.js
-
-# Test sans envoi
-node scripts/article-journalist.js --dry-run
-
-# Article analyse depuis infographie
-node scripts/article-journalist.js --analyse=65-travail-noir
-
-# Nombre d'articles
-node scripts/article-journalist.js --count=2
-
-# Publier les articles validés vers le calendrier Notion
-node scripts/article-journalist.js --publish
-
-# Suggérer des analyses pour infographies récentes
-node scripts/article-journalist.js --suggest-analyses
-
-# Réinitialiser le cache
-node scripts/article-journalist.js --reset
-```
-
-### Flow de validation
-
-```
-RSS → Dédup (cache 72h) → Haiku sélectionne 2-3 sujets
-  → Sonnet rédige chaque article → Fact-check Haiku
-  → Image hero 1200×630 (Puppeteer)
-  → Haiku extrait 3 points clés → Carousel Instagram 5 slides 1080×1080
-  → Upload Notion (article + Image Hero + Insta 1-5) → Telegram
-  → Validation manuelle dans Notion → Statut "Validé"
-  → --publish → Calendrier Publications (avec Insta 1-5 + caption Instagram)
-  → n8n publie LinkedIn/Facebook + carousel Instagram
-```
-
-### Automatisation (cron)
-
-```bash
-# 8h30 et 18h30 (décalé de 30 min vs carrousels)
-30 8,18 * * * cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site" && node scripts/article-journalist.js >> /tmp/ovla-articles.log 2>&1
-
-# Publier les validés (30 min avant trigger n8n)
-30 8 * * * cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site" && node scripts/article-journalist.js --publish >> /tmp/ovla-articles.log 2>&1
-
-# Suggestions analyses (dimanche 20h)
-0 20 * * 0 cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site" && node scripts/article-journalist.js --suggest-analyses >> /tmp/ovla-articles.log 2>&1
-```
-
-### Modules
-
-```
-Site/scripts/journalist-modules/
-  shared-utils.js          ← Utilitaires partagés (Claude API, Telegram, cache, upload Notion)
-  article-writer.js        ← Rédaction via Claude Sonnet
-  fact-checker.js          ← Vérification automatisée (Haiku)
-  hero-generator.js        ← Images hero via Puppeteer (1200×630)
-  carousel-generator.js    ← Carousel Instagram (5 slides 1080×1080) via Haiku + Puppeteer
-  analysis-writer.js       ← Articles analyse depuis infographies
-  article-publisher.js     ← Pont Notion → Calendrier Publications → n8n (avec Insta 1-5)
-  telegram-validator.js    ← Validation via réponses Telegram (V2)
-```
-
-### Carousel Instagram (5 slides par article)
-
-Chaque article génère automatiquement un **carousel Instagram de 5 slides** (1080×1080) :
-
-| Slide | Contenu | Design |
-|-------|---------|--------|
-| **Slide 1** | Titre centré (105px) + badge catégorie | Logo €, gradient catégorie, grille |
-| **Slides 2-4** | Sous-titre (72px) + texte (46px) — 3 points clés Haiku | Barre accent à gauche, sous-titre blanc, marges 65px |
-| **Slide 5** | CTA : logo € géant + "Abonne-toi. Partage." | @ouvalargent centré |
-
-- **Logo** : identique aux infographies (€ 3.5rem + texte 1.7rem)
-- **Footer** : ouvalargent.com en JetBrains Mono 1.5rem
-- **Sous-titres toujours en blanc** (jamais en couleur accent pour lisibilité)
-- **Structure fichiers** : `Production interne/Réseaux Sociaux /Articles/YYYY-MM-DD/{slug}/`
-  - `hero.png` — Image hero (1200×630)
-  - `slide1.png` à `slide5.png` — Slides Instagram (1080×1080)
-  - `{Titre article}.pdf` — Carrousel LinkedIn (5 slides PDF, nommé avec le titre Notion)
-- **Notion** : champs `Image Hero`, `Insta 1` à `Insta 5`, `PDF LinkedIn` (type File) dans la base Articles
-
-### Base Notion "Articles News"
-
-À créer manuellement dans Notion, puis ajouter `ARTICLES_DB_ID` et `ARTICLES_DS_ID` dans `notion-config.json` et en variables d'env.
-
-| Propriété | Type |
-|-----------|------|
-| Titre | Title |
-| Slug | Rich text |
-| Type | Select (News, Analyse) |
-| Categorie | Select |
-| Date | Date |
-| Statut | Select (Brouillon, En validation, Validé, Publié, Rejeté) |
-| Contenu | Rich text |
-| Chapeau | Rich text |
-| Sources | Rich text |
-| Source URL | URL |
-| Image Hero | Files |
-| Insta 1 à Insta 5 | Files |
-| PDF LinkedIn | Files |
-| LinkedIn | Rich text |
-| Facebook | Rich text |
-| Tags | Multi-select |
-| Temps lecture | Number |
-| Fact-check | Checkbox |
-| Telegram Msg ID | Number |
-
-### Section News du site
-
-- **Liste** : `/news` — Filtres type/catégorie, cards avec hero image
-- **Article** : `/news/[slug]` — SEO dynamique, JSON-LD NewsArticle, partage social
-- **API** : `/api/articles` (GET, filtres) et `/api/articles/[slug]` (GET)
 
 ---
 
@@ -419,109 +314,6 @@ Dans `Production interne/Réseaux Sociaux /Articles/YYYY-MM-DD/{slug}/` :
 
 ---
 
-## Machine de contenu hebdomadaire (Weekly Content Machine)
-
-Le projet dispose d'un **pipeline hebdomadaire** qui produit automatiquement 21 infographies permanentes (3/jour × 7 jours) basées sur des sources institutionnelles profondes.
-
-### Workflow semi-automatique
-
-```
-Dimanche 22h  → --scrape   : Veille profonde (13 sources institutionnelles)
-Lundi 6h      → --plan     : Claude sélectionne 21 idées → plan envoyé sur Telegram
-[Validation]  : Éditer le JSON ou lancer directement --produce
-Lundi 8h      → --produce  : Génération 21 HTML + 63 PNG + 21 entrées Notion + Telegram
-```
-
-### Sources institutionnelles (75% France / 25% International)
-
-**France** : Les Echos, INSEE, Cour des Comptes, Banque de France, DREES, France Stratégie, OFCE, DGFiP, La Tribune
-**International** : Eurostat, BCE, OCDE, FMI
-
-Config dans `Site/scripts/weekly-sources.json`.
-
-### Script principal
-
-```bash
-cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site"
-
-# Phase 1 : Scraping profond (dimanche soir)
-node scripts/weekly-content-machine.js --scrape
-
-# Phase 2 : Plan de la semaine → Telegram (lundi matin)
-node scripts/weekly-content-machine.js --plan
-
-# Phase 3+4 : Production + publication (après validation)
-node scripts/weekly-content-machine.js --produce
-
-# Tout d'un coup (test)
-node scripts/weekly-content-machine.js --full --dry-run --count=3
-
-# Retry les infographies échouées
-node scripts/weekly-content-machine.js --retry-failed
-```
-
-### Automatisation (cron)
-
-```bash
-# Dimanche 22h : scraping profond
-0 22 * * 0 cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site" && node scripts/weekly-content-machine.js --scrape >> /tmp/ovla-weekly.log 2>&1
-
-# Lundi 6h : plan de la semaine
-0 6 * * 1 cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site" && node scripts/weekly-content-machine.js --plan >> /tmp/ovla-weekly.log 2>&1
-
-# Lundi 8h : production automatique
-0 8 * * 1 cd "/Users/emmanuelblezes/Documents/08_Où va l'argent /Site" && node scripts/weekly-content-machine.js --produce >> /tmp/ovla-weekly.log 2>&1
-```
-
-### Ce que produit le pipeline (par semaine)
-
-**Infographies :**
-- **21 fichiers HTML** dans `Sources HTML/` (infographies permanentes)
-- **63 fichiers PNG** (21 × 3 formats : Instagram, TikTok V, TikTok H)
-- Mise à jour automatique du tableau `INFOGRAPHICS` dans `batch-export-all.js`
-
-**Textes de publication :**
-- **21 posts LinkedIn** longs (300-500 mots, ton expert) → `Contenu Hebdo/{WEEK}/linkedin-posts.md`
-- **21 captions Instagram** (150-250 mots, engageantes) → `Contenu Hebdo/{WEEK}/instagram-captions.md`
-- **21 tweets** (< 280 chars) → `Contenu Hebdo/{WEEK}/tweets.md`
-- **1 newsletter complète** (800-1200 mots, prête pour Substack/Mailchimp) → `Contenu Hebdo/{WEEK}/newsletter.md`
-
-**Distribution :**
-- **21 entrées Notion** dans le calendrier de publication (statut "Prêt", textes pré-remplis)
-- **7 messages Telegram** quotidiens (3 PNG + textes LinkedIn/Instagram par jour)
-- **1 newsletter** envoyée sur Telegram
-- **1 rapport final** récapitulatif
-
-### Architecture modulaire
-
-```
-Site/scripts/
-  weekly-content-machine.js              ← Orchestrateur CLI
-  weekly-sources.json                    ← Config des 13 sources institutionnelles
-  weekly-modules/
-    deep-scraper.js                      ← Phase 1 : Scraping RSS/HTML
-    weekly-planner.js                    ← Phase 2 : Claude Haiku + Sonnet → plan
-    weekly-producer.js                   ← Phase 3 : HTML + PNG via Puppeteer
-    weekly-copywriter.js                 ← Phase 3b : Rédaction LinkedIn, Instagram, newsletter
-    weekly-publisher.js                  ← Phase 4 : Notion + Telegram
-```
-
-**Sortie fichiers :**
-```
-Production interne/Réseaux Sociaux /Contenu Hebdo/
-  2026-W09/
-    newsletter-2026-W09.md               ← Newsletter complète
-    linkedin-posts-2026-W09.md           ← 21 posts LinkedIn
-    instagram-captions-2026-W09.md       ← 21 captions Instagram
-    tweets-2026-W09.md                   ← 21 tweets
-```
-
-### Coût estimé
-
-~$3/semaine (~$12/mois) : 21 Sonnet (HTML) + 5 Sonnet (copywriting) + 1 Sonnet (newsletter) + 2 planner
-
----
-
 ## Infographies
 
 ### Deux types de contenu
@@ -537,7 +329,7 @@ Production interne/Réseaux Sociaux /Contenu Hebdo/
 |--------|------------|-------|--------|
 | **Instagram** | 1080×1080 (retina 2x) | 1:1 | Classique : logo haut, titre bas |
 | **TikTok Vertical** | 1080×1920 (retina 2x) | 9:16 | Titre en HAUT, bas libre pour visage |
-| **TikTok Horizontal** | 1080×600 (retina 2x) | ~16:9 | Titre TRÈS GROS centré + ouvalargent.com |
+| **TikTok Horizontal** | 1080×600 (retina 2x) | ~16:9 | Titre TRÈS GROS centré + @emblezes |
 
 ### Philosophie TikTok : PUNCHY et ULTRA-VISUEL
 
@@ -554,7 +346,7 @@ Sur TikTok, tout doit être **énorme, impactant et lisible en 0.5 seconde**. C'
 - **Logo CENTRÉ** : € en 2.8rem + texte 1.4rem, sur une ligne, centré au-dessus du titre
 - Tag masqué, titre 2.2rem
 - Barres verticales scalées ×0.45 via JS transform, barres fines (50px)
-- Footer ultra-compact (source 0.6rem + ouvalargent.com 0.85rem)
+- Footer ultra-compact (source 0.6rem + @emblezes 0.85rem)
 - Conçu pour être affiché sous le visage du présentateur
 
 ### Méthode de création (infographies permanentes)
@@ -591,7 +383,7 @@ L'ancien `template-multiformat.html` est conservé comme bibliothèque historiqu
 
 **Principe** : le graphique n'est qu'un format sur dix. On choisit d'abord la forme qui
 sert le fait, pas un pattern de graphique par défaut. Trois règles seulement sont
-non négociables : le logo en haut-gauche, le footer source + `ouvalargent.com`,
+non négociables : le logo en haut-gauche, le footer source + `@emblezes`,
 et une source vérifiée par chiffre. Le reste (fond, accent, composition, présence ou
 non d'un graphique) doit varier d'une publication à l'autre.
 
@@ -616,13 +408,11 @@ même format sur le fil.
 Bricolage Grotesque 700-800 · corps Inter · chiffres JetBrains Mono 800.
 Unités collées aux nombres via `<em class="pc">%</em>` / `<em class="eu">€</em>`.
 
-**Lisibilité sans zoom (règle qui prime)** : titre = **5 rem** (deux lignes de 24 caractères
-maximum, on raccourcit le texte plutôt que la police), kicker ≥ 1,75 rem, tout autre
-texte ≥ 2 rem, labels de graphique ≥ 26 px, source du footer 1,22 rem. Si un texte ne peut
-pas être écrit en gros, il ne doit pas être sur la slide. Titres coupés avec des `<br>`
-explicites, jamais de mot orphelin, jamais plus de trois lignes.
+**Lisibilité sans zoom** : titre ≥ 5 rem, tout autre texte ≥ 2 rem, labels de graphique ≥ 26 px, source du footer 1,22 rem.
 
-**Footer des infographies** : source à gauche, `ouvalargent.com` à droite. Plus de `@ouvalargentfr`.
+**Contenu libre** : La charte graphique (`Templates/Réseaux sociaux/charte-v2/CHARTE.md` + `GRAPHIQUES.md`) fixe l'identité visuelle : logo, footer @emblezes, titre centré, couleurs, typographie, formats, graphiques, tailles plancher. Le contenu est libre : une fois le sujet donné, l'agent choisit l'angle, et la formulation du titre. Par défaut, la slide est épurée : un titre et le visuel. Un sous-titre ou une note d'une ligne seulement si c'est indispensable ; jamais de paragraphe ni de chapô (référence : série E, serie-E-lisnard-10.html). Ton d'un média d'expertise, sérieux et sourcé, jamais celui d'un tract.
+
+**Footer des infographies** : source à gauche, `@emblezes` (pseudo X/Twitter) à droite. Le nom « Où Va l'Argent ? » reste en haut. Plus de `ouvalargent.com` ni de `@ouvalargentfr` en bas.
 
 **Propreté (contrôle automatique, obligatoire avant livraison)** :
 
@@ -668,7 +458,7 @@ rétrécit jamais la police**.
 - **Titre éditorial XXL** : `Instrument Serif 5.4rem`, `letter-spacing -1.8px`, `line-height 1.02`, centré, **un mot-clé en `italic` + couleur accent** (rouge le plus souvent). Le titre doit être l'élément textuel dominant.
 - **Sous-titre kicker** : UPPERCASE, `letter-spacing 1.5px`, `1.15rem`, gris secondaire (style "Le budget de l'État · 2025 · Milliards €")
 - **Zone graphique ÉNORME** : `flex: 1` → le graphique prend **tout l'espace restant** et doit être l'élément visuel dominant (cf. infographies 216, 220, 228 où la courbe/les barres remplissent ~55-60% de la slide)
-- **Footer compact** : source à gauche `0.95rem`, `ouvalargent.com` en `JetBrains Mono 1.5rem` cyan, `padding-top 18px`, `border-top` subtile
+- **Footer compact** : source à gauche `0.95rem`, `@emblezes` en `JetBrains Mono 1.5rem` cyan, `padding-top 18px`, `border-top` subtile
 
 **Style visuel** :
 - **Fond** : Gradient `#0a1220 → #142b48 → #0a1220` (bleu profond, plus bleu que l'ancien `#06080c`)
@@ -851,6 +641,7 @@ Site/scripts/               ← Tous les scripts Node.js
   telegram-config.json      ← Config sources RSS (secrets dans ~/.zshrc)
   notion-config.json        ← Config IDs Notion (secret dans ~/.zshrc)
   .veille-carousel-cache.json ← Cache déduplication (auto-géré)
-  .journalist-cache.json    ← Cache déduplication articles (72h, auto-géré)
-  journalist-modules/       ← Modules du pipeline journaliste
+  journalist-modules/shared-utils.js ← Utilitaires partagés (Claude API, Telegram), utilisés par la vidéo et OWID
+  editorial-line.js         ← Ligne éditoriale v2 injectée dans les prompts IA
+  notion-guard.js           ← Interrupteur Notion (coupé par défaut)
 ```

@@ -528,8 +528,7 @@ body{font-family:'Syne',sans-serif;background:#1a1a2e;display:flex;justify-conte
 <div class="context">${fact.context}</div>
 </div>
 <div class="website">
-    <span class="website-url">ouvalargent.com</span>
-    <span class="website-handle">@ouvalargentfr</span>
+    <span class="website-url">@emblezes</span>
 </div>
 </div></div></body></html>`;
 }
@@ -567,8 +566,7 @@ body{font-family:'Syne',sans-serif;background:#1a1a2e;display:flex;justify-conte
 <div class="explain">${text}</div>
 </div>
 <div class="website">
-    <span class="website-url">ouvalargent.com</span>
-    <span class="website-handle">@ouvalargentfr</span>
+    <span class="website-url">@emblezes</span>
 </div>
 </div></div></body></html>`;
 }
@@ -606,8 +604,7 @@ body{font-family:'Syne',sans-serif;background:#1a1a2e;display:flex;justify-conte
 <div class="equiv-value">${fact.equiv}</div>
 </div>
 <div class="website">
-    <span class="website-url">ouvalargent.com</span>
-    <span class="website-handle">@ouvalargentfr</span>
+    <span class="website-url">@emblezes</span>
 </div>
 </div></div></body></html>`;
 }
@@ -630,6 +627,7 @@ function uploadToCatbox(filePath) {
 }
 
 function notionRequest(method, endpoint, body) {
+  if (!require('./notion-guard').NOTION_ENABLED) return null;
   try {
     const r = execSync(`curl -s --max-time 15 -X ${method} "https://api.notion.com/v1/${endpoint}" -H "Authorization: Bearer ${NOTION_SECRET}" -H "Notion-Version: 2022-06-28" -H "Content-Type: application/json" -d '${JSON.stringify(body).replace(/'/g, "'\\''")}'`, { timeout: 20000 }).toString();
     return JSON.parse(r);

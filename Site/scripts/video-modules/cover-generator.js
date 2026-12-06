@@ -201,8 +201,7 @@ function coverHTMLComposite({ titre, categorie, accent, backgroundPath }) {
       <h1 class="title">${titre}</h1>
     </div>
     <div class="url">
-      <span class="url-value">ouvalargent.com</span>
-      <span class="url-handle">@ouvalargentfr</span>
+      <span class="url-value">@emblezes</span>
     </div>
   </div>
 </body>
@@ -334,7 +333,7 @@ async function generateCover({ titre, categorie, accent, topic, outputPath }) {
     composedBg = await createFallbackGradient({ accent: safeAccent, outputDir: path.dirname(outputPath) });
   }
 
-  // 4. Puppeteer overlay : titre + logo OVLA + ouvalargent.com
+  // 4. Puppeteer overlay : titre + logo OVLA + @emblezes
   const htmlPath = outputPath.replace(/\.png$/i, '.cover.html');
   fs.writeFileSync(
     htmlPath,

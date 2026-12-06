@@ -1,3 +1,4 @@
+require('./notion-guard').exitIfNotionDisabled('notion-update-sources-urls.js');
 /**
  * Met à jour la base Notion "Sources — Rapport Potentiel Minier Guyane"
  * avec les URLs détaillées des sources

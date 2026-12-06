@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-publish-infographic.js');
 /**
  * Publie une infographie dans le Calendrier Publications Notion :
  *   - crée l'entrée (titre, thème, type, statut, date, source, textes LinkedIn/Insta/Twitter/Facebook)

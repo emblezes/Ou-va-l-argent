@@ -108,8 +108,7 @@ async function run() {
           </div>
           <div class="title">L'État ne sait pas<br>gérer son argent</div>
           <div class="website">
-              <span class="website-url">ouvalargent.com</span>
-              <span class="website-handle">@ouvalargentfr</span>
+              <span class="website-url">@emblezes</span>
           </div>
         </div>
       </div>

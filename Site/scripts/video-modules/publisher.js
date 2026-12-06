@@ -43,6 +43,7 @@ async function publishVideoToTelegram({ videoPath, coverPath, titre, categorie, 
 }
 
 async function publishVideoToNotion({ videoPath, coverPath, script }) {
+  if (!require('../notion-guard').NOTION_ENABLED) return null;
   const config = loadConfig();
   const articlesDbId = config.ARTICLES_DB_ID;
   const notionSecret = process.env.NOTION_SECRET || config.NOTION_SECRET;

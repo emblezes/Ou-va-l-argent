@@ -22,6 +22,7 @@ const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 const { parseStringPromise } = require('xml2js');
+const { EDITORIAL_LINE } = require('./editorial-line');
 
 // ── Chemins ───────────────────────────────────────────
 const BASE = '/Users/emmanuelblezes/Documents/08_Où va l\'argent ';
@@ -225,6 +226,8 @@ async function step1_veille(articles, skipTelegram) {
   ).join('\n\n');
 
   const synthesisPrompt = `Tu es un analyste économique pour le média "Où va l'argent" (ouvalargent.com).
+
+${EDITORIAL_LINE}
 
 Voici les articles économiques du jour :
 
@@ -597,8 +600,7 @@ function generateDataInfographic(idea, name, num) {
             <div class="footer">
                 <div class="source">Sources : <span>${idea.source}</span></div>
                 <div class="website">
-                    <span class="website-url">ouvalargent.com</span>
-                    <span class="website-handle">@ouvalargentfr</span>
+                    <span class="website-url">@emblezes</span>
                 </div>
             </div>
         </div>

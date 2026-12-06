@@ -97,8 +97,7 @@ function generateActuHTML(opts) {
                 <div class="footer">
                     <div class="source">Source : <span>${source}</span></div>
                     <div class="website">
-                        <span class="website-url">ouvalargent.com</span>
-                        <span class="website-handle">@ouvalargentfr</span>
+                        <span class="website-url">@emblezes</span>
                     </div>
                 </div>
             </div>
@@ -134,7 +133,7 @@ async function exportSlide(browser, htmlPath, outputPath, width = 1080, height =
       // Remplacer le glow
       const glowEl = document.querySelector('.glow') || document.querySelector('[style*="radial-gradient"]');
       if (glowEl) glowEl.style.cssText = glowEl.style.cssText.replace(/background:[^;]+;/, 'background: ' + glow.replace('background: ', ''));
-      // Mettre à jour la couleur du lien ouvalargent.com
+      // Mettre à jour la couleur du handle @emblezes
       const urlEl = document.querySelector('.url') || document.querySelector('.website') || document.querySelector('[style*="ouvalargent"]');
       if (urlEl) urlEl.style.color = urlColor;
       // Mettre à jour le border-top du footer
@@ -271,7 +270,7 @@ async function exportSlide(browser, htmlPath, outputPath, width = 1080, height =
       // Masquer le header (logo/tag) — juste le titre et les données
       const header = document.querySelector('.header');
       if (header) header.style.display = 'none';
-      // Footer : garder seulement ouvalargent.com, centré en bas
+      // Footer : garder seulement @emblezes, centré en bas
       const footer = document.querySelector('.footer');
       if (footer) {
         footer.style.borderTop = 'none';

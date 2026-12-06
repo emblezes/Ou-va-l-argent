@@ -146,19 +146,7 @@ export const OvlaVideo: React.FC<{
                 textShadow: '0 3px 14px rgba(0,0,0,0.85), 0 0 8px rgba(0,0,0,0.6)',
               }}
             >
-              ouvalargent.com
-            </div>
-            <div
-              style={{
-                fontFamily: "'JetBrains Mono', monospace",
-                fontSize: 25,
-                color: '#ffffff',
-                fontWeight: 500,
-                letterSpacing: 0.5,
-                textShadow: '0 3px 14px rgba(0,0,0,0.85), 0 0 8px rgba(0,0,0,0.6)',
-              }}
-            >
-              @ouvalargentfr
+              @emblezes
             </div>
           </div>
         </AbsoluteFill>
@@ -232,18 +220,7 @@ export const OvlaVideo: React.FC<{
                   letterSpacing: 1,
                 }}
               >
-                ouvalargent.com
-              </div>
-              <div
-                style={{
-                  fontFamily: "'JetBrains Mono', monospace",
-                  fontSize: 58,
-                  color: '#ffffff',
-                  fontWeight: 500,
-                  letterSpacing: 1,
-                }}
-              >
-                @ouvalargentfr
+                @emblezes
               </div>
             </div>
           </AbsoluteFill>

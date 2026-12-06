@@ -251,7 +251,7 @@ window.drawFrame = function(progress) {
   ctx.textAlign = 'right';
   ctx.fillStyle = '#ff4757';
   ctx.font = "600 20px 'JetBrains Mono', monospace";
-  ctx.fillText('ouvalargent.com', ${SIZE} - 50, ${SIZE} - 28);
+  ctx.fillText('@emblezes', ${SIZE} - 50, ${SIZE} - 28);
 };
 </script>
 </body>

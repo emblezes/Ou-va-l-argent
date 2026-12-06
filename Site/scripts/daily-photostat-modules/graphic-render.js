@@ -1,7 +1,7 @@
 /**
  * graphic-render.js — rend des infographies GRAPHIQUES (courbe / barres / dot-plot / hero)
  * au format éditorial OVLA : logo € haut-gauche, titre centré HAUT (~5.4rem) sans sur-titre,
- * zone graphique énorme (chiffres gros), footer = métrique + source à gauche, ouvalargent.com à droite.
+ * zone graphique énorme (chiffres gros), footer = métrique + source à gauche, @emblezes à droite.
  *
  * Spec : { type:'line'|'bars'|'dot'|'hero', title, metric, source, accent, unit,
  *          points|bars|dots | figure+detail (hero), name }
@@ -112,7 +112,7 @@ function buildHTML(s) {
   <div class="logo"><span class="euro">€</span><span class="name">Où Va l'Argent ?</span></div>
   <div class="title">${s.title}</div>
   <div class="chart">${chart}</div>
-  <div class="footer"><div class="source">${footL}</div><div class="url">ouvalargent.com</div></div>
+  <div class="footer"><div class="source">${footL}</div><div class="url">@emblezes</div></div>
 </div></body></html>`;
 }
 

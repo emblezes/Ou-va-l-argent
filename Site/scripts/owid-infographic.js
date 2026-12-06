@@ -563,8 +563,7 @@ ${barsHTML}
             <div class="footer">
                 <div class="source">Source : <span>${owidData.source} · OWID · ${yearStr}</span></div>
                 <div class="website">
-                    <span class="website-url">ouvalargent.com</span>
-                    <span class="website-handle">@ouvalargentfr</span>
+                    <span class="website-url">@emblezes</span>
                 </div>
             </div>
         </div>
@@ -1072,8 +1071,7 @@ function generateEvolutionHTML(owidData, title, colorScheme, countryCodes) {
             <div class="footer">
                 <div class="source">Source : <span>${owidData.source} · OWID · ${minYear}-${maxYear}</span></div>
                 <div class="website">
-                    <span class="website-url">ouvalargent.com</span>
-                    <span class="website-handle">@ouvalargentfr</span>
+                    <span class="website-url">@emblezes</span>
                 </div>
             </div>
         </div>
@@ -1205,7 +1203,7 @@ async function main() {
     console.log(`\n✅ 3 PNG exportées !`);
 
     // 5. Upload to Notion if requested
-    if (args.notion) {
+    if (args.notion && require('./notion-guard').NOTION_ENABLED) {
       console.log(`\n📤 Upload Notion...`);
       const { execSync } = require('child_process');
       const num = name.match(/^(\d+)/)?.[1];

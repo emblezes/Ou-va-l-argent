@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./notion-guard').exitIfNotionDisabled('notion-update-descriptions.js');
 /**
  * Met à jour les descriptions Instagram, LinkedIn, Facebook X, TikTok
  * dans la base Notion "Liste des infographies"
