@@ -1,10 +1,8 @@
 # Tweet long (X) — à publier avec `infographie-sante-france-pays-bas.png`
 
-« Aux Pays-Bas, je payais 139,95 € par mois pour ma santé. »
+Le système de santé français coûte plus cher que celui des Pays-Bas : 150 € de plus par mois pour un salaire moyen.
 
-Le témoignage diffusé hier par franceinfo est exact. Il ne montre qu'un quart de la facture.
-
-Nous avons refait le calcul complet pour un salarié payé au salaire moyen français : 3 602 € brut par mois, célibataire, règles 2026 des deux pays, part employeur comprise.
+Le calcul porte sur un salarié célibataire payé 3 602 € brut par mois, avec les règles 2026 des deux pays, part employeur comprise.
 
 🇫🇷 France : 728 € par mois
 • 403 € de cotisation maladie patronale (13 % du brut, allègements déduits)
@@ -20,7 +18,11 @@ Nous avons refait le calcul complet pour un salarié payé au salaire moyen fran
 
 Écart : 150 € par mois, 1 800 € par an.
 
-Il ne vient pas de la prime, que le Français ne paie pas. Il vient de la cotisation sur le salaire, deux fois plus lourde en France.
+Aux Pays-Bas, l'assurance maladie est obligatoire et gérée par des assureurs privés en concurrence. L'État fixe le panier de soins, et un assureur ne peut ni refuser un assuré ni faire varier le prix selon l'âge ou la santé.
+
+La prime de 157 € est la partie visible. Elle ne pèse qu'un quart de la facture. Le reste passe, comme en France, par l'employeur et par l'impôt.
+
+L'écart avec la France vient de la cotisation sur le salaire : elle est deux fois plus lourde chez nous.
 
 Quatre choses à savoir avant de conclure :
 
@@ -32,9 +34,7 @@ Quatre choses à savoir avant de conclure :
 
 4. Les 728 € français ne couvrent pas la dépense : l'assurance maladie prévoit 13,8 Md€ de déficit en 2026, environ 200 € par habitant reportés sur la dette.
 
-Au niveau du pays, la santé pèse 10,0 % du PIB aux Pays-Bas et 11,5 % en France (OCDE, 2024). L'écart est de 1,5 point, pas de 2.
-
-David Lisnard, qui s'inspire de ce modèle, n'en reprend ni la prime forfaitaire ni la franchise : sa cotisation resterait proportionnelle au revenu. Son taux n'est pas encore chiffré.
+Au niveau du pays, la santé pèse 10,0 % du PIB aux Pays-Bas et 11,5 % en France (OCDE, 2024).
 
 Méthode : les allègements généraux sont déduits des deux côtés (réduction générale en France, crédits d'impôt aux Pays-Bas). Sans eux, l'écart tombe à 40 € par mois, parce que les Pays-Bas cotisent beaucoup plus pour la dépendance. Les impôts affectés à la santé ne sont pas comptés.
 
@@ -44,8 +44,8 @@ Sources : INSEE, Urssaf, DREES, Belastingdienst, Rijksoverheid, Sénat (étude L
 
 ## Version courte (280 caractères)
 
-Santé : pour un salaire moyen (3 602 € brut), la France prélève 728 € par mois, les Pays-Bas 578 €, part employeur comprise.
+Le système de santé français coûte plus cher que celui des Pays-Bas.
 
-Les 139,95 € de prime cités hier ne sont qu'un quart de la facture néerlandaise.
+Pour un salaire moyen (3 602 € brut), la France prélève 728 € par mois, les Pays-Bas 578 €, part employeur comprise.
 
-Le détail 👇
+Soit 1 800 € d'écart par an. Le détail 👇
