@@ -4,17 +4,17 @@
 
 ## L'essentiel
 
-Pour un salarié célibataire du privé payé au salaire moyen français (3 602 € brut par mois), la santé et la dépendance coûtent **728 € par mois en France**, part employeur comprise. Le même salaire soumis aux règles néerlandaises paierait **578 €**. L'écart est de **150 € par mois, soit 1 800 € par an**.
+Pour un salarié célibataire du privé payé au salaire médian français (2 190 € net, soit environ 2 800 € brut par mois), la santé et la dépendance coûtent **523 € par mois en France**, part employeur comprise. Le même salaire soumis aux règles néerlandaises paierait **392 €**. L'écart est de **131 € par mois, soit près de 1 600 € par an**.
 
-L'écart ne vient pas de la prime d'assurance, que le Néerlandais paie de sa poche et que le Français ne connaît pas. Il vient de la cotisation assise sur le salaire : 13 % en France, 6,10 % aux Pays-Bas.
+L'écart vient d'abord de la cotisation assise sur le salaire : 13 % en France, 6,10 % aux Pays-Bas. À ce niveau de revenu, le salarié néerlandais touche en plus une allocation qui paie plus de la moitié de sa prime d'assurance.
 
-Ce résultat dépend d'une convention de calcul (voir « Trois façons de compter »). Selon la méthode, l'écart va de 40 à 200 € par mois, toujours dans le même sens.
+Ce résultat dépend d'une convention de calcul (voir « Trois façons de compter »). Avec les montants réellement dus, la France est plus chère de 131 €. Avec les barèmes bruts, avant allègements et aides, ce sont les Pays-Bas qui deviennent plus chers de 25 €.
 
 ## Pourquoi cette comparaison
 
 David Lisnard cite les Pays-Bas en exemple : « Les Pays-Bas ont décidé de mettre en concurrence la Sécurité sociale », « le système coûte deux points de PIB en moins » (propos rapportés par LCP, 10/12/2026). Le 14 décembre, franceinfo a diffusé le témoignage d'une Française ayant vécu sept ans aux Pays-Bas : « Pour l'année 2024, je payais 139,95 € par mois. »
 
-Ce chiffre est exact mais partiel. Les 139,95 € sont la prime versée à l'assureur. Ils représentent environ un quart de ce que le système de santé néerlandais prélève sur un salaire moyen. Le reste est invisible pour l'assuré, comme en France : il passe par l'employeur et par l'impôt sur le revenu.
+Ce chiffre est exact mais partiel. Les 139,95 € sont la prime versée à l'assureur. Ils ne sont qu'une partie de ce que le système de santé néerlandais prélève sur un salaire. Le reste est invisible pour l'assuré, comme en France : il passe par l'employeur et par l'impôt sur le revenu.
 
 ## Comment fonctionne le système néerlandais
 
@@ -35,49 +35,57 @@ Le panier de base exclut les soins dentaires des adultes et l'essentiel de la ki
 
 ## Le calcul, poste par poste
 
-Hypothèses : salarié célibataire, 43 224 € brut par an (salaire moyen du privé en équivalent temps plein, INSEE, 2024), règles 2026 des deux pays.
+Hypothèses : salarié célibataire non cadre, 2 800 € brut par mois, soit 33 600 € par an. Ce brut correspond au salaire net médian du privé en équivalent temps plein (2 190 €, INSEE, 2024) ; l'INSEE ne publie pas le médian en brut, la conversion est faite avec le simulateur de l'Urssaf. Règles 2026 des deux pays.
 
-### France : 8 742 € par an, 728 € par mois
+### France : 6 281 € par an, 523 € par mois
 
 | Poste | Calcul | Par an | Par mois |
 |---|---|---|---|
-| Cotisation maladie employeur | 13 % du brut (5 619 €), moins la part de la réduction générale qui lui revient (785 €) | 4 834 € | 403 € |
-| CSG affectée à la maladie | 4,25 points sur 9,2, assiette 98,25 % du brut | 1 805 € | 150 € |
+| Cotisation maladie employeur | 13 % du brut (4 368 €), moins la part de la réduction générale qui lui revient (1 354 €) | 3 014 € | 251 € |
+| CSG affectée à la maladie | 4,25 points sur 9,2, assiette 98,25 % du brut | 1 403 € | 117 € |
 | Complémentaire et reste à charge | contrat collectif 68 €/mois, part employeur incluse (DREES) + reste à charge moyen 292 €/an (DREES, 2024) | 1 108 € | 92 € |
-| Dépendance | CSG affectée à la CNSA (2,08 points) + contribution solidarité autonomie (0,3 %) | 995 € | 83 € |
+| Dépendance | CSG affectée à la CNSA (2,08 points) + contribution solidarité autonomie (0,3 %) | 756 € | 63 € |
 
-### Pays-Bas : 6 935 € par an, 578 € par mois
+### Pays-Bas : 4 702 € par an, 392 € par mois
 
 | Poste | Calcul | Par an | Par mois |
 |---|---|---|---|
-| Cotisation employeur (Zvw) | 6,10 % du brut | 2 637 € | 220 € |
-| Prime nominale | moyenne 2026 selon le gouvernement néerlandais | 1 884 € | 157 € |
+| Cotisation employeur (Zvw) | 6,10 % du brut | 2 050 € | 171 € |
+| Prime nominale, allocation déduite | prime moyenne 2026 (1 884 €) moins l'allocation santé à ce revenu (1 020 €) | 864 € | 72 € |
 | Franchise et complémentaire | franchise au maximum (385 €) + complémentaire type dentaire et kiné (33,90 €/mois) | 792 € | 66 € |
-| Dépendance (Wlz) | 9,65 % × 38 883 € (3 752 €), moins la part Wlz des crédits d'impôt (2 130 €) | 1 622 € | 135 € |
+| Dépendance (Wlz) | 9,65 % du revenu (3 242 €), moins la part Wlz des crédits d'impôt (2 246 €) | 997 € | 83 € |
 
-Deux choix ont été faits en défaveur des Pays-Bas pour que l'écart soit un plancher : la franchise est comptée à son maximum (alors que tous les assurés ne l'épuisent pas) et une complémentaire est ajoutée d'office. Côté français, le reste à charge est une moyenne.
+Allocation santé (zorgtoeslag) : prime de référence 2 119 € moins 1,912 % du revenu seuil (29 736 €) et 13,73 % du revenu au-delà, soit 85 € par mois à 33 600 € de revenu.
+
+Deux choix ont été faits en défaveur des Pays-Bas : la franchise est comptée à son maximum (alors que tous les assurés ne l'épuisent pas) et une complémentaire est ajoutée d'office. Côté français, le reste à charge est une moyenne.
 
 ## Trois façons de compter
 
 | Méthode | France | Pays-Bas | Écart |
 |---|---|---|---|
-| Montants réellement dus, santé + dépendance (retenue pour le graphique) | 728 € | 578 € | 150 € |
-| Santé seule, sans la dépendance | 646 € | 443 € | 203 € |
-| Barèmes bruts, avant réduction générale (France) et crédits d'impôt (Pays-Bas) | 795 € | 755 € | 40 € |
+| Montants réellement dus, santé + dépendance (retenue pour le graphique) | 523 € | 392 € | France + 131 € |
+| Santé seule, sans la dépendance | 460 € | 309 € | France + 151 € |
+| Barèmes bruts, avant réduction générale (France), crédits d'impôt et allocation (Pays-Bas) | 639 € | 664 € | Pays-Bas + 25 € |
 
-La troisième ligne mérite une explication. En France, la réduction générale des cotisations patronales (5,55 % du brut à ce niveau de salaire) n'est pas rattachée à une cotisation précise ; nous l'avons répartie au prorata des taux. Aux Pays-Bas, la loi répartit elle-même les crédits d'impôt entre l'impôt et les cotisations. Dans les deux cas, l'État compense le manque à gagner des caisses par l'impôt. Si l'on ignore ces allègements, la cotisation dépendance néerlandaise (313 € par mois au barème) efface presque tout l'écart.
+La troisième ligne mérite une explication. Au salaire médian, les allègements pèsent lourd des deux côtés. En France, la réduction générale des cotisations patronales atteint 12,3 % du brut ; elle n'est pas rattachée à une cotisation précise, nous l'avons répartie au prorata des taux. Aux Pays-Bas, la loi répartit elle-même les crédits d'impôt entre l'impôt et les cotisations, et l'allocation santé est versée directement à l'assuré. Dans les deux pays, l'État compense par l'impôt. Si l'on ignore tout cela, la cotisation dépendance néerlandaise (270 € par mois au barème) fait passer les Pays-Bas devant la France.
+
+Autrement dit : le salarié médian et son employeur paient moins aux Pays-Bas, mais une partie de la différence est prise en charge par le contribuable néerlandais.
 
 Les Pays-Bas consacrent en effet beaucoup plus d'argent public que la France à la dépendance : 41,9 Md€ pour la Wlz en 2026, pour 18 millions d'habitants, contre un objectif de dépenses de 43,6 Md€ pour la branche autonomie française, pour 68 millions.
+
+### Et au salaire moyen ?
+
+Au salaire moyen (3 602 € brut, INSEE, 2024), le salarié néerlandais ne touche plus d'allocation et les allègements français sont plus faibles : 728 € par mois en France, 578 € aux Pays-Bas, soit 150 € d'écart. Aux barèmes bruts, 795 € contre 755 €.
 
 ## Ce que le calcul ne dit pas
 
 **Les arrêts maladie.** La cotisation maladie française finance aussi les indemnités journalières (17,8 Md€ avec les accidents du travail, selon le Sénat). Aux Pays-Bas, c'est l'employeur qui maintient au moins 70 % du salaire pendant deux ans. Ce coût existe, il n'apparaît dans aucune cotisation.
 
-**Le déficit.** Les 728 € français ne couvrent pas la dépense : la branche maladie prévoit 13,8 Md€ de déficit en 2026 (LFSS 2026), environ 200 € par habitant reportés sur la dette sociale.
+**Le déficit.** Les 523 € français ne couvrent pas la dépense : la branche maladie prévoit 13,8 Md€ de déficit en 2026 (LFSS 2026), environ 200 € par habitant reportés sur la dette sociale.
 
 **L'impôt.** Les deux systèmes reçoivent des recettes fiscales non comptées ici : TVA affectée à l'assurance maladie en France, dotations du budget de l'État aux Pays-Bas. Le gouvernement néerlandais chiffre le coût total de la santé à 7 369 € par adulte en 2026, tous canaux confondus (budget du ministère de la Santé, cité par Zorgwijzer).
 
-**Les bas salaires.** La prime néerlandaise est forfaitaire : 157 € au SMIC comme à 10 000 € par mois. L'allocation santé corrige cet effet jusqu'à 40 857 € de revenu, pas au-delà.
+**Les classes moyennes supérieures.** La prime néerlandaise est forfaitaire : 157 € au SMIC comme à 10 000 € par mois. L'allocation santé corrige cet effet jusqu'à 40 857 € de revenu ; juste au-dessus, l'assuré paie la prime entière.
 
 **La tendance.** La prime moyenne est passée d'environ 1 200 € en 2016 à 1 752 € en 2024 (Sénat, étude LC 340) puis 1 884 € en 2026. La franchise monte à 400 € en 2027.
 
@@ -118,11 +126,12 @@ La comparaison ci-dessus décrit donc le système néerlandais tel qu'il existe,
 
 Points confirmés seulement par une source secondaire, à relire à la source :
 
-1. **Répartition de la CSG** (4,25 points pour la maladie, 2,08 pour l'autonomie) : confirmée par budget-france.fr d'après la Commission des comptes de la Sécurité sociale ; l'article L131-8 du code de la sécurité sociale n'a pas pu être ouvert sur Légifrance. Elle pèse 233 € sur les 728 €.
+1. **Répartition de la CSG** (4,25 points pour la maladie, 2,08 pour l'autonomie) : confirmée par budget-france.fr d'après la Commission des comptes de la Sécurité sociale ; l'article L131-8 du code de la sécurité sociale n'a pas pu être ouvert sur Légifrance. Elle pèse 180 € sur les 523 €.
 2. **Coefficient de la réduction générale** : deux valeurs du paramètre circulent (0,3773 dans le décret, 0,3781 sur service-public). L'effet sur le résultat est inférieur à 1 € par mois.
 3. **Complémentaire néerlandaise à 33,90 €** : c'est un contrat type relevé par Zorgwijzer, pas une moyenne officielle.
 4. **Complémentaire française à 68 €** : assuré de référence d'un contrat collectif (DREES, édition 2024). Une valeur de 74 € (enquête 2023) a été vue mais non retrouvée.
-5. **Salaire moyen** : l'INSEE aurait publié le chiffre 2025 (3 693 € brut, Insee Première n° 2132, octobre 2026), non relu à la source. Avec ce salaire, l'écart passe de 150 à environ 165 € par mois (750 € contre 585 €).
+5. **Salaire médian en brut** : l'INSEE ne publie que le net (2 190 € en 2024). Les 2 800 € brut sont une conversion pour un non-cadre. L'INSEE aurait publié les salaires 2025 en octobre 2026 (Insee Première n° 2132), non relus à la source.
 6. **Dépense par habitant OCDE** (8 436 et 7 367 dollars) et **coût par adulte néerlandais** (7 369 €) : repris de résumés, pages d'origine inaccessibles.
 7. **Citations de David Lisnard** : rapportées par LCP et franceinfo, non vérifiées sur les enregistrements.
 8. **Témoignage à 139,95 €** : plausible (les contrats les moins chers de 2024 allaient de 132 à 139 € par mois, la moyenne était d'environ 146 €), non vérifiable en tant que tel.
+9. **Allocation santé néerlandaise** : les paramètres 2026 (2 119 €, 1,912 %, 13,73 %, seuil 29 736 €) viennent de résumés du texte officiel et recoupent les montants publiés par Zorgwijzer et Overstappen (69 € par mois à 35 000 €, 103 € à 32 000 €). Le simulateur officiel n'a pas pu être consulté. Elle pèse 85 € par mois dans le résultat.
