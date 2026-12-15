@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8">
+<title>Santé : France et Pays-Bas au salaire moyen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg-deep:#0a1220;--bg-mid:#142b48;--text-primary:#f2f6fa;--text-secondary:#8fa3b6;--text-muted:#4a5a6a;--red:#ff4757;--cyan:#00d4ff;--gold:#ffd700;--border:rgba(255,255,255,.10);
+--font-logo:'Instrument Serif',serif;--font-display:'Bricolage Grotesque',sans-serif;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0b0b12;font-family:var(--font-body);padding:2rem;display:flex;flex-direction:column;align-items:center;gap:2rem}
+.slide{width:1080px;height:1080px;position:relative;overflow:hidden;color:var(--text-primary)}
+.bg{position:absolute;inset:0;background:linear-gradient(145deg,var(--bg-deep) 0%,var(--bg-mid) 50%,var(--bg-deep) 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.04) 1px,transparent 1px);background-size:40px 40px}
+.glow{position:absolute;border-radius:50%}
+.glow.a{width:780px;height:780px;top:-250px;right:-230px;background:radial-gradient(circle,rgba(0,212,255,.13) 0%,transparent 70%)}
+.glow.b{width:540px;height:540px;bottom:-180px;left:-170px;background:radial-gradient(circle,rgba(255,71,87,.08) 0%,transparent 70%)}
+.wrap{position:relative;z-index:2;height:100%;padding:40px 52px 26px;display:flex;flex-direction:column}
+.logo{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.logo i{font-family:var(--font-logo);font-size:4.2rem;color:var(--cyan);line-height:.9;font-style:normal}
+.logo b{font-family:var(--font-logo);font-size:2rem;font-style:italic;font-weight:400;color:#fff;line-height:1}
+.title{font-family:var(--font-display);font-weight:800;font-size:5rem;line-height:1.02;letter-spacing:-1.6px;text-align:center;margin-top:16px}
+.sub{font-family:var(--font-body);font-size:2rem;font-weight:600;color:var(--text-secondary);text-align:center;margin-top:12px}
+.red{color:var(--red)}
+.chart{flex:1;display:flex;align-items:center;justify-content:center}
+.chart svg{width:976px;height:540px;display:block}
+svg text{font-family:var(--font-body)}
+.v{font-family:var(--font-mono);font-weight:800;font-size:36px;fill:#f2f6fa}
+.v.hi{font-size:46px;fill:var(--red)}
+.in{font-family:var(--font-mono);font-weight:800;font-size:28px;fill:#0a1220}
+.cat{font-weight:700;font-size:28px}
+.cty{font-family:var(--font-display);font-weight:800;font-size:34px;fill:#f2f6fa}
+.cty.hi{fill:var(--red)}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;padding-top:16px;margin-top:auto;border-top:1px solid var(--border);flex-shrink:0}
+.foot .src{font-size:1.22rem;color:var(--text-muted);max-width:770px;line-height:1.4}
+.foot .src span{color:var(--text-secondary)}
+.foot .url{font-family:var(--font-mono);font-size:1.65rem;font-weight:700;color:var(--cyan)}
+</style></head><body>
+<div class="slide" data-name="sante-fr-nl"><div class="bg"></div><div class="grid"></div><div class="glow a"></div><div class="glow b"></div><div class="wrap">
+<div class="logo"><i>€</i><b>Où Va l'Argent ?</b></div>
+<div class="title">Le système de santé<br>français coûte <span class="red">plus cher</span><br>que celui des Pays-Bas</div>
+<div class="sub">Par mois, pour 2 500 € net, part employeur comprise</div>
+<div class="chart"><svg viewBox="0 0 976 540"><rect x="278" y="259.5" width="180" height="215.5" rx="4" fill="#00d4ff"/><text class="in" x="368" y="377.3" text-anchor="middle">331 €</text><text class="cat" x="262" y="377.3" text-anchor="end" style="fill:#00d4ff">Employeur</text><rect x="278" y="171.3" width="180" height="85.3" rx="4" fill="#ffd700"/><text class="in" x="368" y="223.9" text-anchor="middle">134 €</text><text class="cat" x="262" y="223.9" text-anchor="end" style="fill:#ffd700">CSG santé</text><rect x="278" y="110.2" width="180" height="58.0" rx="4" fill="#ff9f43"/><text class="in" x="368" y="149.2" text-anchor="middle">92 €</text><text class="cat" x="262" y="149.2" text-anchor="end" style="fill:#ff9f43">Mutuelle + frais</text><rect x="278" y="62.0" width="180" height="45.2" rx="4" fill="#93b0c8"/><text class="in" x="368" y="94.6" text-anchor="middle">73 €</text><text class="cat" x="262" y="94.6" text-anchor="end" style="fill:#93b0c8">Dépendance</text><text class="v hi" x="368" y="44.0" text-anchor="middle">630 €</text><text class="cty hi" x="368" y="522" text-anchor="middle">France</text><rect x="494" y="349.0" width="180" height="126.0" rx="4" fill="#00d4ff"/><text class="in" x="584" y="422.0" text-anchor="middle">195 €</text><text class="cat" x="690" y="422.0" text-anchor="start" style="fill:#00d4ff">Employeur</text><rect x="494" y="265.2" width="180" height="80.9" rx="4" fill="#ffd700"/><text class="in" x="584" y="315.6" text-anchor="middle">127 €</text><text class="cat" x="690" y="315.6" text-anchor="start" style="fill:#ffd700">Prime, aide déduite</text><rect x="494" y="221.6" width="180" height="40.6" rx="4" fill="#ff9f43"/><text class="in" x="584" y="251.9" text-anchor="middle">66 €</text><text class="cat" x="690" y="251.9" text-anchor="start" style="fill:#ff9f43">Franchise, mutuelle</text><rect x="494" y="138.0" width="180" height="80.6" rx="4" fill="#93b0c8"/><text class="in" x="584" y="188.3" text-anchor="middle">126 €</text><text class="cat" x="690" y="188.3" text-anchor="start" style="fill:#93b0c8">Dépendance</text><text class="v " x="584" y="120.0" text-anchor="middle">515 €</text><text class="cty " x="584" y="522" text-anchor="middle">Pays-Bas</text><line x1="238" y1="478" x2="714" y2="478" stroke="rgba(255,255,255,.25)" stroke-width="2"/></svg></div>
+<div class="foot"><div class="src">Source : <span>INSEE, Urssaf, DREES, Belastingdienst, Rijksoverheid · règles 2026, salarié célibataire à 3 200 € brut, hors impôts affectés à la santé</span></div><div class="site"><span class="url">@emblezes</span></div></div>
+</div></div></body></html>
