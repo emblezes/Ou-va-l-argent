@@ -1,4 +1,4 @@
-# Santé : ce que paie un salaire moyen en France et aux Pays-Bas
+# Santé : ce que paie un salaire médian en France et aux Pays-Bas
 
 *Texte d'analyse · 15 décembre 2026 · visuel : `infographie-sante-france-pays-bas.png`*
 
