@@ -1,49 +1,43 @@
 # Tweet long (X) — à publier avec `infographie-sante-france-pays-bas.png`
 
-Le système de santé français coûte plus cher que celui des Pays-Bas : 131 € de plus par mois pour un salaire médian.
+Les Pays-Bas soignent aussi bien que la France, avec un meilleur accès aux soins, pour moins cher. Voici d'où vient l'écart.
 
-Le calcul porte sur un salarié célibataire payé 2 800 € brut par mois (2 190 € net, le salaire médian du privé), avec les règles 2026 des deux pays, part employeur comprise.
+D'abord le constat. Un salarié au salaire médian (2 800 € brut) et son employeur paient 523 € par mois pour la santé en France. Avec les règles néerlandaises, ce serait 392 €. Soit 131 € de moins chaque mois.
 
-🇫🇷 France : 523 € par mois
-• 251 € de cotisation maladie patronale (13 % du brut, allègements déduits)
-• 117 € de CSG affectée à l'assurance maladie
-• 92 € de mutuelle et de reste à charge
-• 63 € pour la dépendance
+À l'échelle du pays : 11,3 % du PIB en France, 10,1 % aux Pays-Bas. Et l'écart réel est plus grand, car les Pays-Bas dépensent beaucoup plus que nous pour la dépendance (3,0 % du PIB contre 1,8 %). Hors dépendance, la santé coûte 9,6 % du PIB en France et 7,1 % aux Pays-Bas. Rapporté à notre PIB, cela représente environ 70 Md€ par an.
 
-🇳🇱 Pays-Bas : 392 € par mois
-• 171 € de cotisation patronale (6,10 % du brut)
-• 72 € de prime d'assurance (157 € de prime, moins 85 € d'allocation santé)
-• 66 € de franchise (385 € par an au maximum) et de complémentaire
-• 83 € pour la dépendance
+Pour quel résultat ?
 
-Écart : 131 € par mois, près de 1 600 € par an.
+• Mortalité évitable grâce aux soins : 59 décès pour 100 000 habitants en France, 60 aux Pays-Bas. Égalité.
+• Renoncement aux soins (coût, délai ou distance) : 3,7 % des Français, 0,5 % des Néerlandais. Sept fois moins.
+• L'espérance de vie reste plus élevée en France (83,0 ans contre 81,9).
 
-Aux Pays-Bas, l'assurance maladie est obligatoire et gérée par des assureurs privés en concurrence. L'État fixe le panier de soins, et un assureur ne peut ni refuser un assuré ni faire varier le prix selon l'âge ou la santé.
+Même qualité de soins, accès nettement meilleur, facture plus basse. Quatre différences de système l'expliquent.
 
-L'écart avec la France vient surtout de la cotisation sur le salaire : elle est deux fois plus lourde chez nous.
+1. Un seul payeur par patient. En France, chaque soin est remboursé deux fois : par la Sécu, puis par la mutuelle. Deux circuits, deux gestions. Aux Pays-Bas, un seul assureur couvre tout le panier de base. Résultat : les frais de gestion absorbent 5,1 % de la dépense de santé en France, 3,1 % aux Pays-Bas. C'est 8 Md€ d'écart.
 
-Quatre choses à savoir avant de conclure :
+2. Le généraliste est la porte d'entrée. Aux Pays-Bas, on ne consulte pas un spécialiste ni l'hôpital sans passer par son médecin de famille, dont la consultation est gratuite et hors franchise. Conséquence : 221 lits d'hôpital pour 100 000 habitants, contre 534 en France.
 
-1. La prime néerlandaise est forfaitaire : 157 € par mois quel que soit le revenu. Une allocation la réduit jusqu'à 40 857 € de revenu annuel. Juste au-dessus, on paie la prime entière.
+3. Moins de médicaments et de matériel médical. Ils pèsent 17 % de la dépense de santé française, 10 % de la néerlandaise.
 
-2. Le panier de base néerlandais exclut le dentaire des adultes et l'essentiel de la kiné. 81 % des assurés prennent une complémentaire.
+4. Un système obligé d'être à l'équilibre. Les assureurs néerlandais sont en concurrence, ne peuvent refuser personne et doivent couvrir leurs dépenses avec leurs recettes. Quand les soins coûtent plus, la prime monte l'année suivante, et tout le monde le voit. En France, l'assurance maladie a fini 2025 avec 15,9 Md€ de déficit, envoyés à la dette.
 
-3. La cotisation française finance aussi les arrêts maladie. Aux Pays-Bas, c'est l'employeur qui maintient 70 % du salaire pendant deux ans.
+Ce modèle a un prix. L'assuré paie une prime de 157 € par mois, la même pour tous, réduite par une allocation sous 40 857 € de revenu annuel, et une franchise de 385 € par an. Le dentaire des adultes et la kiné sont hors panier de base. Le reste à charge atteint 12 % de la dépense, contre 10 % en France. Et les délais en santé mentale dépassent souvent la norme.
 
-4. Les 523 € français ne couvrent pas la dépense : l'assurance maladie prévoit 13,8 Md€ de déficit en 2026, environ 200 € par habitant reportés sur la dette.
+Mais l'État y garde la main sur l'essentiel : il fixe le panier de soins, interdit de sélectionner les assurés et de faire varier le prix selon l'âge ou la santé.
 
-Au niveau du pays, la santé pèse 10,0 % du PIB aux Pays-Bas et 11,5 % en France (OCDE, 2024).
+La leçon néerlandaise n'est pas de moins soigner. Elle est de payer une seule fois la gestion, de passer par le généraliste avant l'hôpital, et de s'interdire le déficit.
 
-Méthode : on compte ce qui est réellement dû, après allègements de cotisations en France, crédits d'impôt et allocation santé aux Pays-Bas. Aux barèmes bruts, avant ces aides financées par l'impôt, les Pays-Bas seraient plus chers de 25 € par mois, parce qu'ils cotisent beaucoup plus pour la dépendance. Les impôts affectés à la santé ne sont pas comptés.
-
-Sources : INSEE, Urssaf, DREES, Belastingdienst, Rijksoverheid, Sénat (étude LC 340), OCDE.
+Sources : Eurostat (comptes de la santé 2024, mortalité évitable 2023, besoins non satisfaits 2025, lits 2024), INSEE, Urssaf, DREES, Belastingdienst, Rijksoverheid, Cour des comptes. Méthode du calcul par salarié : montants réellement dus après allègements et aides, part employeur comprise, hors impôts affectés à la santé.
 
 ---
 
 ## Version courte (280 caractères)
 
-Le système de santé français coûte plus cher que celui des Pays-Bas.
+Les Pays-Bas soignent aussi bien que la France pour moins cher.
 
-Pour un salaire médian (2 800 € brut), la France prélève 523 € par mois, les Pays-Bas 392 €, part employeur comprise.
+Hors dépendance : 7,1 % du PIB contre 9,6 %.
+Renoncement aux soins : 0,5 % contre 3,7 %.
+Au salaire médian : 392 € par mois contre 523 €.
 
-Soit près de 1 600 € d'écart par an. Le détail 👇
+Pourquoi ? 👇

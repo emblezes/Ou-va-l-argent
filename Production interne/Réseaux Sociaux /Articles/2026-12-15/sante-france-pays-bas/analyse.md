@@ -91,11 +91,50 @@ Au salaire moyen (3 602 € brut, INSEE, 2024), le salarié néerlandais ne touc
 
 **L'accès aux soins.** Plus de 100 000 personnes attendent un soin de santé mentale au-delà de la norme de 14 semaines (NZa, 2026). Environ 185 000 assurés étaient en défaut de paiement de leur prime fin 2024.
 
-## Et au niveau du pays ?
+## Pourquoi les Pays-Bas dépensent moins
 
-Les dépenses de santé représentent 10,0 % du PIB aux Pays-Bas et 11,5 % en France (OCDE, 2024). L'écart est de 1,5 point, pas de 2. Rapporté au PIB français, cela représente environ 44 Md€ (calcul : 1,5 % d'un PIB d'environ 2 920 Md€).
+### Le constat : un écart plus grand qu'il n'y paraît
 
-Par habitant, en revanche, les Pays-Bas dépensent davantage : 8 436 dollars en parité de pouvoir d'achat contre 7 367 en France (OCDE, Panorama de la santé 2025). Le pays est plus riche ; il consacre une part plus faible de sa richesse à la santé, mais une somme plus élevée par personne.
+Les dépenses de santé représentent 11,3 % du PIB en France et 10,1 % aux Pays-Bas (Eurostat, comptes de la santé 2024 ; l'OCDE donne 11,5 et 10,0). Mais ce total inclut les soins de longue durée, pour lesquels les Pays-Bas dépensent bien plus que la France.
+
+| En % du PIB, 2024 | France | Pays-Bas |
+|---|---|---|
+| Dépense de santé totale | 11,3 | 10,1 |
+| dont soins de longue durée | 1,8 | 3,0 |
+| **Santé hors dépendance** | **9,6** | **7,1** |
+| dont gestion du système | 0,58 | 0,31 |
+
+Hors dépendance, l'écart est de 2,4 points de PIB, soit environ 70 Md€ rapportés au PIB français (calcul : 2,4 % d'environ 2 920 Md€).
+
+Nuance : les Pays-Bas sont plus riches. Par habitant et en parité de pouvoir d'achat, leur dépense totale est plus élevée (5 254 contre 4 491) ; hors dépendance, elle est à peu près égale (3 714 contre 3 788).
+
+### Pour quels résultats
+
+| Indicateur | France | Pays-Bas |
+|---|---|---|
+| Mortalité évitable par les soins, pour 100 000 habitants (2023) | 58,8 | 60,0 |
+| Mortalité évitable par la prévention, pour 100 000 habitants (2023) | 127 | 123 |
+| Besoins de soins non satisfaits pour coût, délai ou distance (2025) | 3,7 % | 0,5 % |
+| dont à cause du coût | 1,9 % | 0,3 % |
+| dont à cause des délais | 1,4 % | 0,2 % |
+| Espérance de vie à la naissance (2024) | 83,0 ans | 81,9 ans |
+| Reste à charge des ménages, en % de la dépense (2024) | 10,2 % | 11,9 % |
+
+La qualité des soins est équivalente, l'accès est nettement meilleur aux Pays-Bas, l'espérance de vie est plus élevée en France et le reste à charge y est plus faible.
+
+### Quatre différences de système
+
+**1. Un seul payeur par patient.** En France, un même soin est remboursé par l'assurance maladie puis par la complémentaire : deux circuits de gestion. Aux Pays-Bas, un seul assureur couvre tout le panier de base. La gestion du système absorbe 5,1 % de la dépense de santé en France, 3,1 % aux Pays-Bas (moyenne de l'UE : 3,5 %). L'écart vaut 0,27 point de PIB, environ 8 Md€. Selon la DREES, les charges de gestion des complémentaires françaises représentent 17 à 19 % de leurs cotisations.
+
+**2. Le généraliste comme porte d'entrée.** L'accès au spécialiste et à l'hôpital passe par le médecin de famille, dont la consultation est exclue de la franchise. Les Pays-Bas comptent 221 lits d'hôpital pour 100 000 habitants, la France 534 (2024).
+
+**3. Moins de biens médicaux.** Médicaments et dispositifs représentent 17,4 % de la dépense de santé en France, 9,8 % aux Pays-Bas.
+
+**4. L'obligation d'équilibre.** Les assureurs néerlandais doivent couvrir leurs dépenses et respecter une norme de solvabilité ; une hausse des coûts se traduit par une hausse de prime l'année suivante. En France, la branche maladie a terminé 2025 avec 15,9 Md€ de déficit (Cour des comptes, mai 2026).
+
+### Les limites du modèle
+
+Prime forfaitaire, franchise de 385 €, dentaire des adultes et kinésithérapie hors panier, délais en santé mentale, quatre groupes d'assureurs qui détiennent environ 86 % du marché (Milliman, 2025), prime en hausse continue. Ces chiffres ne prouvent pas non plus que la concurrence entre assureurs soit la cause des économies : le filtre du généraliste et la faible consommation de médicaments existaient avant la réforme de 2006.
 
 ## Ce que propose David Lisnard
 
@@ -118,6 +157,7 @@ La comparaison ci-dessus décrit donc le système néerlandais tel qu'il existe,
 - Budget 2026 du ministère néerlandais de la Santé : https://www.rijksfinancien.nl/memorie-van-toelichting/2026/OWB/XVI
 - Rijksoverheid, maintien du salaire en cas de maladie : https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/vraag-en-antwoord/wordt-mijn-loon-doorbetaald-als-ik-ziek-word
 - Sénat, étude de législation comparée n° 340, « L'assurance maladie aux Pays-Bas » (2024) : https://www.senat.fr/lc/lc340/lc340.html
+- Eurostat : comptes de la santé (hlth_sha11_hc, hlth_sha11_hf), mortalité évitable (hlth_cd_apr), besoins non satisfaits (hlth_silc_08), lits d'hôpital (hlth_rs_bds1), espérance de vie (demo_mlexpec), extraction du 15/12/2026 : https://ec.europa.eu/eurostat/databrowser/
 - OCDE, dépenses de santé 2024, via INSEE : https://www.insee.fr/fr/statistiques/2387502
 - LCP (10/12/2026) : https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580
 - franceinfo (14/12/2026) : https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html
