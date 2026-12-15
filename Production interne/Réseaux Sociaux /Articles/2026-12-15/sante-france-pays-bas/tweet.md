@@ -38,7 +38,7 @@ David Lisnard, qui s'inspire de ce modèle, n'en reprend ni la prime forfaitaire
 
 Méthode : les allègements généraux sont déduits des deux côtés (réduction générale en France, crédits d'impôt aux Pays-Bas). Sans eux, l'écart tombe à 40 € par mois, parce que les Pays-Bas cotisent beaucoup plus pour la dépendance. Les impôts affectés à la santé ne sont pas comptés.
 
-Sources : INSEE, Urssaf, DREES, Belastingdienst, Rijksoverheid, Sénat (étude LC 340), OCDE. Calculs Où Va l'Argent.
+Sources : INSEE, Urssaf, DREES, Belastingdienst, Rijksoverheid, Sénat (étude LC 340), OCDE.
 
 ---
 
