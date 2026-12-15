@@ -1,0 +1,128 @@
+# Santé : ce que paie un salaire moyen en France et aux Pays-Bas
+
+*Texte d'analyse · 15 décembre 2026 · visuel : `infographie-sante-france-pays-bas.png`*
+
+## L'essentiel
+
+Pour un salarié célibataire du privé payé au salaire moyen français (3 602 € brut par mois), la santé et la dépendance coûtent **728 € par mois en France**, part employeur comprise. Le même salaire soumis aux règles néerlandaises paierait **578 €**. L'écart est de **150 € par mois, soit 1 800 € par an**.
+
+L'écart ne vient pas de la prime d'assurance, que le Néerlandais paie de sa poche et que le Français ne connaît pas. Il vient de la cotisation assise sur le salaire : 13 % en France, 6,10 % aux Pays-Bas.
+
+Ce résultat dépend d'une convention de calcul (voir « Trois façons de compter »). Selon la méthode, l'écart va de 40 à 200 € par mois, toujours dans le même sens.
+
+## Pourquoi cette comparaison
+
+David Lisnard cite les Pays-Bas en exemple : « Les Pays-Bas ont décidé de mettre en concurrence la Sécurité sociale », « le système coûte deux points de PIB en moins » (propos rapportés par LCP, 10/12/2026). Le 14 décembre, franceinfo a diffusé le témoignage d'une Française ayant vécu sept ans aux Pays-Bas : « Pour l'année 2024, je payais 139,95 € par mois. »
+
+Ce chiffre est exact mais partiel. Les 139,95 € sont la prime versée à l'assureur. Ils représentent environ un quart de ce que le système de santé néerlandais prélève sur un salaire moyen. Le reste est invisible pour l'assuré, comme en France : il passe par l'employeur et par l'impôt sur le revenu.
+
+## Comment fonctionne le système néerlandais
+
+Depuis 2006, l'assurance maladie de base (Zvw) est obligatoire et gérée par des assureurs privés en concurrence. L'État fixe le panier de soins. Un assureur ne peut ni refuser un assuré ni moduler la prime selon l'âge ou l'état de santé.
+
+Le financement repose sur quatre étages :
+
+| Étage | Qui paie | Montant 2026 |
+|---|---|---|
+| Prime nominale | l'assuré, à son assureur | 1 884 € par an en moyenne (157 €/mois), identique quel que soit le revenu |
+| Franchise (eigen risico) | l'assuré, quand il consomme des soins | 385 € par an au maximum ; 400 € en 2027 |
+| Cotisation liée au revenu | l'employeur | 6,10 % du salaire, plafonné à 79 409 € |
+| Cotisation dépendance (Wlz) | l'assuré, via l'impôt sur le revenu | 9,65 % du revenu jusqu'à 38 883 €, réduite par les crédits d'impôt |
+
+S'y ajoutent une allocation santé pour les bas revenus (zorgtoeslag : jusqu'à 129 € par mois, nulle au-delà de 40 857 € de revenu pour un célibataire) et des financements par l'impôt : l'État paie la prime des moins de 18 ans (3,4 Md€) et abonde le fonds dépendance (15,2 Md€, plus 6,3 Md€ pour compenser les crédits d'impôt).
+
+Le panier de base exclut les soins dentaires des adultes et l'essentiel de la kinésithérapie. Environ 81 % des assurés prennent une complémentaire (Vektis, 2026).
+
+## Le calcul, poste par poste
+
+Hypothèses : salarié célibataire, 43 224 € brut par an (salaire moyen du privé en équivalent temps plein, INSEE, 2024), règles 2026 des deux pays.
+
+### France : 8 742 € par an, 728 € par mois
+
+| Poste | Calcul | Par an | Par mois |
+|---|---|---|---|
+| Cotisation maladie employeur | 13 % du brut (5 619 €), moins la part de la réduction générale qui lui revient (785 €) | 4 834 € | 403 € |
+| CSG affectée à la maladie | 4,25 points sur 9,2, assiette 98,25 % du brut | 1 805 € | 150 € |
+| Complémentaire et reste à charge | contrat collectif 68 €/mois, part employeur incluse (DREES) + reste à charge moyen 292 €/an (DREES, 2024) | 1 108 € | 92 € |
+| Dépendance | CSG affectée à la CNSA (2,08 points) + contribution solidarité autonomie (0,3 %) | 995 € | 83 € |
+
+### Pays-Bas : 6 935 € par an, 578 € par mois
+
+| Poste | Calcul | Par an | Par mois |
+|---|---|---|---|
+| Cotisation employeur (Zvw) | 6,10 % du brut | 2 637 € | 220 € |
+| Prime nominale | moyenne 2026 selon le gouvernement néerlandais | 1 884 € | 157 € |
+| Franchise et complémentaire | franchise au maximum (385 €) + complémentaire type dentaire et kiné (33,90 €/mois) | 792 € | 66 € |
+| Dépendance (Wlz) | 9,65 % × 38 883 € (3 752 €), moins la part Wlz des crédits d'impôt (2 130 €) | 1 622 € | 135 € |
+
+Deux choix ont été faits en défaveur des Pays-Bas pour que l'écart soit un plancher : la franchise est comptée à son maximum (alors que tous les assurés ne l'épuisent pas) et une complémentaire est ajoutée d'office. Côté français, le reste à charge est une moyenne.
+
+## Trois façons de compter
+
+| Méthode | France | Pays-Bas | Écart |
+|---|---|---|---|
+| Montants réellement dus, santé + dépendance (retenue pour le graphique) | 728 € | 578 € | 150 € |
+| Santé seule, sans la dépendance | 646 € | 443 € | 203 € |
+| Barèmes bruts, avant réduction générale (France) et crédits d'impôt (Pays-Bas) | 795 € | 755 € | 40 € |
+
+La troisième ligne mérite une explication. En France, la réduction générale des cotisations patronales (5,55 % du brut à ce niveau de salaire) n'est pas rattachée à une cotisation précise ; nous l'avons répartie au prorata des taux. Aux Pays-Bas, la loi répartit elle-même les crédits d'impôt entre l'impôt et les cotisations. Dans les deux cas, l'État compense le manque à gagner des caisses par l'impôt. Si l'on ignore ces allègements, la cotisation dépendance néerlandaise (313 € par mois au barème) efface presque tout l'écart.
+
+Les Pays-Bas consacrent en effet beaucoup plus d'argent public que la France à la dépendance : 41,9 Md€ pour la Wlz en 2026, pour 18 millions d'habitants, contre un objectif de dépenses de 43,6 Md€ pour la branche autonomie française, pour 68 millions.
+
+## Ce que le calcul ne dit pas
+
+**Les arrêts maladie.** La cotisation maladie française finance aussi les indemnités journalières (17,8 Md€ avec les accidents du travail, selon le Sénat). Aux Pays-Bas, c'est l'employeur qui maintient au moins 70 % du salaire pendant deux ans. Ce coût existe, il n'apparaît dans aucune cotisation.
+
+**Le déficit.** Les 728 € français ne couvrent pas la dépense : la branche maladie prévoit 13,8 Md€ de déficit en 2026 (LFSS 2026), environ 200 € par habitant reportés sur la dette sociale.
+
+**L'impôt.** Les deux systèmes reçoivent des recettes fiscales non comptées ici : TVA affectée à l'assurance maladie en France, dotations du budget de l'État aux Pays-Bas. Le gouvernement néerlandais chiffre le coût total de la santé à 7 369 € par adulte en 2026, tous canaux confondus (budget du ministère de la Santé, cité par Zorgwijzer).
+
+**Les bas salaires.** La prime néerlandaise est forfaitaire : 157 € au SMIC comme à 10 000 € par mois. L'allocation santé corrige cet effet jusqu'à 40 857 € de revenu, pas au-delà.
+
+**La tendance.** La prime moyenne est passée d'environ 1 200 € en 2016 à 1 752 € en 2024 (Sénat, étude LC 340) puis 1 884 € en 2026. La franchise monte à 400 € en 2027.
+
+**L'accès aux soins.** Plus de 100 000 personnes attendent un soin de santé mentale au-delà de la norme de 14 semaines (NZa, 2026). Environ 185 000 assurés étaient en défaut de paiement de leur prime fin 2024.
+
+## Et au niveau du pays ?
+
+Les dépenses de santé représentent 10,0 % du PIB aux Pays-Bas et 11,5 % en France (OCDE, 2024). L'écart est de 1,5 point, pas de 2. Rapporté au PIB français, cela représente environ 44 Md€ (calcul : 1,5 % d'un PIB d'environ 2 920 Md€).
+
+Par habitant, en revanche, les Pays-Bas dépensent davantage : 8 436 dollars en parité de pouvoir d'achat contre 7 367 en France (OCDE, Panorama de la santé 2025). Le pays est plus riche ; il consacre une part plus faible de sa richesse à la santé, mais une somme plus élevée par personne.
+
+## Ce que propose David Lisnard
+
+D'après franceinfo (14/12/2026), le projet reprend la mise en concurrence d'organismes publics et privés, le libre choix de l'assureur, un panier de soins fixé par l'État, l'interdiction de refuser un assuré ou de moduler le tarif selon l'âge ou la santé. Il s'écarte du modèle néerlandais sur deux points : la cotisation resterait proportionnelle au revenu, sans prime forfaitaire, et son équipe écarte la franchise de 385 €. Ni le taux de cotisation ni les économies attendues ne sont chiffrés à ce stade. Sur France 2 (10/12/2026), David Lisnard a précisé s'inspirer des Pays-Bas « sans en faire un modèle ».
+
+La comparaison ci-dessus décrit donc le système néerlandais tel qu'il existe, pas le projet du candidat.
+
+## Sources
+
+- INSEE, Insee Première n° 2079 (salaires 2024 dans le privé) : https://www.insee.fr/fr/statistiques/8657156
+- Cotisation maladie 13 % et réduction générale 2026 : décret n° 2025-887 du 4 septembre 2025 ; https://www.legisocial.fr/reperes-sociaux/application-taux-reduit-maladie-regime-2026.html ; simulateur `modele-social` de l'Urssaf
+- SMIC 2026 : https://entreprendre.service-public.gouv.fr/actualites/A18966
+- DREES, Les dépenses de santé en 2024 (édition 2025) : https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-infographie-documents-de-reference/250930-Panorama-d%C3%A9penses-de-sant%C3%A9
+- DREES, La complémentaire santé (édition 2024) : https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/la-complementaire-sante-acteurs
+- Belastingdienst, cotisation Zvw 2026 : https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/inkomensafhankelijke_bijdrage_zorgverzekeringswet
+- Belastingdienst, cotisations 2026 (Wlz) et crédits d'impôt : https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/premie_volksverzekeringen · https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/heffingskortingen
+- Rijksoverheid, prime moyenne 2026 : https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering
+- Rijksoverheid, franchise 2027 : https://www.rijksoverheid.nl/actueel/nieuws/2026/09/15/kabinet-zet-in-op-gezondheid-en-op-zorg-die-klaar-is-voor-de-toekomst
+- Belastingdienst, plafond de l'allocation santé : https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-inkomen-voor-zorgtoeslag
+- Budget 2026 du ministère néerlandais de la Santé : https://www.rijksfinancien.nl/memorie-van-toelichting/2026/OWB/XVI
+- Rijksoverheid, maintien du salaire en cas de maladie : https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/vraag-en-antwoord/wordt-mijn-loon-doorbetaald-als-ik-ziek-word
+- Sénat, étude de législation comparée n° 340, « L'assurance maladie aux Pays-Bas » (2024) : https://www.senat.fr/lc/lc340/lc340.html
+- OCDE, dépenses de santé 2024, via INSEE : https://www.insee.fr/fr/statistiques/2387502
+- LCP (10/12/2026) : https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580
+- franceinfo (14/12/2026) : https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html
+
+## Réserves avant publication
+
+Points confirmés seulement par une source secondaire, à relire à la source :
+
+1. **Répartition de la CSG** (4,25 points pour la maladie, 2,08 pour l'autonomie) : confirmée par budget-france.fr d'après la Commission des comptes de la Sécurité sociale ; l'article L131-8 du code de la sécurité sociale n'a pas pu être ouvert sur Légifrance. Elle pèse 233 € sur les 728 €.
+2. **Coefficient de la réduction générale** : deux valeurs du paramètre circulent (0,3773 dans le décret, 0,3781 sur service-public). L'effet sur le résultat est inférieur à 1 € par mois.
+3. **Complémentaire néerlandaise à 33,90 €** : c'est un contrat type relevé par Zorgwijzer, pas une moyenne officielle.
+4. **Complémentaire française à 68 €** : assuré de référence d'un contrat collectif (DREES, édition 2024). Une valeur de 74 € (enquête 2023) a été vue mais non retrouvée.
+5. **Salaire moyen** : l'INSEE aurait publié le chiffre 2025 (3 693 € brut, Insee Première n° 2132, octobre 2026), non relu à la source. Avec ce salaire, l'écart passe de 150 à environ 165 € par mois (750 € contre 585 €).
+6. **Dépense par habitant OCDE** (8 436 et 7 367 dollars) et **coût par adulte néerlandais** (7 369 €) : repris de résumés, pages d'origine inaccessibles.
+7. **Citations de David Lisnard** : rapportées par LCP et franceinfo, non vérifiées sur les enregistrements.
+8. **Témoignage à 139,95 €** : plausible (les contrats les moins chers de 2024 allaient de 132 à 139 € par mois, la moyenne était d'environ 146 €), non vérifiable en tant que tel.
