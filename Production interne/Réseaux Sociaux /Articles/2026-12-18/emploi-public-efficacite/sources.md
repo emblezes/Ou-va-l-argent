@@ -31,3 +31,10 @@ Moyenne UE (25 pays disponibles, sans Chypre ni Malte) :
 - **moyenne simple des 25 pays : 94,9 → la France est légèrement en dessous (−120 000)**. Les petits pays (baltes, nordiques, Luxembourg, Irlande) ont des ratios élevés.
 
 Le chiffre de 900 000 dépend donc entièrement du choix de la moyenne pondérée. Réserves : périmètre de la comptabilité nationale (6,4 millions, militaires compris, contre 5,85 millions pour la DGAFP) ; hôpitaux en grande partie hors administrations publiques en Allemagne et aux Pays-Bas.
+
+## F05 — Écart avec l'Allemagne
+Fichier : `infographie-agents-france-allemagne.html` → `serie/F05.png`. Mêmes données que F04.
+
+France 93,2 agents pour 1 000 habitants, Allemagne 65,7 (5,488 millions d'agents pour 83,52 millions d'habitants). Écart : 27,5 × 68,78 millions d'habitants = **1,89 million d'agents**, arrondi à 1,9 million.
+
+Réserve majeure : en Allemagne, la plupart des hôpitaux (et une partie du médico-social) sont hors administrations publiques, alors que la fonction publique hospitalière française (1,25 million d'agents) y figure. Une part importante de l'écart tient à ce périmètre, pas à un sureffectif.
