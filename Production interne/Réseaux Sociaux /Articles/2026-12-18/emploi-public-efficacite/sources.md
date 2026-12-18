@@ -17,3 +17,17 @@ DGAFP, Rapport annuel sur l'état de la fonction publique, édition 2026 : ensem
 - Rémunération des agents publics en % du PIB, 2024 (OCDE) : France 12,4 · Allemagne 8,3 · Pays-Bas 8,7 · Suède 12,7 · Danemark 14,3 (même réserve de périmètre).
 - Propositions de David Lisnard (750 000 postes « bureaucratiques » en moins, 300 000 redéployés) : propos oraux du 10/12/2026 rapportés par Acteurs publics, non retrouvés dans un texte de sa main.
 - Réductions d'effectifs à l'étranger : Royaume-Uni −20,5 % entre 2010 et 2016 (Institute for Government, non ouvert) ; Canada et Suède non confirmés.
+
+## F04 — Agents publics pour 1 000 habitants et alignement sur la moyenne européenne
+Fichier : `infographie-agents-par-habitant.html` → `serie/F04.png`
+
+Emploi des administrations publiques en 2024 (OCDE, `DF_GOV_EMPPS_REP_YU`, milliers de personnes) rapporté à la population moyenne de l'année (Eurostat, `demo_pjan`, moyenne du 1er janvier 2024 et du 1er janvier 2025). Calcul OVLA.
+
+Danemark 147 · Suède 147 · France 93 · Pays-Bas 72 · Espagne 70 · Allemagne 66 · Italie 61. France : 6,408 millions d'agents pour 68,78 millions d'habitants.
+
+Moyenne UE (25 pays disponibles, sans Chypre ni Malte) :
+- pondérée par la population (total des agents / total des habitants) : **80,2** → écart France : (93,2 − 80,2) × 68,78 M = **895 000 agents**, arrondi à 900 000 ;
+- pondérée hors France : 77,8 → 1,06 million ;
+- **moyenne simple des 25 pays : 94,9 → la France est légèrement en dessous (−120 000)**. Les petits pays (baltes, nordiques, Luxembourg, Irlande) ont des ratios élevés.
+
+Le chiffre de 900 000 dépend donc entièrement du choix de la moyenne pondérée. Réserves : périmètre de la comptabilité nationale (6,4 millions, militaires compris, contre 5,85 millions pour la DGAFP) ; hôpitaux en grande partie hors administrations publiques en Allemagne et aux Pays-Bas.
