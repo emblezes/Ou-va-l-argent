@@ -53,7 +53,13 @@ body{background:#0b0b12;font-family:var(--font-body);padding:2rem;display:flex;f
 .unitxt {font-family:'Inter',sans-serif;font-weight:600;font-size:24px;fill:#8fa3b6}            /* unité / mention */
 
 body{padding:0;background:#0a1220;display:block}
-.title{margin-top:10px}
+.title{margin-top:10px;font-size:4.4rem}
+.leg{display:flex;justify-content:space-between;margin-top:18px;padding:0 6px}
+.leg div{display:flex;align-items:baseline;gap:14px}
+.leg i{width:22px;height:22px;border-radius:50%;align-self:center}
+.leg .nm{font-family:var(--font-body);font-weight:800;font-size:2rem}
+.leg .val{font-family:var(--font-mono);font-weight:800;font-size:2.6rem}
+#vFRA{min-width:250px;text-align:right}
 .row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px;padding:0 6px}
 .year{font-family:var(--font-mono);font-weight:800;font-size:5.4rem;line-height:.9;letter-spacing:-3px}
 .ratio{font-family:var(--font-body);font-weight:700;font-size:2rem;color:var(--text-secondary);text-align:right;line-height:1.1}
@@ -68,12 +74,13 @@ body{padding:0;background:#0a1220;display:block}
 <div class="logo"><i>€</i><b>Où Va l'Argent ?</b></div>
 <div class="title">Singapour est devenu<br><span class="red">2 fois plus riche</span><br>que la France</div>
 <div class="row"><div class="year" id="year">1980</div><div class="ratio">Singapour / France<b id="ratio">0,40×</b></div></div>
-<div class="plot"><svg id="svg" viewBox="0 0 1000 470"></svg></div>
+<div class="leg"><div style="color:#00d4ff"><i style="background:#00d4ff"></i><span class="nm">Singapour</span><span class="val" id="vSGP"></span></div><div style="color:#ff4757"><i style="background:#ff4757"></i><span class="nm">France</span><span class="val" id="vFRA"></span></div></div>
+<div class="plot"><svg id="svg" viewBox="0 0 1000 460"></svg></div>
 <div class="foot"><div class="src">Source : <span>PIB par habitant en dollars courants · FMI, World Economic Outlook (octobre 2026) · 2026 : prévision</span></div><div class="site"><span class="url">@emblezes</span></div></div>
 </div></div>
 <script>
 const D={"FRA": {"1980": 12624, "1981": 11058, "1982": 10433, "1983": 9922, "1984": 9357, "1985": 9753, "1986": 13488, "1987": 16241, "1988": 17650, "1989": 17639, "1990": 21736, "1991": 21675, "1992": 23776, "1993": 22358, "1994": 23506, "1995": 26927, "1996": 26884, "1997": 24309, "1998": 25025, "1999": 24756, "2000": 22502, "2001": 22487, "2002": 24295, "2003": 29675, "2004": 33876, "2005": 34965, "2006": 36685, "2007": 41763, "2008": 45754, "2009": 41943, "2010": 40989, "2011": 44198, "2012": 41150, "2013": 42952, "2014": 43277, "2015": 36776, "2016": 37081, "2017": 38757, "2018": 41540, "2019": 40487, "2020": 39231, "2021": 43848, "2022": 41096, "2023": 44807, "2024": 46298, "2025": 49129, "2026": 51448}, "SGP": {"1980": 5005, "1981": 5672, "1982": 6000, "1983": 6718, "1984": 7160, "1985": 6788, "1986": 6871, "1987": 7795, "1988": 9329, "1989": 10726, "1990": 12763, "1991": 14502, "1992": 16136, "1993": 18290, "1994": 21552, "1995": 24915, "1996": 26233, "1997": 26376, "1998": 21829, "1999": 21797, "2000": 23853, "2001": 21700, "2002": 22160, "2003": 23730, "2004": 27608, "2005": 29961, "2006": 33768, "2007": 39433, "2008": 40009, "2009": 38927, "2010": 47237, "2011": 53891, "2012": 55548, "2013": 56967, "2014": 57565, "2015": 55646, "2016": 57204, "2017": 61436, "2018": 67033, "2019": 66069, "2020": 61773, "2021": 80885, "2022": 91228, "2023": 86383, "2024": 94897, "2025": 99365, "2026": 109117}};
-const Y0=1980,Y1=2026,L=70,R=690,T=14,B=420;
+const Y0=1980,Y1=2026,L=70,R=980,T=14,B=410;
 const C={FRA:'#ff4757',SGP:'#00d4ff'},N={FRA:'France',SGP:'Singapour'};
 const val=(c,y)=>{const a=Math.floor(y),b=Math.min(Y1,a+1),f=y-a;return D[c][a]+(D[c][b]-D[c][a])*f};
 const fmt=v=>Math.round(v).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,'\u2009')+'\u2009$';
@@ -96,14 +103,7 @@ function draw(y){
     s+=`<path d="${p}" fill="none" stroke="${C[c]}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${fx(y)}" cy="${fy(v)}" r="11" fill="${C[c]}"/>`;
     tips[c]={y:fy(v),v};
   }
-  // étiquettes de fin : jamais superposées (86 px mini entre les deux)
-  const hi=tips.FRA.y<=tips.SGP.y?'FRA':'SGP', lo=hi==='FRA'?'SGP':'FRA';
-  let yh=tips[hi].y, yl=tips[lo].y; const gap=86;
-  if(yl-yh<gap){const mid=(yl+yh)/2;yh=mid-gap/2;yl=mid+gap/2}
-  if(yl>B-6){const d=yl-(B-6);yl-=d;yh-=d} if(yh<34){const d=34-yh;yh+=d;yl+=d}
-  for(const [c,ly] of [[hi,yh],[lo,yl]]){
-    s+=`<text class="nm" x="${R+26}" y="${ly-10}" fill="${C[c]}">${N[c]}</text><text class="val" x="${R+26}" y="${ly+26}" fill="${C[c]}">${fmt(tips[c].v)}</text>`;
-  }
+  for(const c of ['FRA','SGP'])document.getElementById('v'+c).textContent=fmt(tips[c].v);
   document.getElementById('svg').innerHTML=s;
   document.getElementById('year').textContent=Math.floor(y+1e-6);
   document.getElementById('ratio').textContent=(tips.SGP.v/tips.FRA.v).toFixed(2).replace('.',',')+'×';
