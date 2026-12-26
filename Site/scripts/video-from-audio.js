@@ -8,12 +8,13 @@
  * même assembleur Remotion que video-journalist.js.
  *
  * Usage :
- *   node scripts/video-from-audio.js <dossier-de-travail> [--concurrency=3]
+ *   node scripts/video-from-audio.js <dossier-de-travail> [--fetch-only]
+ *   (--fetch-only : télécharge les plans sans lancer le rendu, pour les vérifier)
  *
  * Le dossier doit contenir :
  *   audio.mp3    la voix off
  *   words.json   [{ text, start, end }] (secondes) — format Scribe d'ElevenLabs
- *   plan.json    { slug, accent, digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels]] }
+ *   plan.json    { slug, accent, digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels ou null pour prolonger le plan précédent]] }
  */
 
 const fs = require('fs');
@@ -130,7 +131,9 @@ async function main() {
     const endSec = i + 1 < plan.beats.length ? plan.beats[i + 1][0] : audioEnd;
     const outPath = path.join(clipsDir, `beat-${String(i).padStart(2, '0')}.mp4`);
     let clip = null;
-    if (fs.existsSync(outPath)) {
+    if (!query) {
+      // requête vide dans plan.json : le plan précédent se prolonge
+    } else if (fs.existsSync(outPath)) {
       clip = { clipPath: outPath };
     } else {
       try {
@@ -145,6 +148,8 @@ async function main() {
     beats.push({ startSec, endSec, clipPath: clip?.clipPath || null, source: 'stock-video' });
   }
   if (credits.length) fs.writeFileSync(path.join(workDir, 'credits-pexels.md'), credits.join('\n') + '\n');
+
+  if (process.argv.includes('--fetch-only')) return;
 
   const music = fs.existsSync(MUSIC_DIR)
     ? fs.readdirSync(MUSIC_DIR).filter((f) => /\.(mp3|m4a|wav|aac)$/i.test(f))[0]

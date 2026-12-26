@@ -1,45 +1,352 @@
 {
-  "slug": "guyane-dubai-de-demain",
-  "accent": "#ffd700",
-  "digits": [
-    ["soixante-trois milliards", "63 milliards"],
-    ["trois cent mille", "300 000"],
-    ["cinq cent vingt-cinq", "525"],
-    ["cinquante millions", "50 millions"],
-    ["quatre cents", "400"],
-    ["trente-quatre", "34"],
-    ["dix pour cent", "10 %"],
-    ["deux mille trente", "2030"],
-    ["quatre-vingt", "80"],
-    ["vingt-deux", "22"],
-    ["trois cents", "300"],
-    ["deux mille vingt-cinq", "2025"],
-    ["deux mille vingt-neuf", "2029"],
-    ["six mille", "6 000"],
-    ["quatre-vingt-dix pour cent", "90 %"],
-    ["cinq à dix", "5 à 10"],
-    ["six cents millions", "600 millions"],
-    ["un virgule deux milliard", "1,2 milliard"],
-    ["deux mille et quatre mille", "2 000 et 4 000"],
-    ["cinquante mille", "50 000"]
+ "slug": "guyane-dubai-de-demain",
+ "accent": "#ffd700",
+ "digits": [
+  [
+   "soixante-trois milliards",
+   "63 milliards"
   ],
-  "beats": [
-    [0, "gold bars"], [2.0, "gold nuggets"], [5.0, "amazon rainforest aerial"], [6.6, "tropical town aerial"],
-    [8.1, "jungle fog"], [9.9, "rainforest river aerial"], [13.1, "gold nugget hand"], [15.9, "geologist rock"],
-    [19.7, "drilling rig"], [22.7, "french flag"], [25.0, "gold ingot"], [26.3, "euro banknotes"],
-    [27.7, "workers helmets"], [29.1, "jungle canopy"], [30.2, "geologist map"], [32.4, "minerals rocks"],
-    [35.0, "copper wire"], [36.6, "open pit mine"], [39.6, "electric car battery"], [41.0, "airplane takeoff"],
-    [41.7, "satellite earth orbit"], [42.5, "fighter jet"], [43.5, "european union flags"], [47.6, "mine aerial"],
-    [51.7, "jungle river aerial"], [54.3, "man reading map"], [57.0, "old documents archive"], [59.3, "laboratory samples"],
-    [61.3, "mine tunnel"], [63.4, "helicopter forest"], [65.5, "map close up"], [67.4, "calendar"],
-    [69.2, "muddy river"], [71.3, "gold panning"], [73.0, "boat jungle river"], [75.1, "river gold mining"],
-    [77.9, "excavator mud"], [80.3, "government building paris"], [81.8, "counting euro banknotes"], [85.6, "empty wallet"],
-    [88.8, "excavator digging"], [91.0, "polluted river"], [94.3, "dubai skyline"], [96.6, "oil pump"],
-    [97.7, "dubai aerial"], [99.1, "container port"], [101.4, "cargo ship"], [102.4, "airplane flying sky"],
-    [103.7, "oil platform sea"], [106.7, "stock market screen"], [108.0, "construction cranes city"], [110.3, "dollar bills"],
-    [113.4, "rainforest sunrise"], [115.9, "surveyor field"], [118.4, "mining truck"], [121.6, "parliament"],
-    [123.0, "molten metal pouring"], [126.1, "coins stack"], [129.6, "tropical coastline aerial"], [131.8, "tropical market people"],
-    [133.3, "gold jewelry"], [134.0, "metal factory"], [135.7, "rocket launch"], [137.5, "wooden houses poverty"],
-    [141.7, "rainforest aerial"], [143.4, "gold nugget"]
+  [
+   "trois cent mille",
+   "300 000"
+  ],
+  [
+   "cinq cent vingt-cinq",
+   "525"
+  ],
+  [
+   "cinquante millions",
+   "50 millions"
+  ],
+  [
+   "quatre cents",
+   "400"
+  ],
+  [
+   "trente-quatre",
+   "34"
+  ],
+  [
+   "dix pour cent",
+   "10 %"
+  ],
+  [
+   "deux mille trente",
+   "2030"
+  ],
+  [
+   "quatre-vingt",
+   "80"
+  ],
+  [
+   "vingt-deux",
+   "22"
+  ],
+  [
+   "trois cents",
+   "300"
+  ],
+  [
+   "deux mille vingt-cinq",
+   "2025"
+  ],
+  [
+   "deux mille vingt-neuf",
+   "2029"
+  ],
+  [
+   "six mille",
+   "6 000"
+  ],
+  [
+   "quatre-vingt-dix pour cent",
+   "90 %"
+  ],
+  [
+   "cinq à dix",
+   "5 à 10"
+  ],
+  [
+   "six cents millions",
+   "600 millions"
+  ],
+  [
+   "un virgule deux milliard",
+   "1,2 milliard"
+  ],
+  [
+   "deux mille et quatre mille",
+   "2 000 et 4 000"
+  ],
+  [
+   "cinquante mille",
+   "50 000"
   ]
+ ],
+ "beats": [
+  [
+   0,
+   "gold bullion bars"
+  ],
+  [
+   2.0,
+   "gold nuggets"
+  ],
+  [
+   5.0,
+   "amazon rainforest aerial"
+  ],
+  [
+   6.6,
+   "tropical town aerial"
+  ],
+  [
+   8.1,
+   "jungle fog"
+  ],
+  [
+   9.9,
+   "rainforest river aerial"
+  ],
+  [
+   13.1,
+   "gold nugget"
+  ],
+  [
+   15.9,
+   "geologist rock"
+  ],
+  [
+   19.7,
+   "drilling rig"
+  ],
+  [
+   22.7,
+   "french flag"
+  ],
+  [
+   25.0,
+   "gold melting"
+  ],
+  [
+   26.3,
+   null
+  ],
+  [
+   27.7,
+   "construction workers site"
+  ],
+  [
+   29.1,
+   "jungle canopy"
+  ],
+  [
+   30.2,
+   "geologist map"
+  ],
+  [
+   32.4,
+   "stones rocks texture"
+  ],
+  [
+   35.0,
+   "copper wire"
+  ],
+  [
+   36.6,
+   "open pit mine"
+  ],
+  [
+   39.6,
+   "electric car battery"
+  ],
+  [
+   41.0,
+   "airplane takeoff"
+  ],
+  [
+   41.7,
+   "satellite earth orbit"
+  ],
+  [
+   42.5,
+   "fighter jet"
+  ],
+  [
+   43.5,
+   "european union flag"
+  ],
+  [
+   47.6,
+   "mine aerial"
+  ],
+  [
+   51.7,
+   "jungle river aerial"
+  ],
+  [
+   54.3,
+   "man reading map"
+  ],
+  [
+   57.0,
+   "old documents archive"
+  ],
+  [
+   59.3,
+   "laboratory samples"
+  ],
+  [
+   61.3,
+   "mine tunnel"
+  ],
+  [
+   63.4,
+   "helicopter forest"
+  ],
+  [
+   65.5,
+   "map close up"
+  ],
+  [
+   67.4,
+   "calendar"
+  ],
+  [
+   69.2,
+   "muddy river"
+  ],
+  [
+   71.3,
+   "gold pan river"
+  ],
+  [
+   73.0,
+   "amazon river boat"
+  ],
+  [
+   75.1,
+   "river gold mining"
+  ],
+  [
+   77.9,
+   "excavator mud"
+  ],
+  [
+   80.3,
+   "government building paris"
+  ],
+  [
+   81.8,
+   "counting euro banknotes"
+  ],
+  [
+   85.6,
+   "empty wallet"
+  ],
+  [
+   88.8,
+   "excavator digging"
+  ],
+  [
+   91.0,
+   "polluted river"
+  ],
+  [
+   94.3,
+   "dubai skyline"
+  ],
+  [
+   96.6,
+   "oil pump"
+  ],
+  [
+   97.7,
+   "dubai aerial"
+  ],
+  [
+   99.1,
+   "container port"
+  ],
+  [
+   101.4,
+   "cargo ship"
+  ],
+  [
+   102.4,
+   "airplane flying sky"
+  ],
+  [
+   103.7,
+   "oil platform sea"
+  ],
+  [
+   106.7,
+   "stock market screen"
+  ],
+  [
+   108.0,
+   "construction cranes city"
+  ],
+  [
+   110.3,
+   "dollar bills"
+  ],
+  [
+   113.4,
+   "rainforest sunrise"
+  ],
+  [
+   115.9,
+   "land surveyor"
+  ],
+  [
+   118.4,
+   "mining truck"
+  ],
+  [
+   121.6,
+   "parliament"
+  ],
+  [
+   123.0,
+   "molten metal pouring"
+  ],
+  [
+   126.1,
+   "coins stack"
+  ],
+  [
+   129.6,
+   "tropical coastline aerial"
+  ],
+  [
+   131.8,
+   "tropical market people"
+  ],
+  [
+   133.3,
+   "gold coins"
+  ],
+  [
+   134.0,
+   "metal factory"
+  ],
+  [
+   135.7,
+   null
+  ],
+  [
+   137.5,
+   "wooden houses poverty"
+  ],
+  [
+   141.7,
+   "rainforest aerial"
+  ],
+  [
+   143.4,
+   "gold nugget"
+  ]
+ ]
 }

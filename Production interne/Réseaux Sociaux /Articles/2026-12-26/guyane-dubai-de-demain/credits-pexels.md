@@ -1,0 +1,4 @@
+- 25.0s — gold melting — https://www.pexels.com/video/pouring-molten-metal-on-mold-6033520/ (Bruno  Tzuc Tun)
+- 26.3s — money banknotes — https://www.pexels.com/video/stack-of-philippine-peso-bills-display-36092428/ (Airam Dato-on)
+- 32.4s — stones rocks texture — https://www.pexels.com/video/gravel-texture-7829857/ (Monstera Production)
+- 135.7s — space rocket liftoff — https://www.pexels.com/video/a-mother-and-son-playing-7106683/ (Kindel Media)
