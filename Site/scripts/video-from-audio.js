@@ -14,7 +14,7 @@
  * Le dossier doit contenir :
  *   audio.mp3    la voix off
  *   words.json   [{ text, start, end }] (secondes) — format Scribe d'ElevenLabs
- *   plan.json    { slug, accent, digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels ou null pour prolonger le plan précédent]] }
+ *   plan.json    { slug, accent, digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels | chemin d'image (png, jpg, webp) relatif au dossier | null pour prolonger le plan précédent]] }
  */
 
 const fs = require('fs');
@@ -131,6 +131,14 @@ async function main() {
     const endSec = i + 1 < plan.beats.length ? plan.beats[i + 1][0] : audioEnd;
     const outPath = path.join(clipsDir, `beat-${String(i).padStart(2, '0')}.mp4`);
     let clip = null;
+    if (query && /\.(png|jpe?g|webp)$/i.test(query)) {
+      // image fixe (générée par IA, carte…) : chemin relatif au dossier de travail
+      const imagePath = path.join(workDir, query);
+      const ok = fs.existsSync(imagePath);
+      console.log(`  ${ok ? '✓' : '✗'} ${startSec.toFixed(1)}s  ${query}`);
+      beats.push({ startSec, endSec, clipPath: null, imagePath: ok ? imagePath : null, source: 'real-image' });
+      continue;
+    }
     if (!query) {
       // requête vide dans plan.json : le plan précédent se prolonge
     } else if (fs.existsSync(outPath)) {
@@ -158,7 +166,7 @@ async function main() {
   fs.mkdirSync(VIDEOS_OUTPUT_DIR, { recursive: true });
   const outputPath = path.join(VIDEOS_OUTPUT_DIR, `${plan.slug}.mp4`);
   await assembleVideo({
-    beats: beats.filter((b) => b.clipPath),
+    beats: beats.filter((b) => b.clipPath || b.imagePath),
     audioPath,
     wordTimings,
     outputPath,

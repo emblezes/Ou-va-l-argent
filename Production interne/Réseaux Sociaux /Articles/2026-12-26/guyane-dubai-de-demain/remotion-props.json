@@ -3,386 +3,368 @@
     {
       "startFrame": 0,
       "endFrame": 60,
-      "clipPath": "clip-0.mp4",
-      "source": "stock-video"
+      "imagePath": "img-0.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 60,
       "endFrame": 150,
-      "clipPath": "clip-1.mp4",
-      "source": "stock-video"
+      "imagePath": "img-1.png",
+      "source": "real-image"
     },
     {
       "startFrame": 150,
       "endFrame": 198,
-      "clipPath": "clip-2.mp4",
-      "source": "stock-video"
+      "imagePath": "img-2.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 198,
       "endFrame": 243,
-      "clipPath": "clip-3.mp4",
-      "source": "stock-video"
+      "imagePath": "img-3.png",
+      "source": "real-image"
     },
     {
       "startFrame": 243,
       "endFrame": 297,
-      "clipPath": "clip-4.mp4",
-      "source": "stock-video"
+      "imagePath": "img-4.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 297,
       "endFrame": 393,
-      "clipPath": "clip-5.mp4",
-      "source": "stock-video"
+      "imagePath": "img-5.png",
+      "source": "real-image"
     },
     {
       "startFrame": 393,
       "endFrame": 477,
-      "clipPath": "clip-6.mp4",
-      "source": "stock-video"
+      "imagePath": "img-6.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 477,
       "endFrame": 591,
-      "clipPath": "clip-7.mp4",
-      "source": "stock-video"
+      "imagePath": "img-7.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 591,
       "endFrame": 681,
-      "clipPath": "clip-8.mp4",
-      "source": "stock-video"
+      "imagePath": "img-8.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 681,
       "endFrame": 750,
-      "clipPath": "clip-9.mp4",
-      "source": "stock-video"
+      "imagePath": "img-9.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 750,
       "endFrame": 831,
-      "clipPath": "clip-10.mp4",
-      "source": "stock-video"
+      "imagePath": "img-10.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 831,
       "endFrame": 873,
-      "clipPath": "clip-11.mp4",
-      "source": "stock-video"
+      "imagePath": "img-11.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 873,
       "endFrame": 906,
-      "clipPath": "clip-12.mp4",
-      "source": "stock-video"
+      "imagePath": "img-12.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 906,
       "endFrame": 972,
-      "clipPath": "clip-13.mp4",
-      "source": "stock-video"
+      "imagePath": "img-13.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 972,
       "endFrame": 1050,
-      "clipPath": "clip-14.mp4",
-      "source": "stock-video"
+      "imagePath": "img-14.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1050,
       "endFrame": 1098,
-      "clipPath": "clip-15.mp4",
-      "source": "stock-video"
+      "imagePath": "img-15.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1098,
       "endFrame": 1188,
-      "clipPath": "clip-16.mp4",
-      "source": "stock-video"
+      "imagePath": "img-16.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1188,
       "endFrame": 1230,
-      "clipPath": "clip-17.mp4",
-      "source": "stock-video"
+      "imagePath": "img-17.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1230,
       "endFrame": 1251,
-      "clipPath": "clip-18.mp4",
-      "source": "stock-video"
+      "imagePath": "img-18.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1251,
       "endFrame": 1275,
-      "clipPath": "clip-19.mp4",
-      "source": "stock-video"
+      "imagePath": "img-19.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1275,
       "endFrame": 1305,
-      "clipPath": "clip-20.mp4",
-      "source": "stock-video"
+      "imagePath": "img-20.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1305,
       "endFrame": 1428,
-      "clipPath": "clip-21.mp4",
-      "source": "stock-video"
+      "imagePath": "img-21.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1428,
       "endFrame": 1551,
-      "clipPath": "clip-22.mp4",
-      "source": "stock-video"
+      "imagePath": "img-22.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1551,
       "endFrame": 1629,
-      "clipPath": "clip-23.mp4",
-      "source": "stock-video"
+      "imagePath": "img-23.png",
+      "source": "real-image"
     },
     {
       "startFrame": 1629,
       "endFrame": 1710,
-      "clipPath": "clip-24.mp4",
-      "source": "stock-video"
+      "imagePath": "img-24.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1710,
       "endFrame": 1779,
-      "clipPath": "clip-25.mp4",
-      "source": "stock-video"
+      "imagePath": "img-25.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1779,
       "endFrame": 1839,
-      "clipPath": "clip-26.mp4",
-      "source": "stock-video"
+      "imagePath": "img-26.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1839,
       "endFrame": 1902,
-      "clipPath": "clip-27.mp4",
-      "source": "stock-video"
+      "imagePath": "img-27.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1902,
       "endFrame": 1965,
-      "clipPath": "clip-28.mp4",
-      "source": "stock-video"
+      "imagePath": "img-28.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 1965,
-      "endFrame": 2022,
-      "clipPath": "clip-29.mp4",
-      "source": "stock-video"
-    },
-    {
-      "startFrame": 2022,
       "endFrame": 2076,
-      "clipPath": "clip-30.mp4",
-      "source": "stock-video"
+      "imagePath": "img-29.png",
+      "source": "real-image"
     },
     {
       "startFrame": 2076,
       "endFrame": 2139,
-      "clipPath": "clip-31.mp4",
-      "source": "stock-video"
+      "imagePath": "img-30.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2139,
       "endFrame": 2190,
-      "clipPath": "clip-32.mp4",
-      "source": "stock-video"
+      "imagePath": "img-31.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2190,
       "endFrame": 2253,
-      "clipPath": "clip-33.mp4",
-      "source": "stock-video"
+      "imagePath": "img-32.png",
+      "source": "real-image"
     },
     {
       "startFrame": 2253,
       "endFrame": 2337,
-      "clipPath": "clip-34.mp4",
-      "source": "stock-video"
+      "imagePath": "img-33.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2337,
       "endFrame": 2409,
-      "clipPath": "clip-35.mp4",
-      "source": "stock-video"
+      "imagePath": "img-34.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2409,
-      "endFrame": 2454,
-      "clipPath": "clip-36.mp4",
-      "source": "stock-video"
-    },
-    {
-      "startFrame": 2454,
       "endFrame": 2568,
-      "clipPath": "clip-37.mp4",
-      "source": "stock-video"
+      "imagePath": "img-35.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2568,
       "endFrame": 2664,
-      "clipPath": "clip-38.mp4",
-      "source": "stock-video"
+      "imagePath": "img-36.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2664,
       "endFrame": 2730,
-      "clipPath": "clip-39.mp4",
-      "source": "stock-video"
+      "imagePath": "img-37.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2730,
       "endFrame": 2829,
-      "clipPath": "clip-40.mp4",
-      "source": "stock-video"
+      "imagePath": "img-38.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2829,
       "endFrame": 2898,
-      "clipPath": "clip-41.mp4",
-      "source": "stock-video"
+      "imagePath": "img-39.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2898,
       "endFrame": 2931,
-      "clipPath": "clip-42.mp4",
-      "source": "stock-video"
+      "imagePath": "img-40.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2931,
       "endFrame": 2973,
-      "clipPath": "clip-43.mp4",
-      "source": "stock-video"
+      "imagePath": "img-41.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 2973,
       "endFrame": 3042,
-      "clipPath": "clip-44.mp4",
-      "source": "stock-video"
+      "imagePath": "img-42.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3042,
       "endFrame": 3072,
-      "clipPath": "clip-45.mp4",
-      "source": "stock-video"
+      "imagePath": "img-43.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3072,
       "endFrame": 3111,
-      "clipPath": "clip-46.mp4",
-      "source": "stock-video"
+      "imagePath": "img-44.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3111,
       "endFrame": 3201,
-      "clipPath": "clip-47.mp4",
-      "source": "stock-video"
+      "imagePath": "img-45.png",
+      "source": "real-image"
     },
     {
       "startFrame": 3201,
       "endFrame": 3240,
-      "clipPath": "clip-48.mp4",
-      "source": "stock-video"
+      "imagePath": "img-46.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3240,
-      "endFrame": 3309,
-      "clipPath": "clip-49.mp4",
-      "source": "stock-video"
-    },
-    {
-      "startFrame": 3309,
       "endFrame": 3402,
-      "clipPath": "clip-50.mp4",
-      "source": "stock-video"
+      "imagePath": "img-47.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3402,
       "endFrame": 3477,
-      "clipPath": "clip-51.mp4",
-      "source": "stock-video"
+      "imagePath": "img-48.png",
+      "source": "real-image"
     },
     {
       "startFrame": 3477,
       "endFrame": 3552,
-      "clipPath": "clip-52.mp4",
-      "source": "stock-video"
+      "imagePath": "img-49.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3552,
       "endFrame": 3648,
-      "clipPath": "clip-53.mp4",
-      "source": "stock-video"
+      "imagePath": "img-50.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3648,
       "endFrame": 3690,
-      "clipPath": "clip-54.mp4",
-      "source": "stock-video"
+      "imagePath": "img-51.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3690,
       "endFrame": 3783,
-      "clipPath": "clip-55.mp4",
-      "source": "stock-video"
+      "imagePath": "img-52.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3783,
       "endFrame": 3888,
-      "clipPath": "clip-56.mp4",
-      "source": "stock-video"
+      "imagePath": "img-53.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3888,
       "endFrame": 3954,
-      "clipPath": "clip-57.mp4",
-      "source": "stock-video"
+      "imagePath": "img-54.png",
+      "source": "real-image"
     },
     {
       "startFrame": 3954,
       "endFrame": 3999,
-      "clipPath": "clip-58.mp4",
-      "source": "stock-video"
+      "imagePath": "img-55.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 3999,
       "endFrame": 4020,
-      "clipPath": "clip-59.mp4",
-      "source": "stock-video"
+      "imagePath": "img-56.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 4020,
+      "endFrame": 4071,
+      "imagePath": "img-57.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 4071,
       "endFrame": 4125,
-      "clipPath": "clip-60.mp4",
-      "source": "stock-video"
+      "imagePath": "img-58.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 4125,
       "endFrame": 4251,
-      "clipPath": "clip-61.mp4",
-      "source": "stock-video"
+      "imagePath": "img-59.jpg",
+      "source": "real-image"
     },
     {
       "startFrame": 4251,
-      "endFrame": 4302,
-      "clipPath": "clip-62.mp4",
-      "source": "stock-video"
-    },
-    {
-      "startFrame": 4302,
       "endFrame": 4346,
-      "clipPath": "clip-63.mp4",
-      "source": "stock-video"
+      "imagePath": "img-60.png",
+      "source": "real-image"
     }
   ],
   "audioPath": "audio.mp3",

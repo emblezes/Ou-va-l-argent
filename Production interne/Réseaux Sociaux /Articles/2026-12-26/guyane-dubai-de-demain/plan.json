@@ -85,268 +85,248 @@
  ],
  "beats": [
   [
-   0,
-   "gold bullion bars"
+   0.0,
+   "images-ia/a01-or.jpg"
   ],
   [
    2.0,
-   "gold nuggets"
+   "cartes/m1-amerique-du-sud.png"
   ],
   [
    5.0,
-   "amazon rainforest aerial"
+   "images-ia/a30-senat.jpg"
   ],
   [
    6.6,
-   "tropical town aerial"
+   "cartes/m2-guyane-villes.png"
   ],
   [
    8.1,
-   "jungle fog"
+   "images-ia/a02-coupe.jpg"
   ],
   [
    9.9,
-   "rainforest river aerial"
+   "cartes/m3-croissant-aurifere.png"
   ],
   [
    13.1,
-   "gold nugget"
+   "images-ia/a04-filon.jpg"
   ],
   [
    15.9,
-   "geologist rock"
+   "images-ia/a03-geologues.jpg"
   ],
   [
    19.7,
-   "drilling rig"
+   "images-ia/a17-forage.jpg"
   ],
   [
    22.7,
-   "french flag"
+   "images-ia/a05-mine-legale.jpg"
   ],
   [
    25.0,
-   "gold melting"
-  ],
-  [
-   26.3,
-   null
+   "images-ia/a06-lingot.jpg"
   ],
   [
    27.7,
-   "construction workers site"
+   "images-ia/a20-salaries.jpg"
   ],
   [
    29.1,
-   "jungle canopy"
+   "images-ia/a07-canopee.jpg"
   ],
   [
    30.2,
-   "geologist map"
+   "images-ia/a08-mineraux.jpg"
   ],
   [
    32.4,
-   "stones rocks texture"
+   "images-ia/a21-tantale.jpg"
   ],
   [
    35.0,
-   "copper wire"
+   "images-ia/a22-cuivre-nickel.jpg"
   ],
   [
    36.6,
-   "open pit mine"
+   "images-ia/a09-bauxite.jpg"
   ],
   [
    39.6,
-   "electric car battery"
+   "images-ia/a10-batteries.jpg"
   ],
   [
    41.0,
-   "airplane takeoff"
+   "images-ia/a23-reacteur.jpg"
   ],
   [
    41.7,
-   "satellite earth orbit"
+   "images-ia/a11-satellite.jpg"
   ],
   [
    42.5,
-   "fighter jet"
+   "images-ia/a24-missile.jpg"
   ],
   [
    43.5,
-   "european union flag"
+   "images-ia/a12-ue.jpg"
   ],
   [
    47.6,
-   "mine aerial"
+   "images-ia/a13-mine-europe.jpg"
   ],
   [
    51.7,
-   "jungle river aerial"
+   "cartes/m4-sol-europeen.png"
   ],
   [
    54.3,
-   "man reading map"
+   "images-ia/a15-brume.jpg"
   ],
   [
    57.0,
-   "old documents archive"
+   "images-ia/a16-cartes-1980.jpg"
   ],
   [
    59.3,
-   "laboratory samples"
+   "images-ia/a25-geologue-1980.jpg"
   ],
   [
    61.3,
-   "mine tunnel"
+   "images-ia/a26-forage-court.jpg"
   ],
   [
    63.4,
-   "helicopter forest"
+   "images-ia/a27-helico.jpg"
   ],
   [
    65.5,
-   "map close up"
-  ],
-  [
-   67.4,
-   "calendar"
+   "cartes/m5-sillon-nord.png"
   ],
   [
    69.2,
-   "muddy river"
+   "images-ia/a18-clandestin-aerien.jpg"
   ],
   [
    71.3,
-   "gold pan river"
+   "images-ia/a19-orpailleurs.jpg"
   ],
   [
    73.0,
-   "amazon river boat"
+   "cartes/m6-orpailleurs.png"
   ],
   [
    75.1,
-   "river gold mining"
+   "images-ia/a28-poudre-or.jpg"
   ],
   [
    77.9,
-   "excavator mud"
+   "images-ia/a29-pirogue.jpg"
   ],
   [
    80.3,
-   "government building paris"
-  ],
-  [
-   81.8,
-   "counting euro banknotes"
+   "images-ia/a31-sac-or.jpg"
   ],
   [
    85.6,
-   "empty wallet"
+   "images-ia/a32-cayenne-rue.jpg"
   ],
   [
    88.8,
-   "excavator digging"
+   "images-ia/a33-riviere.jpg"
   ],
   [
    91.0,
-   "polluted river"
+   "images-ia/a34-mercure.jpg"
   ],
   [
    94.3,
-   "dubai skyline"
+   "images-ia/a35-dubai-1960.jpg"
   ],
   [
    96.6,
-   "oil pump"
+   "images-ia/a36-plateforme.jpg"
   ],
   [
    97.7,
-   "dubai aerial"
+   "images-ia/a37-dubai-skyline.jpg"
   ],
   [
    99.1,
-   "container port"
+   "images-ia/a38-port.jpg"
   ],
   [
    101.4,
-   "cargo ship"
+   "images-ia/a39-zone-franche.jpg"
   ],
   [
    102.4,
-   "airplane flying sky"
+   "images-ia/a40-avion.jpg"
   ],
   [
    103.7,
-   "oil platform sea"
+   "cartes/m7-guyana.png"
   ],
   [
    106.7,
-   "stock market screen"
+   "images-ia/a41-fpso.jpg"
   ],
   [
    108.0,
-   "construction cranes city"
-  ],
-  [
-   110.3,
-   "dollar bills"
+   "images-ia/a42-guyana-boom.jpg"
   ],
   [
    113.4,
-   "rainforest sunrise"
+   "cartes/m8-guyane-contour.png"
   ],
   [
    115.9,
-   "land surveyor"
+   "images-ia/a44-inventaire.jpg"
   ],
   [
    118.4,
-   "mining truck"
+   "images-ia/a45-mine-controlee.jpg"
   ],
   [
    121.6,
-   "parliament"
+   "images-ia/a30-senat.jpg"
   ],
   [
    123.0,
-   "molten metal pouring"
+   "images-ia/a46-coulee.jpg"
   ],
   [
    126.1,
-   "coins stack"
+   "images-ia/a47-ecole.jpg"
   ],
   [
    129.6,
-   "tropical coastline aerial"
+   "cartes/m9-portugal.png"
   ],
   [
    131.8,
-   "tropical market people"
+   "images-ia/a48-cayenne-aerien.jpg"
   ],
   [
    133.3,
-   "gold coins"
+   "images-ia/a01-or.jpg"
   ],
   [
    134.0,
-   "metal factory"
+   "images-ia/a08-mineraux.jpg"
   ],
   [
    135.7,
-   null
+   "images-ia/a49-fusee.jpg"
   ],
   [
    137.5,
-   "wooden houses poverty"
+   "images-ia/a50-quartier.jpg"
   ],
   [
    141.7,
-   "rainforest aerial"
-  ],
-  [
-   143.4,
-   "gold nugget"
+   "cartes/m10-guyane-or.png"
   ]
  ]
 }
