@@ -1,0 +1,2288 @@
+{
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 36,
+      "imagePath": "img-0.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 36,
+      "endFrame": 133,
+      "clipPath": "clip-1.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 133,
+      "endFrame": 190,
+      "imagePath": "img-2.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 190,
+      "endFrame": 273,
+      "clipPath": "clip-3.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 273,
+      "endFrame": 335,
+      "imagePath": "img-4.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 335,
+      "endFrame": 406,
+      "clipPath": "clip-5.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 406,
+      "endFrame": 473,
+      "clipPath": "clip-6.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 473,
+      "endFrame": 542,
+      "clipPath": "clip-7.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 542,
+      "endFrame": 595,
+      "imagePath": "img-8.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 595,
+      "endFrame": 624,
+      "clipPath": "clip-9.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 624,
+      "endFrame": 743,
+      "imagePath": "img-10.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 743,
+      "endFrame": 794,
+      "imagePath": "img-11.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 794,
+      "endFrame": 831,
+      "imagePath": "img-12.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 831,
+      "endFrame": 958,
+      "clipPath": "clip-13.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 958,
+      "endFrame": 1037,
+      "imagePath": "img-14.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1037,
+      "endFrame": 1109,
+      "clipPath": "clip-15.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1109,
+      "endFrame": 1158,
+      "clipPath": "clip-16.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1158,
+      "endFrame": 1274,
+      "clipPath": "clip-17.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1274,
+      "endFrame": 1332,
+      "clipPath": "clip-18.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1332,
+      "endFrame": 1373,
+      "clipPath": "clip-19.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1373,
+      "endFrame": 1445,
+      "clipPath": "clip-20.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1445,
+      "endFrame": 1495,
+      "clipPath": "clip-21.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1495,
+      "endFrame": 1543,
+      "clipPath": "clip-22.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1543,
+      "endFrame": 1591,
+      "clipPath": "clip-23.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1591,
+      "endFrame": 1641,
+      "clipPath": "clip-24.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1641,
+      "endFrame": 1725,
+      "clipPath": "clip-25.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1725,
+      "endFrame": 1806,
+      "clipPath": "clip-26.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1806,
+      "endFrame": 1893,
+      "clipPath": "clip-27.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1893,
+      "endFrame": 1955,
+      "clipPath": "clip-28.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1955,
+      "endFrame": 2059,
+      "clipPath": "clip-29.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2059,
+      "endFrame": 2156,
+      "clipPath": "clip-30.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2156,
+      "endFrame": 2278,
+      "clipPath": "clip-31.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2278,
+      "endFrame": 2331,
+      "clipPath": "clip-32.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2331,
+      "endFrame": 2405,
+      "clipPath": "clip-33.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2405,
+      "endFrame": 2461,
+      "clipPath": "clip-34.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2461,
+      "endFrame": 2499,
+      "clipPath": "clip-35.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2499,
+      "endFrame": 2600,
+      "clipPath": "clip-36.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2600,
+      "endFrame": 2689,
+      "clipPath": "clip-37.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2689,
+      "endFrame": 2770,
+      "clipPath": "clip-38.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2770,
+      "endFrame": 2843,
+      "clipPath": "clip-39.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2843,
+      "endFrame": 2927,
+      "clipPath": "clip-40.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2927,
+      "endFrame": 3027,
+      "clipPath": "clip-41.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3027,
+      "endFrame": 3097,
+      "clipPath": "clip-42.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3097,
+      "endFrame": 3153,
+      "clipPath": "clip-43.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3153,
+      "endFrame": 3301,
+      "clipPath": "clip-44.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3301,
+      "endFrame": 3372,
+      "clipPath": "clip-45.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3372,
+      "endFrame": 3433,
+      "clipPath": "clip-46.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3433,
+      "endFrame": 3493,
+      "imagePath": "img-47.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3493,
+      "endFrame": 3620,
+      "clipPath": "clip-48.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3620,
+      "endFrame": 3685,
+      "clipPath": "clip-49.mp4",
+      "source": "stock-video"
+    }
+  ],
+  "audioPath": "audio.mp3",
+  "musicPath": "music.mp3",
+  "musicVolume": 0.07,
+  "words": [
+    {
+      "text": "Comment",
+      "startFrame": 9,
+      "endFrame": 15
+    },
+    {
+      "text": "le",
+      "startFrame": 17,
+      "endFrame": 19
+    },
+    {
+      "text": "Canada,",
+      "startFrame": 20,
+      "endFrame": 33
+    },
+    {
+      "text": "au",
+      "startFrame": 38,
+      "endFrame": 42
+    },
+    {
+      "text": "bord",
+      "startFrame": 44,
+      "endFrame": 49
+    },
+    {
+      "text": "de",
+      "startFrame": 50,
+      "endFrame": 51
+    },
+    {
+      "text": "la",
+      "startFrame": 52,
+      "endFrame": 54
+    },
+    {
+      "text": "faillite,",
+      "startFrame": 55,
+      "endFrame": 68
+    },
+    {
+      "text": "s'en",
+      "startFrame": 73,
+      "endFrame": 78
+    },
+    {
+      "text": "est",
+      "startFrame": 79,
+      "endFrame": 81
+    },
+    {
+      "text": "sorti",
+      "startFrame": 82,
+      "endFrame": 91
+    },
+    {
+      "text": "en",
+      "startFrame": 92,
+      "endFrame": 95
+    },
+    {
+      "text": "seulement",
+      "startFrame": 96,
+      "endFrame": 105
+    },
+    {
+      "text": "trois",
+      "startFrame": 106,
+      "endFrame": 115
+    },
+    {
+      "text": "ans.",
+      "startFrame": 116,
+      "endFrame": 126
+    },
+    {
+      "text": "Janvier",
+      "startFrame": 136,
+      "endFrame": 148
+    },
+    {
+      "text": "1995.",
+      "startFrame": 150,
+      "endFrame": 186
+    },
+    {
+      "text": "Le",
+      "startFrame": 192,
+      "endFrame": 195
+    },
+    {
+      "text": "Wall",
+      "startFrame": 196,
+      "endFrame": 200
+    },
+    {
+      "text": "Street",
+      "startFrame": 201,
+      "endFrame": 205
+    },
+    {
+      "text": "Journal",
+      "startFrame": 206,
+      "endFrame": 215
+    },
+    {
+      "text": "se",
+      "startFrame": 216,
+      "endFrame": 219
+    },
+    {
+      "text": "demande",
+      "startFrame": 220,
+      "endFrame": 228
+    },
+    {
+      "text": "si",
+      "startFrame": 229,
+      "endFrame": 232
+    },
+    {
+      "text": "le",
+      "startFrame": 233,
+      "endFrame": 234
+    },
+    {
+      "text": "Canada",
+      "startFrame": 236,
+      "endFrame": 243
+    },
+    {
+      "text": "est",
+      "startFrame": 246,
+      "endFrame": 248
+    },
+    {
+      "text": "en",
+      "startFrame": 250,
+      "endFrame": 251
+    },
+    {
+      "text": "faillite.",
+      "startFrame": 252,
+      "endFrame": 268
+    },
+    {
+      "text": "Le",
+      "startFrame": 275,
+      "endFrame": 279
+    },
+    {
+      "text": "pays",
+      "startFrame": 280,
+      "endFrame": 286
+    },
+    {
+      "text": "est",
+      "startFrame": 287,
+      "endFrame": 288
+    },
+    {
+      "text": "en",
+      "startFrame": 289,
+      "endFrame": 291
+    },
+    {
+      "text": "déficit",
+      "startFrame": 292,
+      "endFrame": 302
+    },
+    {
+      "text": "depuis",
+      "startFrame": 304,
+      "endFrame": 310
+    },
+    {
+      "text": "plus",
+      "startFrame": 311,
+      "endFrame": 315
+    },
+    {
+      "text": "de",
+      "startFrame": 316,
+      "endFrame": 318
+    },
+    {
+      "text": "vingt",
+      "startFrame": 319,
+      "endFrame": 325
+    },
+    {
+      "text": "ans.",
+      "startFrame": 327,
+      "endFrame": 334
+    },
+    {
+      "text": "Il",
+      "startFrame": 337,
+      "endFrame": 341
+    },
+    {
+      "text": "lui",
+      "startFrame": 342,
+      "endFrame": 344
+    },
+    {
+      "text": "manque",
+      "startFrame": 346,
+      "endFrame": 351
+    },
+    {
+      "text": "42",
+      "startFrame": 352,
+      "endFrame": 355
+    },
+    {
+      "text": "milliards",
+      "startFrame": 356,
+      "endFrame": 368
+    },
+    {
+      "text": "de",
+      "startFrame": 370,
+      "endFrame": 372
+    },
+    {
+      "text": "dollars",
+      "startFrame": 374,
+      "endFrame": 383
+    },
+    {
+      "text": "par",
+      "startFrame": 387,
+      "endFrame": 392
+    },
+    {
+      "text": "an,",
+      "startFrame": 393,
+      "endFrame": 402
+    },
+    {
+      "text": "sa",
+      "startFrame": 408,
+      "endFrame": 412
+    },
+    {
+      "text": "dette",
+      "startFrame": 414,
+      "endFrame": 417
+    },
+    {
+      "text": "approche",
+      "startFrame": 421,
+      "endFrame": 428
+    },
+    {
+      "text": "70",
+      "startFrame": 430,
+      "endFrame": 441
+    },
+    {
+      "text": "%",
+      "startFrame": 447,
+      "endFrame": 452
+    },
+    {
+      "text": "du",
+      "startFrame": 453,
+      "endFrame": 456
+    },
+    {
+      "text": "PIB,",
+      "startFrame": 457,
+      "endFrame": 469
+    },
+    {
+      "text": "et",
+      "startFrame": 475,
+      "endFrame": 483
+    },
+    {
+      "text": "un",
+      "startFrame": 484,
+      "endFrame": 490
+    },
+    {
+      "text": "tiers",
+      "startFrame": 492,
+      "endFrame": 498
+    },
+    {
+      "text": "des",
+      "startFrame": 499,
+      "endFrame": 502
+    },
+    {
+      "text": "impôts",
+      "startFrame": 503,
+      "endFrame": 511
+    },
+    {
+      "text": "part",
+      "startFrame": 512,
+      "endFrame": 515
+    },
+    {
+      "text": "en",
+      "startFrame": 516,
+      "endFrame": 517
+    },
+    {
+      "text": "intérêts.",
+      "startFrame": 519,
+      "endFrame": 535
+    },
+    {
+      "text": "Un",
+      "startFrame": 545,
+      "endFrame": 549
+    },
+    {
+      "text": "homme",
+      "startFrame": 550,
+      "endFrame": 556
+    },
+    {
+      "text": "va",
+      "startFrame": 558,
+      "endFrame": 559
+    },
+    {
+      "text": "renverser",
+      "startFrame": 560,
+      "endFrame": 572
+    },
+    {
+      "text": "la",
+      "startFrame": 573,
+      "endFrame": 575
+    },
+    {
+      "text": "situation :",
+      "startFrame": 577,
+      "endFrame": 596
+    },
+    {
+      "text": "Jean",
+      "startFrame": 597,
+      "endFrame": 602
+    },
+    {
+      "text": "Chrétien.",
+      "startFrame": 604,
+      "endFrame": 620
+    },
+    {
+      "text": "Premier",
+      "startFrame": 627,
+      "endFrame": 636
+    },
+    {
+      "text": "ministre",
+      "startFrame": 637,
+      "endFrame": 647
+    },
+    {
+      "text": "depuis",
+      "startFrame": 650,
+      "endFrame": 657
+    },
+    {
+      "text": "fin",
+      "startFrame": 659,
+      "endFrame": 662
+    },
+    {
+      "text": "1993,",
+      "startFrame": 664,
+      "endFrame": 698
+    },
+    {
+      "text": "ancien",
+      "startFrame": 703,
+      "endFrame": 712
+    },
+    {
+      "text": "ministre",
+      "startFrame": 714,
+      "endFrame": 721
+    },
+    {
+      "text": "des",
+      "startFrame": 724,
+      "endFrame": 726
+    },
+    {
+      "text": "Finances,",
+      "startFrame": 728,
+      "endFrame": 741
+    },
+    {
+      "text": "il",
+      "startFrame": 746,
+      "endFrame": 752
+    },
+    {
+      "text": "connaît",
+      "startFrame": 753,
+      "endFrame": 762
+    },
+    {
+      "text": "l'État",
+      "startFrame": 764,
+      "endFrame": 770
+    },
+    {
+      "text": "par",
+      "startFrame": 771,
+      "endFrame": 773
+    },
+    {
+      "text": "cœur.",
+      "startFrame": 774,
+      "endFrame": 788
+    },
+    {
+      "text": "Il",
+      "startFrame": 796,
+      "endFrame": 800
+    },
+    {
+      "text": "s'entoure",
+      "startFrame": 801,
+      "endFrame": 812
+    },
+    {
+      "text": "de",
+      "startFrame": 813,
+      "endFrame": 814
+    },
+    {
+      "text": "deux",
+      "startFrame": 816,
+      "endFrame": 821
+    },
+    {
+      "text": "hommes :",
+      "startFrame": 822,
+      "endFrame": 832
+    },
+    {
+      "text": "Paul",
+      "startFrame": 833,
+      "endFrame": 837
+    },
+    {
+      "text": "Martin",
+      "startFrame": 839,
+      "endFrame": 849
+    },
+    {
+      "text": "aux",
+      "startFrame": 850,
+      "endFrame": 853
+    },
+    {
+      "text": "Finances,",
+      "startFrame": 854,
+      "endFrame": 867
+    },
+    {
+      "text": "et",
+      "startFrame": 873,
+      "endFrame": 880
+    },
+    {
+      "text": "Marcel",
+      "startFrame": 881,
+      "endFrame": 890
+    },
+    {
+      "text": "Massé,",
+      "startFrame": 891,
+      "endFrame": 904
+    },
+    {
+      "text": "chargé",
+      "startFrame": 908,
+      "endFrame": 917
+    },
+    {
+      "text": "de",
+      "startFrame": 918,
+      "endFrame": 919
+    },
+    {
+      "text": "repenser",
+      "startFrame": 921,
+      "endFrame": 931
+    },
+    {
+      "text": "tout",
+      "startFrame": 932,
+      "endFrame": 936
+    },
+    {
+      "text": "l'État.",
+      "startFrame": 937,
+      "endFrame": 953
+    },
+    {
+      "text": "Et",
+      "startFrame": 960,
+      "endFrame": 963
+    },
+    {
+      "text": "il",
+      "startFrame": 964,
+      "endFrame": 965
+    },
+    {
+      "text": "impose",
+      "startFrame": 967,
+      "endFrame": 974
+    },
+    {
+      "text": "la",
+      "startFrame": 976,
+      "endFrame": 978
+    },
+    {
+      "text": "discipline",
+      "startFrame": 979,
+      "endFrame": 992
+    },
+    {
+      "text": "à",
+      "startFrame": 993,
+      "endFrame": 996
+    },
+    {
+      "text": "tout",
+      "startFrame": 997,
+      "endFrame": 1002
+    },
+    {
+      "text": "son",
+      "startFrame": 1004,
+      "endFrame": 1008
+    },
+    {
+      "text": "gouvernement.",
+      "startFrame": 1009,
+      "endFrame": 1028
+    },
+    {
+      "text": "Leur",
+      "startFrame": 1040,
+      "endFrame": 1045
+    },
+    {
+      "text": "méthode",
+      "startFrame": 1046,
+      "endFrame": 1054
+    },
+    {
+      "text": "s'appelle",
+      "startFrame": 1055,
+      "endFrame": 1066
+    },
+    {
+      "text": "la",
+      "startFrame": 1068,
+      "endFrame": 1070
+    },
+    {
+      "text": "revue",
+      "startFrame": 1072,
+      "endFrame": 1081
+    },
+    {
+      "text": "des",
+      "startFrame": 1082,
+      "endFrame": 1084
+    },
+    {
+      "text": "programmes.",
+      "startFrame": 1084,
+      "endFrame": 1103
+    },
+    {
+      "text": "Pas",
+      "startFrame": 1112,
+      "endFrame": 1117
+    },
+    {
+      "text": "question",
+      "startFrame": 1118,
+      "endFrame": 1121
+    },
+    {
+      "text": "de",
+      "startFrame": 1126,
+      "endFrame": 1128
+    },
+    {
+      "text": "couper",
+      "startFrame": 1130,
+      "endFrame": 1133
+    },
+    {
+      "text": "un",
+      "startFrame": 1135,
+      "endFrame": 1136
+    },
+    {
+      "text": "peu",
+      "startFrame": 1137,
+      "endFrame": 1140
+    },
+    {
+      "text": "partout.",
+      "startFrame": 1141,
+      "endFrame": 1155
+    },
+    {
+      "text": "Chaque",
+      "startFrame": 1160,
+      "endFrame": 1168
+    },
+    {
+      "text": "ministre",
+      "startFrame": 1171,
+      "endFrame": 1181
+    },
+    {
+      "text": "doit",
+      "startFrame": 1183,
+      "endFrame": 1189
+    },
+    {
+      "text": "reprendre",
+      "startFrame": 1190,
+      "endFrame": 1200
+    },
+    {
+      "text": "toutes",
+      "startFrame": 1201,
+      "endFrame": 1208
+    },
+    {
+      "text": "ses",
+      "startFrame": 1209,
+      "endFrame": 1213
+    },
+    {
+      "text": "dépenses",
+      "startFrame": 1214,
+      "endFrame": 1224
+    },
+    {
+      "text": "et",
+      "startFrame": 1229,
+      "endFrame": 1232
+    },
+    {
+      "text": "répondre",
+      "startFrame": 1233,
+      "endFrame": 1244
+    },
+    {
+      "text": "à",
+      "startFrame": 1245,
+      "endFrame": 1246
+    },
+    {
+      "text": "six",
+      "startFrame": 1247,
+      "endFrame": 1254
+    },
+    {
+      "text": "questions.",
+      "startFrame": 1255,
+      "endFrame": 1268
+    },
+    {
+      "text": "Est-ce",
+      "startFrame": 1277,
+      "endFrame": 1282
+    },
+    {
+      "text": "que",
+      "startFrame": 1283,
+      "endFrame": 1285
+    },
+    {
+      "text": "ça",
+      "startFrame": 1286,
+      "endFrame": 1288
+    },
+    {
+      "text": "sert",
+      "startFrame": 1290,
+      "endFrame": 1295
+    },
+    {
+      "text": "encore",
+      "startFrame": 1296,
+      "endFrame": 1301
+    },
+    {
+      "text": "l'intérêt",
+      "startFrame": 1302,
+      "endFrame": 1313
+    },
+    {
+      "text": "public ?",
+      "startFrame": 1314,
+      "endFrame": 1327
+    },
+    {
+      "text": "Est-ce",
+      "startFrame": 1334,
+      "endFrame": 1341
+    },
+    {
+      "text": "le",
+      "startFrame": 1342,
+      "endFrame": 1345
+    },
+    {
+      "text": "rôle",
+      "startFrame": 1346,
+      "endFrame": 1350
+    },
+    {
+      "text": "de",
+      "startFrame": 1351,
+      "endFrame": 1352
+    },
+    {
+      "text": "l'État ?",
+      "startFrame": 1352,
+      "endFrame": 1365
+    },
+    {
+      "text": "Est-ce",
+      "startFrame": 1375,
+      "endFrame": 1380
+    },
+    {
+      "text": "au",
+      "startFrame": 1381,
+      "endFrame": 1383
+    },
+    {
+      "text": "fédéral",
+      "startFrame": 1384,
+      "endFrame": 1393
+    },
+    {
+      "text": "de",
+      "startFrame": 1395,
+      "endFrame": 1398
+    },
+    {
+      "text": "le",
+      "startFrame": 1399,
+      "endFrame": 1400
+    },
+    {
+      "text": "faire,",
+      "startFrame": 1402,
+      "endFrame": 1409
+    },
+    {
+      "text": "ou",
+      "startFrame": 1413,
+      "endFrame": 1416
+    },
+    {
+      "text": "aux",
+      "startFrame": 1417,
+      "endFrame": 1420
+    },
+    {
+      "text": "provinces ?",
+      "startFrame": 1421,
+      "endFrame": 1438
+    },
+    {
+      "text": "Le",
+      "startFrame": 1448,
+      "endFrame": 1450
+    },
+    {
+      "text": "privé",
+      "startFrame": 1452,
+      "endFrame": 1459
+    },
+    {
+      "text": "peut-il",
+      "startFrame": 1461,
+      "endFrame": 1467
+    },
+    {
+      "text": "s'en",
+      "startFrame": 1468,
+      "endFrame": 1473
+    },
+    {
+      "text": "charger ?",
+      "startFrame": 1475,
+      "endFrame": 1487
+    },
+    {
+      "text": "Peut-on",
+      "startFrame": 1498,
+      "endFrame": 1507
+    },
+    {
+      "text": "le",
+      "startFrame": 1508,
+      "endFrame": 1509
+    },
+    {
+      "text": "faire",
+      "startFrame": 1511,
+      "endFrame": 1513
+    },
+    {
+      "text": "pour",
+      "startFrame": 1514,
+      "endFrame": 1518
+    },
+    {
+      "text": "moins",
+      "startFrame": 1520,
+      "endFrame": 1523
+    },
+    {
+      "text": "cher ?",
+      "startFrame": 1525,
+      "endFrame": 1537
+    },
+    {
+      "text": "Et",
+      "startFrame": 1545,
+      "endFrame": 1548
+    },
+    {
+      "text": "a-t-on",
+      "startFrame": 1549,
+      "endFrame": 1555
+    },
+    {
+      "text": "les",
+      "startFrame": 1557,
+      "endFrame": 1558
+    },
+    {
+      "text": "moyens",
+      "startFrame": 1559,
+      "endFrame": 1567
+    },
+    {
+      "text": "de",
+      "startFrame": 1568,
+      "endFrame": 1569
+    },
+    {
+      "text": "le",
+      "startFrame": 1571,
+      "endFrame": 1572
+    },
+    {
+      "text": "payer ?",
+      "startFrame": 1573,
+      "endFrame": 1583
+    },
+    {
+      "text": "Aucun",
+      "startFrame": 1594,
+      "endFrame": 1603
+    },
+    {
+      "text": "ministère",
+      "startFrame": 1604,
+      "endFrame": 1615
+    },
+    {
+      "text": "n'y",
+      "startFrame": 1617,
+      "endFrame": 1621
+    },
+    {
+      "text": "échappe.",
+      "startFrame": 1621,
+      "endFrame": 1632
+    },
+    {
+      "text": "Février",
+      "startFrame": 1643,
+      "endFrame": 1658
+    },
+    {
+      "text": "1995,",
+      "startFrame": 1660,
+      "endFrame": 1694
+    },
+    {
+      "text": "le",
+      "startFrame": 1698,
+      "endFrame": 1702
+    },
+    {
+      "text": "budget",
+      "startFrame": 1703,
+      "endFrame": 1712
+    },
+    {
+      "text": "tombe :",
+      "startFrame": 1713,
+      "endFrame": 1726
+    },
+    {
+      "text": "7",
+      "startFrame": 1727,
+      "endFrame": 1729
+    },
+    {
+      "text": "dollars",
+      "startFrame": 1731,
+      "endFrame": 1742
+    },
+    {
+      "text": "d'économies",
+      "startFrame": 1745,
+      "endFrame": 1761
+    },
+    {
+      "text": "pour",
+      "startFrame": 1762,
+      "endFrame": 1766
+    },
+    {
+      "text": "1",
+      "startFrame": 1768,
+      "endFrame": 1770
+    },
+    {
+      "text": "dollar",
+      "startFrame": 1771,
+      "endFrame": 1779
+    },
+    {
+      "text": "d'impôt",
+      "startFrame": 1784,
+      "endFrame": 1791
+    },
+    {
+      "text": "nouveau.",
+      "startFrame": 1793,
+      "endFrame": 1804
+    },
+    {
+      "text": "Les",
+      "startFrame": 1808,
+      "endFrame": 1813
+    },
+    {
+      "text": "subventions",
+      "startFrame": 1814,
+      "endFrame": 1827
+    },
+    {
+      "text": "aux",
+      "startFrame": 1829,
+      "endFrame": 1831
+    },
+    {
+      "text": "entreprises",
+      "startFrame": 1832,
+      "endFrame": 1845
+    },
+    {
+      "text": "baissent",
+      "startFrame": 1848,
+      "endFrame": 1854
+    },
+    {
+      "text": "de",
+      "startFrame": 1855,
+      "endFrame": 1858
+    },
+    {
+      "text": "60",
+      "startFrame": 1859,
+      "endFrame": 1871
+    },
+    {
+      "text": "%.",
+      "startFrame": 1877,
+      "endFrame": 1889
+    },
+    {
+      "text": "Les",
+      "startFrame": 1895,
+      "endFrame": 1899
+    },
+    {
+      "text": "chemins",
+      "startFrame": 1900,
+      "endFrame": 1908
+    },
+    {
+      "text": "de",
+      "startFrame": 1909,
+      "endFrame": 1910
+    },
+    {
+      "text": "fer",
+      "startFrame": 1912,
+      "endFrame": 1913
+    },
+    {
+      "text": "nationaux",
+      "startFrame": 1914,
+      "endFrame": 1926
+    },
+    {
+      "text": "sont",
+      "startFrame": 1927,
+      "endFrame": 1932
+    },
+    {
+      "text": "vendus.",
+      "startFrame": 1934,
+      "endFrame": 1951
+    },
+    {
+      "text": "La",
+      "startFrame": 1957,
+      "endFrame": 1964
+    },
+    {
+      "text": "fonction",
+      "startFrame": 1965,
+      "endFrame": 1969
+    },
+    {
+      "text": "publique",
+      "startFrame": 1973,
+      "endFrame": 1982
+    },
+    {
+      "text": "perd",
+      "startFrame": 1984,
+      "endFrame": 1991
+    },
+    {
+      "text": "45",
+      "startFrame": 1992,
+      "endFrame": 1998
+    },
+    {
+      "text": "000",
+      "startFrame": 2001,
+      "endFrame": 2011
+    },
+    {
+      "text": "emplois,",
+      "startFrame": 2012,
+      "endFrame": 2023
+    },
+    {
+      "text": "près",
+      "startFrame": 2026,
+      "endFrame": 2032
+    },
+    {
+      "text": "d'un",
+      "startFrame": 2033,
+      "endFrame": 2038
+    },
+    {
+      "text": "sur",
+      "startFrame": 2039,
+      "endFrame": 2043
+    },
+    {
+      "text": "cinq.",
+      "startFrame": 2044,
+      "endFrame": 2055
+    },
+    {
+      "text": "En",
+      "startFrame": 2061,
+      "endFrame": 2067
+    },
+    {
+      "text": "deux",
+      "startFrame": 2069,
+      "endFrame": 2074
+    },
+    {
+      "text": "ans,",
+      "startFrame": 2075,
+      "endFrame": 2083
+    },
+    {
+      "text": "les",
+      "startFrame": 2088,
+      "endFrame": 2092
+    },
+    {
+      "text": "dépenses",
+      "startFrame": 2093,
+      "endFrame": 2101
+    },
+    {
+      "text": "de",
+      "startFrame": 2102,
+      "endFrame": 2103
+    },
+    {
+      "text": "l'État",
+      "startFrame": 2104,
+      "endFrame": 2112
+    },
+    {
+      "text": "reculent",
+      "startFrame": 2113,
+      "endFrame": 2124
+    },
+    {
+      "text": "de",
+      "startFrame": 2125,
+      "endFrame": 2126
+    },
+    {
+      "text": "10",
+      "startFrame": 2128,
+      "endFrame": 2136
+    },
+    {
+      "text": "%.",
+      "startFrame": 2140,
+      "endFrame": 2149
+    },
+    {
+      "text": "Trois",
+      "startFrame": 2158,
+      "endFrame": 2163
+    },
+    {
+      "text": "ans",
+      "startFrame": 2165,
+      "endFrame": 2168
+    },
+    {
+      "text": "plus",
+      "startFrame": 2170,
+      "endFrame": 2172
+    },
+    {
+      "text": "tard,",
+      "startFrame": 2174,
+      "endFrame": 2184
+    },
+    {
+      "text": "le",
+      "startFrame": 2190,
+      "endFrame": 2194
+    },
+    {
+      "text": "Canada",
+      "startFrame": 2195,
+      "endFrame": 2200
+    },
+    {
+      "text": "affiche",
+      "startFrame": 2206,
+      "endFrame": 2212
+    },
+    {
+      "text": "son",
+      "startFrame": 2215,
+      "endFrame": 2217
+    },
+    {
+      "text": "premier",
+      "startFrame": 2218,
+      "endFrame": 2229
+    },
+    {
+      "text": "excédent",
+      "startFrame": 2230,
+      "endFrame": 2241
+    },
+    {
+      "text": "depuis",
+      "startFrame": 2243,
+      "endFrame": 2249
+    },
+    {
+      "text": "vingt-huit",
+      "startFrame": 2250,
+      "endFrame": 2262
+    },
+    {
+      "text": "ans.",
+      "startFrame": 2263,
+      "endFrame": 2273
+    },
+    {
+      "text": "Il",
+      "startFrame": 2281,
+      "endFrame": 2283
+    },
+    {
+      "text": "y",
+      "startFrame": 2284,
+      "endFrame": 2286
+    },
+    {
+      "text": "en",
+      "startFrame": 2287,
+      "endFrame": 2288
+    },
+    {
+      "text": "aura",
+      "startFrame": 2290,
+      "endFrame": 2296
+    },
+    {
+      "text": "onze",
+      "startFrame": 2297,
+      "endFrame": 2306
+    },
+    {
+      "text": "d'affilée.",
+      "startFrame": 2307,
+      "endFrame": 2327
+    },
+    {
+      "text": "La",
+      "startFrame": 2333,
+      "endFrame": 2337
+    },
+    {
+      "text": "dette",
+      "startFrame": 2338,
+      "endFrame": 2345
+    },
+    {
+      "text": "tombe",
+      "startFrame": 2348,
+      "endFrame": 2355
+    },
+    {
+      "text": "sous",
+      "startFrame": 2356,
+      "endFrame": 2360
+    },
+    {
+      "text": "les",
+      "startFrame": 2361,
+      "endFrame": 2362
+    },
+    {
+      "text": "30",
+      "startFrame": 2364,
+      "endFrame": 2372
+    },
+    {
+      "text": "%",
+      "startFrame": 2376,
+      "endFrame": 2380
+    },
+    {
+      "text": "du",
+      "startFrame": 2382,
+      "endFrame": 2384
+    },
+    {
+      "text": "PIB.",
+      "startFrame": 2385,
+      "endFrame": 2400
+    },
+    {
+      "text": "Et",
+      "startFrame": 2407,
+      "endFrame": 2410
+    },
+    {
+      "text": "Chrétien",
+      "startFrame": 2411,
+      "endFrame": 2423
+    },
+    {
+      "text": "est",
+      "startFrame": 2424,
+      "endFrame": 2426
+    },
+    {
+      "text": "réélu",
+      "startFrame": 2428,
+      "endFrame": 2435
+    },
+    {
+      "text": "deux",
+      "startFrame": 2437,
+      "endFrame": 2443
+    },
+    {
+      "text": "fois.",
+      "startFrame": 2444,
+      "endFrame": 2454
+    },
+    {
+      "text": "Pourquoi",
+      "startFrame": 2464,
+      "endFrame": 2470
+    },
+    {
+      "text": "je",
+      "startFrame": 2471,
+      "endFrame": 2473
+    },
+    {
+      "text": "vous",
+      "startFrame": 2474,
+      "endFrame": 2476
+    },
+    {
+      "text": "raconte",
+      "startFrame": 2478,
+      "endFrame": 2484
+    },
+    {
+      "text": "ça ?",
+      "startFrame": 2485,
+      "endFrame": 2493
+    },
+    {
+      "text": "Parce",
+      "startFrame": 2502,
+      "endFrame": 2507
+    },
+    {
+      "text": "que",
+      "startFrame": 2508,
+      "endFrame": 2509
+    },
+    {
+      "text": "la",
+      "startFrame": 2510,
+      "endFrame": 2513
+    },
+    {
+      "text": "France",
+      "startFrame": 2514,
+      "endFrame": 2519
+    },
+    {
+      "text": "ressemble",
+      "startFrame": 2522,
+      "endFrame": 2531
+    },
+    {
+      "text": "beaucoup",
+      "startFrame": 2532,
+      "endFrame": 2544
+    },
+    {
+      "text": "au",
+      "startFrame": 2545,
+      "endFrame": 2546
+    },
+    {
+      "text": "Canada",
+      "startFrame": 2548,
+      "endFrame": 2554
+    },
+    {
+      "text": "de",
+      "startFrame": 2557,
+      "endFrame": 2559
+    },
+    {
+      "text": "1993.",
+      "startFrame": 2560,
+      "endFrame": 2595
+    },
+    {
+      "text": "Notre",
+      "startFrame": 2603,
+      "endFrame": 2609
+    },
+    {
+      "text": "déficit",
+      "startFrame": 2612,
+      "endFrame": 2626
+    },
+    {
+      "text": "est",
+      "startFrame": 2628,
+      "endFrame": 2630
+    },
+    {
+      "text": "de",
+      "startFrame": 2631,
+      "endFrame": 2633
+    },
+    {
+      "text": "152",
+      "startFrame": 2635,
+      "endFrame": 2641
+    },
+    {
+      "text": "milliards",
+      "startFrame": 2643,
+      "endFrame": 2662
+    },
+    {
+      "text": "d'euros.",
+      "startFrame": 2664,
+      "endFrame": 2685
+    },
+    {
+      "text": "Notre",
+      "startFrame": 2691,
+      "endFrame": 2697
+    },
+    {
+      "text": "dette",
+      "startFrame": 2700,
+      "endFrame": 2706
+    },
+    {
+      "text": "frôle",
+      "startFrame": 2709,
+      "endFrame": 2718
+    },
+    {
+      "text": "120",
+      "startFrame": 2722,
+      "endFrame": 2734
+    },
+    {
+      "text": "%",
+      "startFrame": 2738,
+      "endFrame": 2742
+    },
+    {
+      "text": "du",
+      "startFrame": 2743,
+      "endFrame": 2747
+    },
+    {
+      "text": "PIB.",
+      "startFrame": 2749,
+      "endFrame": 2764
+    },
+    {
+      "text": "On",
+      "startFrame": 2772,
+      "endFrame": 2778
+    },
+    {
+      "text": "paie",
+      "startFrame": 2779,
+      "endFrame": 2783
+    },
+    {
+      "text": "65",
+      "startFrame": 2784,
+      "endFrame": 2789
+    },
+    {
+      "text": "milliards",
+      "startFrame": 2791,
+      "endFrame": 2812
+    },
+    {
+      "text": "d'intérêts",
+      "startFrame": 2813,
+      "endFrame": 2825
+    },
+    {
+      "text": "par",
+      "startFrame": 2826,
+      "endFrame": 2830
+    },
+    {
+      "text": "an.",
+      "startFrame": 2831,
+      "endFrame": 2839
+    },
+    {
+      "text": "La",
+      "startFrame": 2845,
+      "endFrame": 2848
+    },
+    {
+      "text": "dépense",
+      "startFrame": 2849,
+      "endFrame": 2857
+    },
+    {
+      "text": "publique",
+      "startFrame": 2858,
+      "endFrame": 2866
+    },
+    {
+      "text": "atteint",
+      "startFrame": 2868,
+      "endFrame": 2875
+    },
+    {
+      "text": "57",
+      "startFrame": 2876,
+      "endFrame": 2890
+    },
+    {
+      "text": "%",
+      "startFrame": 2896,
+      "endFrame": 2903
+    },
+    {
+      "text": "du",
+      "startFrame": 2904,
+      "endFrame": 2907
+    },
+    {
+      "text": "PIB,",
+      "startFrame": 2908,
+      "endFrame": 2920
+    },
+    {
+      "text": "et",
+      "startFrame": 2926,
+      "endFrame": 2929
+    },
+    {
+      "text": "le",
+      "startFrame": 2930,
+      "endFrame": 2932
+    },
+    {
+      "text": "dernier",
+      "startFrame": 2934,
+      "endFrame": 2941
+    },
+    {
+      "text": "budget",
+      "startFrame": 2943,
+      "endFrame": 2950
+    },
+    {
+      "text": "à",
+      "startFrame": 2952,
+      "endFrame": 2953
+    },
+    {
+      "text": "l'équilibre",
+      "startFrame": 2954,
+      "endFrame": 2964
+    },
+    {
+      "text": "date",
+      "startFrame": 2968,
+      "endFrame": 2973
+    },
+    {
+      "text": "de",
+      "startFrame": 2975,
+      "endFrame": 2978
+    },
+    {
+      "text": "1974.",
+      "startFrame": 2980,
+      "endFrame": 3018
+    },
+    {
+      "text": "On",
+      "startFrame": 3029,
+      "endFrame": 3034
+    },
+    {
+      "text": "entend",
+      "startFrame": 3036,
+      "endFrame": 3042
+    },
+    {
+      "text": "souvent",
+      "startFrame": 3043,
+      "endFrame": 3051
+    },
+    {
+      "text": "qu'on",
+      "startFrame": 3052,
+      "endFrame": 3056
+    },
+    {
+      "text": "ne",
+      "startFrame": 3057,
+      "endFrame": 3059
+    },
+    {
+      "text": "peut",
+      "startFrame": 3060,
+      "endFrame": 3064
+    },
+    {
+      "text": "rien",
+      "startFrame": 3065,
+      "endFrame": 3070
+    },
+    {
+      "text": "y",
+      "startFrame": 3071,
+      "endFrame": 3074
+    },
+    {
+      "text": "faire.",
+      "startFrame": 3075,
+      "endFrame": 3089
+    },
+    {
+      "text": "Le",
+      "startFrame": 3100,
+      "endFrame": 3102
+    },
+    {
+      "text": "Canada",
+      "startFrame": 3104,
+      "endFrame": 3111
+    },
+    {
+      "text": "montre",
+      "startFrame": 3116,
+      "endFrame": 3124
+    },
+    {
+      "text": "que",
+      "startFrame": 3125,
+      "endFrame": 3127
+    },
+    {
+      "text": "ce",
+      "startFrame": 3128,
+      "endFrame": 3129
+    },
+    {
+      "text": "n'est",
+      "startFrame": 3130,
+      "endFrame": 3134
+    },
+    {
+      "text": "pas",
+      "startFrame": 3135,
+      "endFrame": 3137
+    },
+    {
+      "text": "vrai.",
+      "startFrame": 3138,
+      "endFrame": 3149
+    },
+    {
+      "text": "Si",
+      "startFrame": 3156,
+      "endFrame": 3161
+    },
+    {
+      "text": "la",
+      "startFrame": 3162,
+      "endFrame": 3163
+    },
+    {
+      "text": "France",
+      "startFrame": 3165,
+      "endFrame": 3170
+    },
+    {
+      "text": "revenait",
+      "startFrame": 3172,
+      "endFrame": 3180
+    },
+    {
+      "text": "à",
+      "startFrame": 3181,
+      "endFrame": 3183
+    },
+    {
+      "text": "53",
+      "startFrame": 3184,
+      "endFrame": 3195
+    },
+    {
+      "text": "%",
+      "startFrame": 3200,
+      "endFrame": 3206
+    },
+    {
+      "text": "du",
+      "startFrame": 3207,
+      "endFrame": 3209
+    },
+    {
+      "text": "PIB,",
+      "startFrame": 3211,
+      "endFrame": 3222
+    },
+    {
+      "text": "le",
+      "startFrame": 3226,
+      "endFrame": 3236
+    },
+    {
+      "text": "niveau",
+      "startFrame": 3238,
+      "endFrame": 3244
+    },
+    {
+      "text": "du",
+      "startFrame": 3245,
+      "endFrame": 3248
+    },
+    {
+      "text": "Canada",
+      "startFrame": 3249,
+      "endFrame": 3256
+    },
+    {
+      "text": "avant",
+      "startFrame": 3259,
+      "endFrame": 3270
+    },
+    {
+      "text": "sa",
+      "startFrame": 3271,
+      "endFrame": 3275
+    },
+    {
+      "text": "réforme,",
+      "startFrame": 3276,
+      "endFrame": 3290
+    },
+    {
+      "text": "elle",
+      "startFrame": 3294,
+      "endFrame": 3302
+    },
+    {
+      "text": "économiserait",
+      "startFrame": 3303,
+      "endFrame": 3320
+    },
+    {
+      "text": "120",
+      "startFrame": 3321,
+      "endFrame": 3326
+    },
+    {
+      "text": "milliards",
+      "startFrame": 3327,
+      "endFrame": 3341
+    },
+    {
+      "text": "d'euros",
+      "startFrame": 3343,
+      "endFrame": 3354
+    },
+    {
+      "text": "par",
+      "startFrame": 3355,
+      "endFrame": 3359
+    },
+    {
+      "text": "an.",
+      "startFrame": 3361,
+      "endFrame": 3368
+    },
+    {
+      "text": "C'est",
+      "startFrame": 3375,
+      "endFrame": 3381
+    },
+    {
+      "text": "presque",
+      "startFrame": 3382,
+      "endFrame": 3391
+    },
+    {
+      "text": "tout",
+      "startFrame": 3394,
+      "endFrame": 3396
+    },
+    {
+      "text": "notre",
+      "startFrame": 3398,
+      "endFrame": 3404
+    },
+    {
+      "text": "déficit.",
+      "startFrame": 3405,
+      "endFrame": 3423
+    },
+    {
+      "text": "Le",
+      "startFrame": 3436,
+      "endFrame": 3439
+    },
+    {
+      "text": "Canada",
+      "startFrame": 3441,
+      "endFrame": 3448
+    },
+    {
+      "text": "n'avait",
+      "startFrame": 3452,
+      "endFrame": 3459
+    },
+    {
+      "text": "pas",
+      "startFrame": 3460,
+      "endFrame": 3461
+    },
+    {
+      "text": "de",
+      "startFrame": 3462,
+      "endFrame": 3464
+    },
+    {
+      "text": "recette",
+      "startFrame": 3465,
+      "endFrame": 3473
+    },
+    {
+      "text": "miracle.",
+      "startFrame": 3474,
+      "endFrame": 3490
+    },
+    {
+      "text": "Il",
+      "startFrame": 3496,
+      "endFrame": 3500
+    },
+    {
+      "text": "a",
+      "startFrame": 3501,
+      "endFrame": 3503
+    },
+    {
+      "text": "pris",
+      "startFrame": 3505,
+      "endFrame": 3507
+    },
+    {
+      "text": "ses",
+      "startFrame": 3509,
+      "endFrame": 3511
+    },
+    {
+      "text": "dépenses",
+      "startFrame": 3512,
+      "endFrame": 3523
+    },
+    {
+      "text": "une",
+      "startFrame": 3526,
+      "endFrame": 3532
+    },
+    {
+      "text": "par",
+      "startFrame": 3533,
+      "endFrame": 3538
+    },
+    {
+      "text": "une",
+      "startFrame": 3541,
+      "endFrame": 3543
+    },
+    {
+      "text": "et",
+      "startFrame": 3548,
+      "endFrame": 3552
+    },
+    {
+      "text": "il",
+      "startFrame": 3553,
+      "endFrame": 3555
+    },
+    {
+      "text": "s'est",
+      "startFrame": 3556,
+      "endFrame": 3560
+    },
+    {
+      "text": "demandé",
+      "startFrame": 3561,
+      "endFrame": 3570
+    },
+    {
+      "text": "lesquelles",
+      "startFrame": 3571,
+      "endFrame": 3580
+    },
+    {
+      "text": "étaient",
+      "startFrame": 3581,
+      "endFrame": 3585
+    },
+    {
+      "text": "vraiment",
+      "startFrame": 3587,
+      "endFrame": 3597
+    },
+    {
+      "text": "utiles.",
+      "startFrame": 3598,
+      "endFrame": 3615
+    },
+    {
+      "text": "Rien",
+      "startFrame": 3622,
+      "endFrame": 3631
+    },
+    {
+      "text": "n'empêche",
+      "startFrame": 3633,
+      "endFrame": 3640
+    },
+    {
+      "text": "la",
+      "startFrame": 3642,
+      "endFrame": 3644
+    },
+    {
+      "text": "France",
+      "startFrame": 3645,
+      "endFrame": 3652
+    },
+    {
+      "text": "de",
+      "startFrame": 3653,
+      "endFrame": 3656
+    },
+    {
+      "text": "faire",
+      "startFrame": 3657,
+      "endFrame": 3661
+    },
+    {
+      "text": "la",
+      "startFrame": 3662,
+      "endFrame": 3663
+    },
+    {
+      "text": "même",
+      "startFrame": 3665,
+      "endFrame": 3669
+    },
+    {
+      "text": "chose.",
+      "startFrame": 3669,
+      "endFrame": 3685
+    }
+  ],
+  "durationInFrames": 3745,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "accent": "#d8452a",
+  "ctaStartFrame": 3685,
+  "ctaDurationFrames": 60,
+  "showLogo": false,
+  "theme": "atlas"
+}
