@@ -7,7 +7,7 @@
  "beats": [
   [
    0.22,
-   "images-ia/i01-parlement.jpg"
+   "photos/r01-parlement-hiver.jpg"
   ],
   [
    1.2,
@@ -15,11 +15,11 @@
   ],
   [
    2.35,
-   "images-ia/i29-drapeau.jpg"
+   "photos/r29-drapeau.jpg"
   ],
   [
    4.44,
-   "images-ia/i02-journal.jpg"
+   "photos/r02-wall-street-journal.jpg"
   ],
   [
    6.32,
@@ -55,7 +55,7 @@
   ],
   [
    24.78,
-   "images-ia/i06-archives.jpg"
+   "photos/r06-archives.jpg"
   ],
   [
    26.47,
@@ -115,7 +115,7 @@
   ],
   [
    53.04,
-   "images-ia/i23-ministeres.jpg"
+   "photos/r23-ottawa-centre.jpg"
   ],
   [
    54.69,
@@ -135,11 +135,11 @@
   ],
   [
    63.09,
-   "images-ia/i13-train.jpg"
+   "photos/r13-train-cn.jpg"
   ],
   [
    65.16,
-   "images-ia/i14-bureaux.jpg"
+   "photos/r14-bureau-vide.jpg"
   ],
   [
    66.31,
@@ -155,7 +155,7 @@
   ],
   [
    71.86,
-   "images-ia/i15-ete.jpg"
+   "photos/r15-parlement-ete.jpg"
   ],
   [
    73.87,
@@ -175,11 +175,11 @@
   ],
   [
    82.04,
-   "images-ia/i17-bercy.jpg"
+   "photos/r17-bercy.jpg"
   ],
   [
    83.3,
-   "images-ia/i26-mairie.jpg"
+   "photos/r26-mairie.jpg"
   ],
   [
    86.67,
@@ -207,11 +207,11 @@
   ],
   [
    100.89,
-   "images-ia/i18-hemicycle.jpg"
+   "photos/r18-hemicycle.jpg"
   ],
   [
    103.24,
-   "images-ia/i09-aube.jpg"
+   "photos/r09-parlement-aube.jpg"
   ],
   [
    105.11,
@@ -227,7 +227,7 @@
   ],
   [
    114.44,
-   "images-ia/i32-automne.jpg"
+   "photos/r32-lac-automne.jpg"
   ],
   [
    116.44,
@@ -239,7 +239,7 @@
   ],
   [
    120.67,
-   "images-ia/i20-paris.jpg"
+   "photos/r20-paris.jpg"
   ]
  ]
 }
