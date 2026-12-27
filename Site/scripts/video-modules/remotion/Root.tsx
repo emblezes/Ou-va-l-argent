@@ -17,6 +17,7 @@ export const RemotionRoot: React.FC = () => {
     ctaStartFrame?: number;
     ctaDurationFrames?: number;
     showLogo?: boolean;
+    theme?: string;
   };
 
   const fps = props.fps ?? 30;
@@ -42,6 +43,7 @@ export const RemotionRoot: React.FC = () => {
         ctaStartFrame: props.ctaStartFrame ?? 0,
         ctaDurationFrames: props.ctaDurationFrames ?? 0,
         showLogo: props.showLogo ?? true,
+        theme: props.theme ?? 'ovla',
       }}
     />
   );

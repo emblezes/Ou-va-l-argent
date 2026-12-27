@@ -84,7 +84,7 @@ function buildWordsFromTimings(wordTimings, fps) {
   }));
 }
 
-async function assembleVideo({ beats, audioPath, wordTimings, outputPath, accent, musicPath, showLogo = true }) {
+async function assembleVideo({ beats, audioPath, wordTimings, outputPath, accent, musicPath, showLogo = true, theme = 'ovla' }) {
   const cfg = loadVideoConfig();
   const fps = cfg.REMOTION_FPS || 30;
   const width = cfg.REMOTION_WIDTH || 1080;
@@ -161,6 +161,7 @@ async function assembleVideo({ beats, audioPath, wordTimings, outputPath, accent
     ctaStartFrame,
     ctaDurationFrames,
     showLogo,
+    theme,
   };
 
   const propsPath = path.join(workDir, 'remotion-props.json');

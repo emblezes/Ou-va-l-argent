@@ -14,7 +14,7 @@
  * Le dossier doit contenir :
  *   audio.mp3    la voix off
  *   words.json   [{ text, start, end }] (secondes) — format Scribe d'ElevenLabs
- *   plan.json    { slug, accent, logo (false : sans logo OVLA), digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels | chemin d'image (png, jpg, webp) ou de clip (mp4) relatif au dossier | null pour prolonger le plan précédent]] }
+ *   plan.json    { slug, accent, logo (false : sans logo OVLA), theme ('atlas' : charte hors marque), digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels | chemin d'image (png, jpg, webp) ou de clip (mp4) relatif au dossier | null pour prolonger le plan précédent]] }
  */
 
 const fs = require('fs');
@@ -180,6 +180,7 @@ async function main() {
     outputPath,
     accent: plan.accent || '#ffd700',
     showLogo: plan.logo !== false,
+    theme: plan.theme || 'ovla',
     musicPath: music ? path.join(MUSIC_DIR, music) : null,
   });
   console.log(`\n✨ ${outputPath}`);

@@ -37,7 +37,8 @@ export const OvlaVideo: React.FC<{
   accent?: string;
   ctaStartFrame?: number;
   ctaDurationFrames?: number;
-  showLogo?: boolean;    // false : ni logo « Où Va l'Argent ? » ni € sur l'écran final
+  showLogo?: boolean;
+  theme?: string;        // 'ovla' (défaut) ou 'atlas'    // false : ni logo « Où Va l'Argent ? » ni € sur l'écran final
 }> = ({
   beats,
   audioPath,
@@ -48,7 +49,10 @@ export const OvlaVideo: React.FC<{
   ctaStartFrame,
   ctaDurationFrames = 0,
   showLogo = true,
+  theme = 'ovla',
 }) => {
+  // « atlas » : charte propre (papier crème, Lora, Inter Display) pour les vidéos hors marque OVLA
+  const atlas = theme === 'atlas';
   const { width, height } = useVideoConfig();
   const hasCta = !!ctaStartFrame && ctaDurationFrames > 0;
   const subtitlesEndFrame = hasCta ? ctaStartFrame : undefined;
@@ -87,7 +91,7 @@ export const OvlaVideo: React.FC<{
       {audioPath ? <Audio src={resolveAsset(audioPath)} /> : null}
       {musicPath ? <Audio src={resolveAsset(musicPath)} volume={musicVolume} /> : null}
 
-      <Subtitles words={words} endFrame={subtitlesEndFrame} />
+      <Subtitles words={words} endFrame={subtitlesEndFrame} theme={theme} />
 
       {/* Branding OVLA pendant la vidéo (avant CTA) — logo haut-gauche + footer bas-droite */}
       <Sequence from={0} durationInFrames={hasCta ? ctaStartFrame! : undefined}>
@@ -143,10 +147,10 @@ export const OvlaVideo: React.FC<{
           >
             <div
               style={{
-                fontFamily: "'JetBrains Mono', monospace",
+                fontFamily: atlas ? "'Inter Display', 'Inter', sans-serif" : "'JetBrains Mono', monospace",
                 fontSize: 30,
-                color: accent,
-                fontWeight: 600,
+                color: atlas ? '#ffffff' : accent,
+                fontWeight: atlas ? 800 : 600,
                 textShadow: '0 3px 14px rgba(0,0,0,0.85), 0 0 8px rgba(0,0,0,0.6)',
               }}
             >
@@ -162,7 +166,7 @@ export const OvlaVideo: React.FC<{
           <AbsoluteFill
             style={{
               background:
-                'radial-gradient(ellipse at center, #142b48 0%, #0a1220 70%, #06080c 100%)',
+                atlas ? '#f1eadb' : 'radial-gradient(ellipse at center, #142b48 0%, #0a1220 70%, #06080c 100%)',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
@@ -187,9 +191,10 @@ export const OvlaVideo: React.FC<{
             ) : null}
             <div
               style={{
-                fontFamily: "'Instrument Serif', serif",
+                fontFamily: atlas ? "'Lora', serif" : "'Instrument Serif', serif",
+                fontWeight: atlas ? 700 : 400,
                 fontSize: 130,
-                color: '#ffffff',
+                color: atlas ? '#1b1b18' : '#ffffff',
                 lineHeight: 1,
                 textAlign: 'center',
               }}
@@ -198,9 +203,10 @@ export const OvlaVideo: React.FC<{
             </div>
             <div
               style={{
-                fontFamily: "'Syne', sans-serif",
+                fontFamily: atlas ? "'Lora', serif" : "'Syne', sans-serif",
+                fontStyle: atlas ? 'italic' : 'normal',
                 fontSize: 42,
-                color: 'rgba(255,255,255,0.7)',
+                color: atlas ? '#7a7262' : 'rgba(255,255,255,0.7)',
                 letterSpacing: 2,
                 textTransform: 'uppercase',
                 textAlign: 'center',
@@ -219,7 +225,7 @@ export const OvlaVideo: React.FC<{
             >
               <div
                 style={{
-                  fontFamily: "'JetBrains Mono', monospace",
+                  fontFamily: atlas ? "'Inter Display', 'Inter', sans-serif" : "'JetBrains Mono', monospace",
                   fontSize: 64,
                   color: accent,
                   fontWeight: 600,

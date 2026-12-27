@@ -1,6 +1,6 @@
 {
  "slug": "guyane-dubai-de-demain",
- "accent": "#ffd700",
+ "accent": "#d8452a",
  "digits": [
   [
    "soixante-trois milliards",
@@ -90,7 +90,7 @@
   ],
   [
    1.88,
-   "animations/s01-zoom-guyane.mp4"
+   "infographies/s01-zoom-guyane.mp4"
   ],
   [
    5.09,
@@ -98,7 +98,7 @@
   ],
   [
    6.72,
-   "animations/s02-guyane-villes.mp4"
+   "infographies/s02-guyane-villes.mp4"
   ],
   [
    8.37,
@@ -106,7 +106,7 @@
   ],
   [
    10.2,
-   "animations/s03-croissant.mp4"
+   "infographies/s03-croissant.mp4"
   ],
   [
    13.95,
@@ -114,7 +114,7 @@
   ],
   [
    16.65,
-   "animations/s04-525-tonnes.mp4"
+   "infographies/s04-525-tonnes.mp4"
   ],
   [
    20.85,
@@ -126,7 +126,7 @@
   ],
   [
    25.8,
-   "animations/s05-une-tonne.mp4"
+   "infographies/s05-une-tonne.mp4"
   ],
   [
    29.4,
@@ -138,7 +138,7 @@
   ],
   [
    32.35,
-   "animations/s06-metaux.mp4"
+   "infographies/s06-metaux.mp4"
   ],
   [
    38.95,
@@ -162,15 +162,15 @@
   ],
   [
    45.35,
-   "animations/s07-34-critiques.mp4"
+   "infographies/s07-34-critiques.mp4"
   ],
   [
    48.3,
-   "animations/s08-objectif-10.mp4"
+   "infographies/s08-objectif-10.mp4"
   ],
   [
    52.75,
-   "cartes/m4-sol-europeen.png"
+   "infographies/s18-sol-europeen.mp4"
   ],
   [
    54.9,
@@ -182,7 +182,7 @@
   ],
   [
    60.0,
-   "animations/s09-inventaire-1980.mp4"
+   "infographies/s09-inventaire-1980.mp4"
   ],
   [
    64.5,
@@ -194,7 +194,7 @@
   ],
   [
    67.4,
-   "animations/s10-sillon-nord.mp4"
+   "infographies/s10-sillon-nord.mp4"
   ],
   [
    71.8,
@@ -206,11 +206,11 @@
   ],
   [
    76.1,
-   "animations/s11-orpailleurs.mp4"
+   "infographies/s11-orpailleurs.mp4"
   ],
   [
    78.85,
-   "animations/s12-legal-clandestin.mp4"
+   "infographies/s12-legal-clandestin.mp4"
   ],
   [
    83.85,
@@ -218,7 +218,7 @@
   ],
   [
    85.5,
-   "animations/s13-perte.mp4"
+   "infographies/s13-perte.mp4"
   ],
   [
    92.05,
@@ -254,7 +254,7 @@
   ],
   [
    108.35,
-   "cartes/m7-guyana.png"
+   "infographies/s19-guyana.mp4"
   ],
   [
    110.05,
@@ -270,23 +270,15 @@
   ],
   [
    114.2,
-   "animations/s14-guyana-pib.mp4"
+   "infographies/s14-guyana-pib.mp4"
   ],
   [
    119.3,
-   "cartes/m8-guyane-contour.png"
-  ],
-  [
-   121.95,
-   "animations/s15a-inventaire.mp4"
+   "images-ia/a32-cayenne-rue.jpg"
   ],
   [
    123.15,
    "images-ia/a44-inventaire.jpg"
-  ],
-  [
-   124.6,
-   "animations/s15b-mine-legale.mp4"
   ],
   [
    126.1,
@@ -297,16 +289,8 @@
    "images-ia/n1-palais.jpg"
   ],
   [
-   129.9,
-   "animations/s15c-raffiner.mp4"
-  ],
-  [
    131.35,
    "images-ia/a46-coulee.jpg"
-  ],
-  [
-   133.35,
-   "animations/s15d-fonds.mp4"
   ],
   [
    134.9,
@@ -314,7 +298,7 @@
   ],
   [
    137.3,
-   "animations/s16-portugal.mp4"
+   "infographies/s16-portugal.mp4"
   ],
   [
    139.45,
@@ -342,8 +326,9 @@
   ],
   [
    149.2,
-   "animations/s17-guyane-or.mp4"
+   "infographies/s17-guyane-or.mp4"
   ]
  ],
- "logo": false
+ "logo": false,
+ "theme": "atlas"
 }
