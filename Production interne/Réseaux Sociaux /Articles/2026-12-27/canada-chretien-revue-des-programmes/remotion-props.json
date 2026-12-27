@@ -62,15 +62,15 @@
     },
     {
       "startFrame": 595,
-      "endFrame": 624,
-      "clipPath": "clip-10.mp4",
-      "source": "stock-video"
+      "endFrame": 662,
+      "imagePath": "img-10.jpg",
+      "source": "real-image"
     },
     {
-      "startFrame": 624,
+      "startFrame": 662,
       "endFrame": 743,
-      "imagePath": "img-11.jpg",
-      "source": "real-image"
+      "clipPath": "clip-11.mp4",
+      "source": "stock-video"
     },
     {
       "startFrame": 743,
