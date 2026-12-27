@@ -6,239 +6,243 @@
  "digits": [],
  "beats": [
   [
-   0.22,
+   0,
    "photos/r01-parlement-hiver.jpg"
   ],
   [
-   1.2,
+   1.28,
    "infographies/g01-canada.mp4"
   ],
   [
-   2.35,
+   2.48,
    "photos/r29-drapeau.jpg"
   ],
   [
-   4.44,
+   4.66,
    "photos/r02-wall-street-journal.jpg"
   ],
   [
-   6.32,
+   7.09,
    "infographies/g02-wsj.mp4"
   ],
   [
-   9.1,
+   9.9,
    "images-ia/i03-couloir.jpg"
   ],
   [
-   11.15,
+   12.08,
    "infographies/g03-deficit-ca.mp4"
   ],
   [
-   13.54,
+   14.42,
    "infographies/g04-dette-ca.mp4"
   ],
   [
-   15.75,
+   16.77,
    "infographies/g05-interets-ca.mp4"
   ],
   [
-   18.08,
+   19.06,
    "images-ia/i04-silhouette.jpg"
   ],
   [
-   19.83,
-   "photos/p01-chretien-1993.jpg"
+   20.85,
+   "photos/e01-chretien-communes.jpg"
   ],
   [
-   22.05,
+   23.2,
    "infographies/g06-chretien.mp4"
   ],
   [
-   24.78,
-   "photos/r06-archives.jpg"
+   25.8,
+   "photos/e04-chretien-jeune-ministre.jpg"
   ],
   [
-   26.47,
+   27.53,
    "photos/p03-chretien-martin-1995.jpg"
   ],
   [
-   27.7,
+   28.85,
    "infographies/g07-equipe.mp4"
   ],
   [
-   31.93,
-   "photos/p05-gouvernement-1995.jpg"
+   32.86,
+   "photos/e03-chretien-poings.jpg"
   ],
   [
-   34.57,
+   35.21,
    "images-ia/i19-dossiers.jpg"
   ],
   [
-   35.51,
+   36.28,
    "infographies/g08-revue.mp4"
   ],
   [
-   36.98,
-   "images-ia/i10-stylo.jpg"
+   37.8,
+   "photos/e02-chretien-communes-colere.jpg"
   ],
   [
-   38.6,
+   39.46,
    "images-ia/i22-escalier.jpg"
   ],
   [
-   40.9,
+   41.72,
    "infographies/g10-q0.mp4"
   ],
   [
-   42.48,
+   43.34,
    "infographies/g10-q1.mp4"
   ],
   [
-   44.4,
+   45.13,
    "infographies/g10-q2.mp4"
   ],
   [
-   45.75,
+   46.65,
    "infographies/g10-q3.mp4"
   ],
   [
-   48.18,
+   49.21,
    "infographies/g10-q4.mp4"
   ],
   [
-   49.84,
+   50.87,
    "infographies/g10-q5.mp4"
   ],
   [
-   51.42,
+   52.19,
    "infographies/g10-q6.mp4"
   ],
   [
-   53.04,
-   "photos/r23-ottawa-centre.jpg"
+   53.69,
+   "photos/p05-gouvernement-1995.jpg"
   ],
   [
-   54.69,
+   55.42,
    "photos/p04-chretien-martin-1995-serre.jpg"
   ],
   [
-   57.5,
+   58.32,
    "infographies/g13-sept-pour-un.mp4"
   ],
   [
-   60.19,
+   61.3,
    "images-ia/i12-usine.jpg"
   ],
   [
-   61.51,
+   62.59,
    "infographies/g14-subventions.mp4"
   ],
   [
-   63.09,
+   64.12,
    "photos/r13-train-cn.jpg"
   ],
   [
-   65.16,
+   66.15,
    "photos/r14-bureau-vide.jpg"
   ],
   [
-   66.31,
+   67.3,
    "infographies/g16-emplois.mp4"
   ],
   [
-   68.62,
+   69.86,
    "images-ia/i24-calculatrice.jpg"
   ],
   [
-   69.98,
+   71.23,
    "infographies/g17-depenses.mp4"
   ],
   [
-   71.86,
+   73.02,
    "photos/r15-parlement-ete.jpg"
   ],
   [
-   73.87,
+   75.15,
    "infographies/g18-excedent.mp4"
   ],
   [
-   75.94,
+   77.18,
    "infographies/c01-solde.mp4"
   ],
   [
-   77.69,
+   78.67,
    "infographies/c02-dette.mp4"
   ],
   [
-   80.16,
+   81.14,
    "photos/p02-chretien-clinton-1993.jpg"
   ],
   [
-   82.04,
+   83.45,
+   "photos/e05-chretien-tribune-liberale.jpg"
+  ],
+  [
+   86.09,
    "photos/r17-bercy.jpg"
   ],
   [
-   83.3,
+   87.31,
    "photos/r26-mairie.jpg"
   ],
   [
-   86.67,
+   90.64,
    "infographies/g23-deficit-fr.mp4"
   ],
   [
-   89.62,
+   93.37,
    "infographies/g24-dette-fr.mp4"
   ],
   [
-   92.33,
+   95.79,
    "infographies/g25-interets-fr.mp4"
   ],
   [
-   94.77,
+   98.22,
    "images-ia/i28-rue.jpg"
   ],
   [
-   95.79,
+   99.24,
    "infographies/g26-depense-fr.mp4"
   ],
   [
-   97.58,
+   101.08,
    "infographies/g27-1974.mp4"
   ],
   [
-   100.89,
+   104.3,
    "photos/r18-hemicycle.jpg"
   ],
   [
-   103.24,
+   106.44,
    "infographies/c03-depense.mp4"
   ],
   [
-   105.11,
+   108.18,
    "infographies/g30-57-53.mp4"
   ],
   [
-   110.02,
+   112.83,
    "infographies/g31-120.mp4"
   ],
   [
-   112.41,
+   115.48,
    "infographies/g32-120-152.mp4"
   ],
   [
-   114.44,
-   "photos/r32-lac-automne.jpg"
+   117.51,
+   "photos/p01-chretien-1993.jpg"
   ],
   [
-   116.44,
+   119.3,
    "images-ia/i30-tri.jpg"
   ],
   [
-   118.36,
+   121.18,
    "infographies/g10-qall.mp4"
   ],
   [
-   120.67,
+   123.57,
    "photos/r20-paris.jpg"
   ]
  ]
