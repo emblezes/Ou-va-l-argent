@@ -13,7 +13,7 @@ Ces points ont tous été corrigés après coup ; les respecter d'emblée.
 
 - **Script explicatif, pas superficiel ni parcellaire.** Couvrir tout le sujet, expliquer les mécanismes, relier à l'enjeu d'aujourd'hui. Prendre la thèse au sens large (« Dubaï » = petit territoire très prospère, pas « pétrole »).
 - **Sa voix : le clone HeyGen « Emmanuel V2 »**, pas le clone ElevenLabs « Emmanuel » (jugé peu naturel, sans dynamisme).
-- **Images générées par IA**, jamais de banque d'images. Partir du sujet lui-même (pour un territoire : la carte d'abord).
+- **Un mix : vraies photos d'époque, graphiques, un peu d'IA** (retour de la vidéo Canada, décembre 2026). Pour un sujet historique ou une personne réelle, chercher d'abord des photos d'archives des personnes et des lieux ; l'IA ne sert qu'aux plans d'ambiance sans photo possible. Partir du sujet lui-même (pour un territoire : la carte d'abord).
 - **Images variées** : pas dix plans de la même forêt ; changer de sujet, d'échelle et de lumière d'un plan à l'autre.
 - **Infographies fixes** qui s'affichent, pas de cartons animés ni de titres de transition numérotés.
 - **Charte propre à la vidéo**, pas celle d'Où Va l'Argent ; **sans logo** OVLA.
@@ -35,7 +35,15 @@ Ces points ont tous été corrigés après coup ; les respecter d'emblée.
 - Télécharger le WAV, le convertir en `audio.mp3` (128 kb/s).
 - Construire `words.json` (`[{text, start, end}]`) en regroupant `original_characters` entre deux espaces : on obtient exactement les mots du script, ponctuation collée. Ne pas utiliser `original_words`, qui coupe aux traits d'union.
 
-### 3. Images IA (ElevenLabs)
+### 3. Vraies photos (avant toute image IA)
+- Lister les plans qui montrent une personne, un lieu ou un objet réel, et chercher une photo pour chacun.
+- Depuis une session cloud : la recherche Flickr fonctionne (`https://www.flickr.com/search/?text=…`, fichiers `live.staticflickr.com/…_b.jpg`) et donne surtout des lieux ; Wikimedia répond souvent 429 (seules les vignettes de taille standard passent parfois) ; les moteurs d'images ne renvoient rien d'utile ; l'image d'un article de presse se lit dans sa balise `og:image`.
+- Les photos d'archives de personnalités sont rares par ces voies : **demander tôt à Emmanuel d'envoyer des photos ou des liens directs**.
+- Cadrage vertical d'une photo horizontale : recadrage 4:5 net posé sur un fond flou tiré de la même photo (`boxblur`), plutôt qu'un agrandissement ×3.
+- Ranger dans `photos/` avec un `CREDITS.txt` (auteur, source, lien). Signaler les photos de presse sous droits.
+
+### 3 bis. Images IA (en complément)
+Sur HeyGen : `mcp__HeyGen__create_image`, modèle `gpt-image-2.6`, `aspectRatio: "9:16"`, 1 crédit par image. **Annoncer le nombre d'images et le coût avant de générer.** Méthode ElevenLabs ci-dessous conservée pour mémoire.
 - `mcp__ElevenLabs__creative_create_flow` une fois, puis `creative_generate_image` (`gpt-image-2.5-sunburst`, `aspect_ratio: "9:16"`) dans ce flow. Compter 95 à 190 crédits par image ; environ 45 images pour 2 min 20.
 - Prompts : photographie réaliste, composition verticale, « no text, no logos, no watermark ». Pas de visage de personne réelle.
 - Récupérer les fichiers avec `creative_get_flow_run_status` puis `curl` sur l'**URL signée complète** (sans le paramètre `response-content-disposition`, le serveur répond 403). Confier le téléchargement à un sous-agent : les réponses sont volumineuses.
@@ -43,7 +51,7 @@ Ces points ont tous été corrigés après coup ; les respecter d'emblée.
 - Regarder une planche-contact avant de monter.
 
 ### 4. Infographies fixes (charte « atlas »)
-Une infographie par chiffre ou par carte clé (15 à 20 pour 2 min 20), jamais pour annoncer une partie.
+Une infographie par chiffre ou par carte clé (15 à 20 pour 2 min 20), jamais pour annoncer une partie. Quand une série officielle existe (solde, dette, dépense sur plusieurs années), tracer un **vrai graphique** (barres ou courbe) plutôt qu'un carton de chiffre : modèle `infographies/make-graphiques-canada.js` du dossier Canada (2026-12-27).
 
 | Élément | Valeur |
 |---|---|

@@ -309,8 +309,8 @@
     {
       "startFrame": 3097,
       "endFrame": 3153,
-      "imagePath": "img-51.jpg",
-      "source": "real-image"
+      "clipPath": "clip-51.mp4",
+      "source": "stock-video"
     },
     {
       "startFrame": 3153,
