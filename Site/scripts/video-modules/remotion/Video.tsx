@@ -148,7 +148,7 @@ export const OvlaVideo: React.FC<{
             <div
               style={{
                 fontFamily: atlas ? "'Inter Display', 'Inter', sans-serif" : "'JetBrains Mono', monospace",
-                fontSize: 30,
+                fontSize: atlas ? 54 : 30,
                 color: atlas ? '#ffffff' : accent,
                 fontWeight: atlas ? 800 : 600,
                 textShadow: '0 3px 14px rgba(0,0,0,0.85), 0 0 8px rgba(0,0,0,0.6)',
