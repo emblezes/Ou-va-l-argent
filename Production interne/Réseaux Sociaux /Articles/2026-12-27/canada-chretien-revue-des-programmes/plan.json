@@ -14,6 +14,10 @@
    "infographies/g01-canada.mp4"
   ],
   [
+   2.35,
+   "images-ia/i29-drapeau.jpg"
+  ],
+  [
    4.44,
    "images-ia/i02-journal.jpg"
   ],
@@ -67,14 +71,22 @@
   ],
   [
    34.57,
+   "images-ia/i19-dossiers.jpg"
+  ],
+  [
+   35.51,
    "infographies/g08-revue.mp4"
   ],
   [
    36.98,
-   "infographies/g09-pas-de-rabot.mp4"
+   "images-ia/i10-stylo.jpg"
   ],
   [
    38.6,
+   "images-ia/i22-escalier.jpg"
+  ],
+  [
+   40.9,
    "infographies/g10-q0.mp4"
   ],
   [
@@ -103,11 +115,11 @@
   ],
   [
    53.04,
-   "infographies/g11-tous.mp4"
+   "images-ia/i23-ministeres.jpg"
   ],
   [
    54.69,
-   "infographies/g12-budget.mp4"
+   "images-ia/i11-chambre.jpg"
   ],
   [
    57.5,
@@ -115,22 +127,38 @@
   ],
   [
    60.19,
+   "images-ia/i12-usine.jpg"
+  ],
+  [
+   61.51,
    "infographies/g14-subventions.mp4"
   ],
   [
    63.09,
-   "infographies/g15-cn.mp4"
+   "images-ia/i13-train.jpg"
   ],
   [
    65.16,
+   "images-ia/i14-bureaux.jpg"
+  ],
+  [
+   66.31,
    "infographies/g16-emplois.mp4"
   ],
   [
    68.62,
+   "images-ia/i24-calculatrice.jpg"
+  ],
+  [
+   69.98,
    "infographies/g17-depenses.mp4"
   ],
   [
    71.86,
+   "images-ia/i15-ete.jpg"
+  ],
+  [
+   73.87,
    "infographies/g18-excedent.mp4"
   ],
   [
@@ -143,15 +171,15 @@
   ],
   [
    80.16,
-   "infographies/g21-reelu.mp4"
+   "images-ia/i16-victoire.jpg"
   ],
   [
    82.04,
-   "infographies/g10-qall.mp4"
+   "images-ia/i17-bercy.jpg"
   ],
   [
    83.3,
-   "infographies/g22-france.mp4"
+   "images-ia/i26-mairie.jpg"
   ],
   [
    86.67,
@@ -167,6 +195,10 @@
   ],
   [
    94.77,
+   "images-ia/i28-rue.jpg"
+  ],
+  [
+   95.79,
    "infographies/g26-depense-fr.mp4"
   ],
   [
@@ -175,11 +207,11 @@
   ],
   [
    100.89,
-   "infographies/g28-rien.mp4"
+   "images-ia/i18-hemicycle.jpg"
   ],
   [
    103.24,
-   "infographies/g29-canada-ok.mp4"
+   "images-ia/i09-aube.jpg"
   ],
   [
    105.11,
@@ -195,15 +227,19 @@
   ],
   [
    114.44,
-   "images-ia/i03-couloir.jpg"
+   "images-ia/i32-automne.jpg"
   ],
   [
    116.44,
+   "images-ia/i30-tri.jpg"
+  ],
+  [
+   118.36,
    "infographies/g10-qall.mp4"
   ],
   [
    120.67,
-   "infographies/g22-france.mp4"
+   "images-ia/i20-paris.jpg"
   ]
  ]
 }
