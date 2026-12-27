@@ -84,7 +84,7 @@ function buildWordsFromTimings(wordTimings, fps) {
   }));
 }
 
-async function assembleVideo({ beats, audioPath, wordTimings, outputPath, accent, musicPath }) {
+async function assembleVideo({ beats, audioPath, wordTimings, outputPath, accent, musicPath, showLogo = true }) {
   const cfg = loadVideoConfig();
   const fps = cfg.REMOTION_FPS || 30;
   const width = cfg.REMOTION_WIDTH || 1080;
@@ -160,6 +160,7 @@ async function assembleVideo({ beats, audioPath, wordTimings, outputPath, accent
     accent: accent || '#00d4ff',
     ctaStartFrame,
     ctaDurationFrames,
+    showLogo,
   };
 
   const propsPath = path.join(workDir, 'remotion-props.json');

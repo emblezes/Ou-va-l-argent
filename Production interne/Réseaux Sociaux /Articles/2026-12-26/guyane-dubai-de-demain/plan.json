@@ -89,244 +89,261 @@
    "images-ia/a01-or.jpg"
   ],
   [
-   2.0,
-   "cartes/m1-amerique-du-sud.png"
+   1.88,
+   "animations/s01-zoom-guyane.mp4"
   ],
   [
-   5.0,
+   5.09,
    "images-ia/a30-senat.jpg"
   ],
   [
-   6.6,
-   "cartes/m2-guyane-villes.png"
+   6.72,
+   "animations/s02-guyane-villes.mp4"
   ],
   [
-   8.1,
+   8.37,
    "images-ia/a02-coupe.jpg"
   ],
   [
-   9.9,
-   "cartes/m3-croissant-aurifere.png"
+   10.2,
+   "animations/s03-croissant.mp4"
   ],
   [
-   13.1,
+   13.95,
    "images-ia/a04-filon.jpg"
   ],
   [
-   15.9,
+   16.65,
+   "animations/s04-525-tonnes.mp4"
+  ],
+  [
+   20.85,
    "images-ia/a03-geologues.jpg"
   ],
   [
-   19.7,
-   "images-ia/a17-forage.jpg"
-  ],
-  [
-   22.7,
+   23.7,
    "images-ia/a05-mine-legale.jpg"
   ],
   [
-   25.0,
-   "images-ia/a06-lingot.jpg"
+   25.8,
+   "animations/s05-une-tonne.mp4"
   ],
   [
-   27.7,
-   "images-ia/a20-salaries.jpg"
-  ],
-  [
-   29.1,
+   29.4,
    "images-ia/a07-canopee.jpg"
   ],
   [
-   30.2,
+   30.4,
    "images-ia/a08-mineraux.jpg"
   ],
   [
-   32.4,
-   "images-ia/a21-tantale.jpg"
+   32.35,
+   "animations/s06-metaux.mp4"
   ],
   [
-   35.0,
-   "images-ia/a22-cuivre-nickel.jpg"
-  ],
-  [
-   36.6,
-   "images-ia/a09-bauxite.jpg"
-  ],
-  [
-   39.6,
+   38.95,
    "images-ia/a10-batteries.jpg"
   ],
   [
-   41.0,
+   40.6,
    "images-ia/a23-reacteur.jpg"
   ],
   [
-   41.7,
+   41.4,
    "images-ia/a11-satellite.jpg"
   ],
   [
-   42.5,
+   42.35,
    "images-ia/a24-missile.jpg"
   ],
   [
-   43.5,
+   43.25,
    "images-ia/a12-ue.jpg"
   ],
   [
-   47.6,
-   "images-ia/a13-mine-europe.jpg"
+   45.35,
+   "animations/s07-34-critiques.mp4"
   ],
   [
-   51.7,
+   48.3,
+   "animations/s08-objectif-10.mp4"
+  ],
+  [
+   52.75,
    "cartes/m4-sol-europeen.png"
   ],
   [
-   54.3,
-   "images-ia/a15-brume.jpg"
+   54.9,
+   "images-ia/n4-galerie.jpg"
   ],
   [
-   57.0,
+   57.55,
    "images-ia/a16-cartes-1980.jpg"
   ],
   [
-   59.3,
-   "images-ia/a25-geologue-1980.jpg"
+   60.0,
+   "animations/s09-inventaire-1980.mp4"
   ],
   [
-   61.3,
-   "images-ia/a26-forage-court.jpg"
+   64.5,
+   "images-ia/n5-trepan.jpg"
   ],
   [
-   63.4,
+   65.9,
    "images-ia/a27-helico.jpg"
   ],
   [
-   65.5,
-   "cartes/m5-sillon-nord.png"
+   67.4,
+   "animations/s10-sillon-nord.mp4"
   ],
   [
-   69.2,
+   71.8,
    "images-ia/a18-clandestin-aerien.jpg"
   ],
   [
-   71.3,
+   74.2,
    "images-ia/a19-orpailleurs.jpg"
   ],
   [
-   73.0,
-   "cartes/m6-orpailleurs.png"
+   76.1,
+   "animations/s11-orpailleurs.mp4"
   ],
   [
-   75.1,
-   "images-ia/a28-poudre-or.jpg"
+   78.85,
+   "animations/s12-legal-clandestin.mp4"
   ],
   [
-   77.9,
-   "images-ia/a29-pirogue.jpg"
+   83.85,
+   "images-ia/n6-douane.jpg"
   ],
   [
-   80.3,
-   "images-ia/a31-sac-or.jpg"
+   85.5,
+   "animations/s13-perte.mp4"
   ],
   [
-   85.6,
-   "images-ia/a32-cayenne-rue.jpg"
-  ],
-  [
-   88.8,
+   92.05,
    "images-ia/a33-riviere.jpg"
   ],
   [
-   91.0,
+   94.25,
    "images-ia/a34-mercure.jpg"
   ],
   [
-   94.3,
+   97.35,
    "images-ia/a35-dubai-1960.jpg"
   ],
   [
-   96.6,
+   100.25,
    "images-ia/a36-plateforme.jpg"
   ],
   [
-   97.7,
+   101.4,
    "images-ia/a37-dubai-skyline.jpg"
   ],
   [
-   99.1,
+   104.65,
    "images-ia/a38-port.jpg"
   ],
   [
-   101.4,
+   105.4,
    "images-ia/a39-zone-franche.jpg"
   ],
   [
-   102.4,
+   106.5,
    "images-ia/a40-avion.jpg"
   ],
   [
-   103.7,
+   108.35,
    "cartes/m7-guyana.png"
   ],
   [
-   106.7,
+   110.05,
    "images-ia/a41-fpso.jpg"
   ],
   [
-   108.0,
+   111.65,
+   "images-ia/n7-banque.jpg"
+  ],
+  [
+   112.75,
    "images-ia/a42-guyana-boom.jpg"
   ],
   [
-   113.4,
+   114.2,
+   "animations/s14-guyana-pib.mp4"
+  ],
+  [
+   119.3,
    "cartes/m8-guyane-contour.png"
   ],
   [
-   115.9,
+   121.95,
+   "animations/s15a-inventaire.mp4"
+  ],
+  [
+   123.15,
    "images-ia/a44-inventaire.jpg"
   ],
   [
-   118.4,
-   "images-ia/a45-mine-controlee.jpg"
-  ],
-  [
-   121.6,
-   "images-ia/a30-senat.jpg"
-  ],
-  [
-   123.0,
-   "images-ia/a46-coulee.jpg"
+   124.6,
+   "animations/s15b-mine-legale.mp4"
   ],
   [
    126.1,
+   "images-ia/a45-mine-controlee.jpg"
+  ],
+  [
+   127.95,
+   "images-ia/n1-palais.jpg"
+  ],
+  [
+   129.9,
+   "animations/s15c-raffiner.mp4"
+  ],
+  [
+   131.35,
+   "images-ia/a46-coulee.jpg"
+  ],
+  [
+   133.35,
+   "animations/s15d-fonds.mp4"
+  ],
+  [
+   134.9,
    "images-ia/a47-ecole.jpg"
   ],
   [
-   129.6,
-   "cartes/m9-portugal.png"
+   137.3,
+   "animations/s16-portugal.mp4"
   ],
   [
-   131.8,
+   139.45,
    "images-ia/a48-cayenne-aerien.jpg"
   ],
   [
-   133.3,
-   "images-ia/a01-or.jpg"
-  ],
-  [
-   134.0,
-   "images-ia/a08-mineraux.jpg"
-  ],
-  [
-   135.7,
-   "images-ia/a49-fusee.jpg"
-  ],
-  [
-   137.5,
-   "images-ia/a50-quartier.jpg"
+   141.05,
+   "images-ia/n2-coffre.jpg"
   ],
   [
    141.7,
-   "cartes/m10-guyane-or.png"
+   "images-ia/n3-voitures-electriques.jpg"
+  ],
+  [
+   143.2,
+   "images-ia/a49-fusee.jpg"
+  ],
+  [
+   144.8,
+   "images-ia/a50-quartier.jpg"
+  ],
+  [
+   147.75,
+   "images-ia/n8-paris.jpg"
+  ],
+  [
+   149.2,
+   "animations/s17-guyane-or.mp4"
   ]
- ]
+ ],
+ "logo": false
 }

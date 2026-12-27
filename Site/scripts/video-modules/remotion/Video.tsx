@@ -37,6 +37,7 @@ export const OvlaVideo: React.FC<{
   accent?: string;
   ctaStartFrame?: number;
   ctaDurationFrames?: number;
+  showLogo?: boolean;    // false : ni logo « Où Va l'Argent ? » ni € sur l'écran final
 }> = ({
   beats,
   audioPath,
@@ -46,6 +47,7 @@ export const OvlaVideo: React.FC<{
   accent = '#00d4ff',
   ctaStartFrame,
   ctaDurationFrames = 0,
+  showLogo = true,
 }) => {
   const { width, height } = useVideoConfig();
   const hasCta = !!ctaStartFrame && ctaDurationFrames > 0;
@@ -90,6 +92,7 @@ export const OvlaVideo: React.FC<{
       {/* Branding OVLA pendant la vidéo (avant CTA) — logo haut-gauche + footer bas-droite */}
       <Sequence from={0} durationInFrames={hasCta ? ctaStartFrame! : undefined}>
         <AbsoluteFill style={{ pointerEvents: 'none' }}>
+          {showLogo ? (
           <div
             style={{
               position: 'absolute',
@@ -124,6 +127,7 @@ export const OvlaVideo: React.FC<{
               Où Va l'Argent ?
             </div>
           </div>
+          ) : null}
 
           <div
             style={{
@@ -168,6 +172,7 @@ export const OvlaVideo: React.FC<{
               paddingRight: 80,
             }}
           >
+            {showLogo ? (
             <div
               style={{
                 fontFamily: "'Instrument Serif', serif",
@@ -179,6 +184,7 @@ export const OvlaVideo: React.FC<{
             >
               €
             </div>
+            ) : null}
             <div
               style={{
                 fontFamily: "'Instrument Serif', serif",

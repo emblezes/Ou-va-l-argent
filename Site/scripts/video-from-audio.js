@@ -14,7 +14,7 @@
  * Le dossier doit contenir :
  *   audio.mp3    la voix off
  *   words.json   [{ text, start, end }] (secondes) — format Scribe d'ElevenLabs
- *   plan.json    { slug, accent, digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels | chemin d'image (png, jpg, webp) relatif au dossier | null pour prolonger le plan précédent]] }
+ *   plan.json    { slug, accent, logo (false : sans logo OVLA), digits: [[mots écrits, chiffres]], beats: [[débutSec, requête Pexels | chemin d'image (png, jpg, webp) ou de clip (mp4) relatif au dossier | null pour prolonger le plan précédent]] }
  */
 
 const fs = require('fs');
@@ -131,6 +131,14 @@ async function main() {
     const endSec = i + 1 < plan.beats.length ? plan.beats[i + 1][0] : audioEnd;
     const outPath = path.join(clipsDir, `beat-${String(i).padStart(2, '0')}.mp4`);
     let clip = null;
+    if (query && /\.(mp4|mov|webm)$/i.test(query)) {
+      // clip déjà prêt (animation codée, vidéo IA…) : chemin relatif au dossier de travail
+      const clipPath = path.join(workDir, query);
+      const ok = fs.existsSync(clipPath);
+      console.log(`  ${ok ? '✓' : '✗'} ${startSec.toFixed(1)}s  ${query}`);
+      beats.push({ startSec, endSec, clipPath: ok ? clipPath : null, source: 'stock-video' });
+      continue;
+    }
     if (query && /\.(png|jpe?g|webp)$/i.test(query)) {
       // image fixe (générée par IA, carte…) : chemin relatif au dossier de travail
       const imagePath = path.join(workDir, query);
@@ -171,6 +179,7 @@ async function main() {
     wordTimings,
     outputPath,
     accent: plan.accent || '#ffd700',
+    showLogo: plan.logo !== false,
     musicPath: music ? path.join(MUSIC_DIR, music) : null,
   });
   console.log(`\n✨ ${outputPath}`);
