@@ -38,7 +38,7 @@ Ces points ont tous été corrigés après coup ; les respecter d'emblée.
 ### 3. Vraies photos (avant toute image IA)
 - Lister les plans qui montrent une personne, un lieu ou un objet réel, et chercher une photo pour chacun.
 - Depuis une session cloud : la recherche Flickr fonctionne (`https://www.flickr.com/search/?text=…`, fichiers `live.staticflickr.com/…_b.jpg`) et donne surtout des lieux ; Wikimedia répond souvent 429 (seules les vignettes de taille standard passent parfois) ; les moteurs d'images ne renvoient rien d'utile ; l'image d'un article de presse se lit dans sa balise `og:image`.
-- Les photos d'archives de personnalités sont rares par ces voies : **demander tôt à Emmanuel d'envoyer des photos ou des liens directs**.
+- **Chercher les photos soi-même, sans demander à Emmanuel de les fournir** (« c'est à toi d'aller chercher ces photos de façon autonome », 28/12/2026). Pour les archives de personnalités : pages HTML des catégories de Wikimedia Commons (`commons.wikimedia.org/wiki/Category:…`, l'API répond 429), API Europeana, Library of Congress.
 - Cadrage vertical d'une photo horizontale : recadrage 4:5 net posé sur un fond flou tiré de la même photo (`boxblur`), plutôt qu'un agrandissement ×3.
 - Ranger dans `photos/` avec un `CREDITS.txt` (auteur, source, lien). Signaler les photos de presse sous droits.
 
