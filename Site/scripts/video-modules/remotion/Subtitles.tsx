@@ -125,7 +125,7 @@ export const Subtitles: React.FC<{ words: Word[]; endFrame?: number; theme?: str
           transformOrigin: 'center center',
         }}
       >
-        {active.words.join(' ')}
+        {active.words.join(' ').replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1')}
       </div>
     </AbsoluteFill>
   );
