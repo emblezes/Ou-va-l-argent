@@ -53,3 +53,15 @@ La version comparative est conservée dans `script-v1-comparatif.txt`.
 | Prix en 2021 | +77 % (officiel) | OnCuba |
 
 « Ce que le système produisait seul » relève de l'analyse. Aucun économiste trouvé ne chiffre l'aide face au coût de l'embargo ; Mesa-Lago juge la politique économique première responsable. Le Covid et les sanctions de 2019-2020 ont aussi pesé sur la dernière crise.
+
+## Version à charge (29/12/2026) : ajouts
+
+La version précédente est conservée dans `script-v2-historique.txt`.
+
+| Affirmation | Chiffre exact | Source |
+|---|---|---|
+| Entreprises américaines saisies en août 1960 | 26 des plus grandes | Wikipédia, « Cuba–United States relations » (extrait) |
+| Prisonniers politiques admis par Castro | 20 000, entretien avec Lee Lockwood, Playboy, janvier 1967 | courrier et réponse d'A. Neier, New York Review of Books, 20/07/1989 ; presse hispanophone. Entretien original non lu |
+| Mortalité infantile | 4,0 ‰ (2018) → 9,9 ‰ (2025) | MINSAP |
+
+« S'en vante », « sous perfusion », « s'accrochera » : vocabulaire d'opinion, sur des faits sourcés.
