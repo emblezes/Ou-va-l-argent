@@ -44,4 +44,12 @@
 
 Le passage sur la vision socialiste de la richesse et le « plus grand dégât » relève de l'opinion, pas du fait sourcé.
 
+## Version courte (socialisme, 2 min 20) : ajouts
+
+| Affirmation | Source |
+|---|---|
+| Impôt sur les grandes fortunes, loi du 30 décembre 1981 | IPP, barèmes |
+| « L'essentiel des banques » : les ≈ 70 restées privées pèsent ≈ 1 % des dépôts et crédits | Larousse, Journal de l'année 1982 |
+| Taxe à 75 % promise par Hollande pendant la campagne de 2012 (adoptée sous une forme réduite, payée par les entreprises) | Assemblée nationale, questions ; OFCE |
+
 À revérifier avant publication : séries INSEE lues via un site tiers ; emplois publics 1981-1983 ; nombre de banques (36 dans la loi, 39 selon Larousse).
