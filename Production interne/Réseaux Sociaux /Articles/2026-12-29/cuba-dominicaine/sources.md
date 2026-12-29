@@ -27,3 +27,29 @@
 Vérification indépendante faite le 29/12/2026. Non lus à la source : rapport original d'Archivo Cuba, bulletin d'investissement de l'ONEI.
 
 À recontrôler le jour de l'enregistrement : frappes américaines et état du régime, nombre de prisonniers politiques.
+
+## Version historique (29/12/2026) : ajouts
+
+La version comparative est conservée dans `script-v1-comparatif.txt`.
+
+| Affirmation | Chiffre exact | Source |
+|---|---|---|
+| Parmi les plus prospères d'Amérique latine en 1958 | 3e PIB par habitant (7e selon Brundenius) | Mesa-Lago ; Devereux, AEA 2022. Maddison place Cuba plus bas : l'écart de 39 % avec la Rép. dominicaine est une estimation basse |
+| Dépendance au marché américain, 1958 | 67 % des exportations, 70 % des importations | USDA, ERS |
+| Réforme agraire | 17 mai 1959, plafond de 402 ha | UF/IFAS ; Wikipédia |
+| Nationalisations du 13/10/1960 | 382 entreprises dont 105 sucreries (loi 890) ; banques (loi 891), des banques canadiennes exceptées | Time, 1960 ; Cubanet |
+| Embargo | 19/10/1960, exportations sauf vivres et médicaments ; étendu en février 1962 | bpb ; Time |
+| Guevara | banque nationale 26/11/1959, ministère de l'Industrie février 1961 ; « plan absurde », mars 1962 | Wikipédia (« Four Year Plan (Cuba) », d'après S. Farber) ; discours exact non identifié |
+| Carnet de rationnement | loi 1015 du 12/03/1962 ; restreint aux plus vulnérables en 2026 (≈ 883 000 personnes) | UF/IFAS ; Infobae ; AFP |
+| Récolte de 1970 | 8,5 Mt pour 10 visées | Larousse ; UC3M |
+| Citation de Castro, 26/07/1970 | « nosotros, los dirigentes de esta Revolución, hemos costado demasiado caros en el aprendizaje » | texte officiel du discours, cuba.cu (lu) |
+| Pouvoir de Castro après 1970 | retrait le 31/07/2006, démission en février 2008 | fait historique |
+| Défaut de 1986 | suspension le 1er juillet 1986 | CEPAL ; Club de Paris |
+| Crise 1989-1993 | PIB −35 % (officiel) | CEPAL ; Mesa-Lago |
+| Plus pauvre en 1993 qu'en 1958 | 2 657 contre 2 922 | Maddison 2023 |
+| La Rép. dominicaine dépasse Cuba | 1992 : 4 185 contre 3 399 | Maddison 2023 |
+| Zones franches, tourisme | première zone en 1969 ; tourisme devant le sucre en 1984 | OCDE ; Library of Congress |
+| Pétrole vénézuélien | accord d'octobre 2000 ; ≈ 105 000 barils/jour en 2012, moins de 30 000 en 2025 | AP ; AS/COA |
+| Prix en 2021 | +77 % (officiel) | OnCuba |
+
+« Ce que le système produisait seul » relève de l'analyse. Aucun économiste trouvé ne chiffre l'aide face au coût de l'embargo ; Mesa-Lago juge la politique économique première responsable. Le Covid et les sanctions de 2019-2020 ont aussi pesé sur la dernière crise.
