@@ -65,3 +65,5 @@ La version précédente est conservée dans `script-v2-historique.txt`.
 | Mortalité infantile | 4,0 ‰ (2018) → 9,9 ‰ (2025) | MINSAP |
 
 « S'en vante », « sous perfusion », « s'accrochera » : vocabulaire d'opinion, sur des faits sourcés.
+
+Version courte (2 min 30 au plus) : `script.txt`. Version longue conservée dans `script-v3-a-charge-long.txt`. Aucun fait nouveau. « Trente-six ans de plus » : de juillet 1970 au retrait du 31/07/2006.
