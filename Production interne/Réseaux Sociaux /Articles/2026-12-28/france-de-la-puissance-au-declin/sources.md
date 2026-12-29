@@ -52,4 +52,17 @@ Le passage sur la vision socialiste de la richesse et le « plus grand dégât �
 | « L'essentiel des banques » : les ≈ 70 restées privées pèsent ≈ 1 % des dépôts et crédits | Larousse, Journal de l'année 1982 |
 | Taxe à 75 % promise par Hollande pendant la campagne de 2012 (adoptée sous une forme réduite, payée par les entreprises) | Assemblée nationale, questions ; OFCE |
 
+## Version économique (29/12/2026) : ajouts
+
+| Affirmation | Source |
+|---|---|
+| « La France peut espérer être, d'ici dix ans, l'économie européenne la plus puissante en termes de production totale » | Hudson Institute, L'Envol de la France dans les années 80 (Hachette, 1973), p. 17, cité par France Forum n° 129-130, 1974. Étude réalisée pour le gouvernement français (Futuribles) |
+| PIB total supérieur à celui du Royaume-Uni à partir de 1971 (101 % en 1973) ; PIB/hab. 54 % des É.-U. en 1950, 80 % en 1974 | Maddison Project 2023 (Our World in Data) |
+| Investissement : 26 à 27 % du PIB de 1965 à 1974, États-Unis 20 à 22 % (1970-1974) | Banque mondiale, NE.GDI.FTOT.ZS |
+| Plus de 550 000 logements construits en 1972 | documentation du ministère de l'Environnement (Temis), lu en extrait |
+| SMIC +10 %, allocations familiales +25 %, été 1981 | Larousse ; Universalis |
+| Dette 2025 : France 115,6 %, Allemagne 63,5 % | INSEE / Eurostat |
+
+Écarté : la baisse de l'investissement 1980-1985 (France 24,8 → 21,3 % ; Allemagne 25,9 → 22,6 %) n'est pas propre à la France.
+
 À revérifier avant publication : séries INSEE lues via un site tiers ; emplois publics 1981-1983 ; nombre de banques (36 dans la loi, 39 selon Larousse).
