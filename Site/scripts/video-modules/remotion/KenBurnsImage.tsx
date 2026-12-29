@@ -29,9 +29,15 @@ export const KenBurnsImage: React.FC<{
   const v = KEN_BURNS_VARIANTS[variantIndex % KEN_BURNS_VARIANTS.length];
 
   const progress = durationInFrames > 0 ? frame / durationInFrames : 0;
-  const scale = interpolate(progress, [0, 1], [v.scaleFrom, v.scaleTo], { extrapolateRight: 'clamp' });
+  const rawScale = interpolate(progress, [0, 1], [v.scaleFrom, v.scaleTo], { extrapolateRight: 'clamp' });
   const x = interpolate(progress, [0, 1], [v.xFrom, v.xTo], { extrapolateRight: 'clamp' });
   const y = interpolate(progress, [0, 1], [v.yFrom, v.yTo], { extrapolateRight: 'clamp' });
+  // Zoom minimal pour que le déplacement ne découvre jamais le fond noir au bord.
+  const scale = Math.max(
+    rawScale,
+    width / (width - 2 * Math.abs(x)),
+    height / (height - 2 * Math.abs(y)),
+  );
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#000', overflow: 'hidden' }}>

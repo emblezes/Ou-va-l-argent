@@ -65,7 +65,7 @@ function buildGroups(words: Word[]): Group[] {
   return groups;
 }
 
-export const Subtitles: React.FC<{ words: Word[]; endFrame?: number }> = ({ words, endFrame }) => {
+export const Subtitles: React.FC<{ words: Word[]; endFrame?: number; theme?: string }> = ({ words, endFrame, theme }) => {
   const frame = useCurrentFrame();
   const { height } = useVideoConfig();
 
@@ -84,6 +84,14 @@ export const Subtitles: React.FC<{ words: Word[]; endFrame?: number }> = ({ word
   const scale = interpolate(localFrame, [0, 3], [0.92, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const opacity = interpolate(localFrame, [0, 3], [0.6, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
 
+  // Un mot long ne doit jamais être coupé en deux lignes : on réduit le corps
+  // pour que le plus long mot du groupe tienne dans la largeur utile (900 px).
+  // En Syne 900 capitales, un caractère occupe environ 1,32 × le corps.
+  const longest = Math.max(...active.words.map((w) => w.length));
+  // Thème « atlas » : Inter Display, plus étroite (≈ 0,80 × le corps par caractère), en blanc.
+  const atlas = theme === 'atlas';
+  const fontSize = Math.max(48, Math.min(atlas ? 104 : 96, Math.floor(900 / ((atlas ? 0.8 : 1.32) * longest))));
+
   return (
     <AbsoluteFill
       style={{
@@ -95,11 +103,11 @@ export const Subtitles: React.FC<{ words: Word[]; endFrame?: number }> = ({ word
     >
       <div
         style={{
-          fontFamily: "'Syne', 'Helvetica Neue', 'Arial Black', sans-serif",
+          fontFamily: atlas ? "'Inter Display', 'Inter', sans-serif" : "'Syne', 'Helvetica Neue', 'Arial Black', sans-serif",
           fontWeight: 900,
-          fontSize: 96,
+          fontSize,
           lineHeight: 1.05,
-          color: '#FFD93D',
+          color: atlas ? '#ffffff' : '#FFD93D',
           textAlign: 'center',
           textTransform: 'uppercase',
           letterSpacing: '-0.015em',
@@ -109,9 +117,9 @@ export const Subtitles: React.FC<{ words: Word[]; endFrame?: number }> = ({ word
             '0 0 18px rgba(0,0,0,0.85), 0 4px 0 rgba(0,0,0,0.9), 0 6px 20px rgba(0,0,0,0.55)',
           maxWidth: 980,
           padding: '0 40px',
-          overflowWrap: 'break-word',
-          wordBreak: 'break-word',
-          hyphens: 'auto',
+          overflowWrap: 'normal',
+          wordBreak: 'normal',
+          hyphens: 'manual',
           transform: `scale(${scale})`,
           opacity,
           transformOrigin: 'center center',

@@ -1,0 +1,338 @@
+{
+ "slug": "cuba-regime-castriste",
+ "accent": "#d8452a",
+ "logo": false,
+ "theme": "atlas",
+ "digits": [
+  [
+   "mille neuf cent cinquante-huit",
+   "1958"
+  ],
+  [
+   "mille neuf cent cinquante-neuf",
+   "1959"
+  ],
+  [
+   "mille neuf cent soixante-quatre",
+   "1964"
+  ],
+  [
+   "mille neuf cent soixante-deux",
+   "1962"
+  ],
+  [
+   "mille neuf cent soixante-cinq",
+   "1965"
+  ],
+  [
+   "mille neuf cent soixante-huit",
+   "1968"
+  ],
+  [
+   "mille neuf cent soixante-dix",
+   "1970"
+  ],
+  [
+   "mille neuf cent soixante",
+   "1960"
+  ],
+  [
+   "mille neuf cent quatre-vingt-treize",
+   "1993"
+  ],
+  [
+   "mille neuf cent quatre-vingt-quatorze",
+   "1994"
+  ],
+  [
+   "deux mille vingt et un",
+   "2021"
+  ],
+  [
+   "quarante pour cent",
+   "40 %"
+  ],
+  [
+   "dix-huit mois",
+   "18 mois"
+  ],
+  [
+   "huit cent cinq",
+   "805"
+  ],
+  [
+   "trois cent quatre-vingt-deux",
+   "382"
+  ],
+  [
+   "soixante ans",
+   "60 ans"
+  ],
+  [
+   "dix millions",
+   "10 millions"
+  ],
+  [
+   "trente-six ans",
+   "36 ans"
+  ],
+  [
+   "soixante-cinq milliards",
+   "65 milliards"
+  ],
+  [
+   "trente ans",
+   "30 ans"
+  ],
+  [
+   "quarante et un morts",
+   "41 morts"
+  ],
+  [
+   "dix enfants",
+   "10 enfants"
+  ],
+  [
+   "vingt-cinq ans",
+   "25 ans"
+  ],
+  [
+   "cinq ans",
+   "5 ans"
+  ]
+ ],
+ "beats": [
+  [
+   0,
+   "plans/havane-1950.jpg"
+  ],
+  [
+   2.31,
+   "plans/m01-caraibes.mp4"
+  ],
+  [
+   4.87,
+   "plans/s02-richesse-1958.mp4"
+  ],
+  [
+   8.11,
+   "plans/guisa-1958.jpg"
+  ],
+  [
+   9.43,
+   "plans/castro-micros-1959.jpg"
+  ],
+  [
+   11.48,
+   "plans/castro-portrait-1959.jpg"
+  ],
+  [
+   13.31,
+   "plans/castro-herter-1959.jpg"
+  ],
+  [
+   15.49,
+   "plans/ia-urne.jpg"
+  ],
+  [
+   16.76,
+   "plans/clip-peloton.mp4"
+  ],
+  [
+   18.89,
+   "plans/s04-fusilles.mp4"
+  ],
+  [
+   23.19,
+   "plans/che.jpg"
+  ],
+  [
+   25.92,
+   "plans/che-mural.jpg"
+  ],
+  [
+   28.01,
+   "plans/ia-peloton-2.jpg"
+  ],
+  [
+   30.74,
+   "plans/reforme-1959.jpg"
+  ],
+  [
+   33.67,
+   "plans/ia-banque.jpg"
+  ],
+  [
+   35.29,
+   "plans/onu-1960.jpg"
+  ],
+  [
+   38.11,
+   "plans/s06-nationalisations.mp4"
+  ],
+  [
+   41.31,
+   "plans/khrouchtchev-1960.jpg"
+  ],
+  [
+   43.12,
+   "plans/che-2.jpg"
+  ],
+  [
+   45.04,
+   "plans/ia-usine.jpg"
+  ],
+  [
+   48.54,
+   "plans/libreta.jpg"
+  ],
+  [
+   51.14,
+   "plans/s07-carnet.mp4"
+  ],
+  [
+   52.79,
+   "plans/ia-camp.jpg"
+  ],
+  [
+   56.33,
+   "plans/ia-camp-2.jpg"
+  ],
+  [
+   59.18,
+   "plans/boutique-vide.jpg"
+  ],
+  [
+   62.72,
+   "plans/ia-salon.jpg"
+  ],
+  [
+   64.25,
+   "plans/onu-1979-doigt.jpg"
+  ],
+  [
+   66.64,
+   "plans/onu-1979-face.jpg"
+  ],
+  [
+   68.24,
+   "plans/clip-canne.mp4"
+  ],
+  [
+   70.12,
+   "plans/s09-sucre.mp4"
+  ],
+  [
+   71.7,
+   "plans/ia-foule.jpg"
+  ],
+  [
+   73.79,
+   "plans/onu-1979-tete.jpg"
+  ],
+  [
+   76.69,
+   "plans/onu-1979-fauteuil.jpg"
+  ],
+  [
+   77.8,
+   "plans/castro-2003.jpg"
+  ],
+  [
+   79.23,
+   "plans/clip-petrolier.mp4"
+  ],
+  [
+   80.98,
+   "plans/m02-moscou.mp4"
+  ],
+  [
+   84.09,
+   "plans/parc-abandonne.jpg"
+  ],
+  [
+   85.8,
+   "plans/s11-chute.mp4"
+  ],
+  [
+   88.26,
+   "plans/escalier.jpg"
+  ],
+  [
+   89.71,
+   "plans/s12-1993.mp4"
+  ],
+  [
+   92.27,
+   "plans/g01-croisement.mp4"
+  ],
+  [
+   94.79,
+   "plans/ia-depart.jpg"
+  ],
+  [
+   96.82,
+   "plans/clip-remorqueur.mp4"
+  ],
+  [
+   101.17,
+   "plans/s14-remorqueur.mp4"
+  ],
+  [
+   103.46,
+   "plans/m03-caracas.mp4"
+  ],
+  [
+   104.7,
+   "plans/m03-caracas.mp4"
+  ],
+  [
+   106.15,
+   "plans/ruine.jpg"
+  ],
+  [
+   107.64,
+   "plans/manif-2021.jpg"
+  ],
+  [
+   109.69,
+   "plans/manif-2021-2.jpg"
+  ],
+  [
+   111.01,
+   "plans/ia-prison.jpg"
+  ],
+  [
+   113.34,
+   "plans/onu-1979-pupitre.jpg"
+  ],
+  [
+   114.92,
+   "plans/ia-petrolier.jpg"
+  ],
+  [
+   116.75,
+   "plans/m03-caracas.mp4"
+  ],
+  [
+   118.24,
+   "plans/libreta-2.jpg"
+  ],
+  [
+   120.0,
+   "plans/s17-2022.mp4"
+  ],
+  [
+   123.1,
+   "plans/s18-exode.mp4"
+  ],
+  [
+   126.72,
+   "plans/castro-micros-1959.jpg"
+  ],
+  [
+   129.07,
+   "plans/clip-coupure.mp4"
+  ]
+ ]
+}

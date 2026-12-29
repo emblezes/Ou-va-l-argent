@@ -16,6 +16,8 @@ export const RemotionRoot: React.FC = () => {
     accent?: string;
     ctaStartFrame?: number;
     ctaDurationFrames?: number;
+    showLogo?: boolean;
+    theme?: string;
   };
 
   const fps = props.fps ?? 30;
@@ -40,6 +42,8 @@ export const RemotionRoot: React.FC = () => {
         accent: props.accent ?? '#00d4ff',
         ctaStartFrame: props.ctaStartFrame ?? 0,
         ctaDurationFrames: props.ctaDurationFrames ?? 0,
+        showLogo: props.showLogo ?? true,
+        theme: props.theme ?? 'ovla',
       }}
     />
   );
