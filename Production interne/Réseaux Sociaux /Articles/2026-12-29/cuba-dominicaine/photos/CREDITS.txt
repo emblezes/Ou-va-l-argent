@@ -20,4 +20,4 @@ Wikimedia Commons, licence NON LUE (site limitant les requêtes), à contrôler 
 - Carnet de rationnement : File:Libreta 00.jpg et File:Libreta 04.jpg
 - Castro en 2003, Ricardo Stuckert / Agência Brasil : File:Cuba.FidelCastro.02.jpg
 
-Les images marquées « Illustration IA » à l'écran ont été générées ; aucune ne représente une personne réelle.
+Images et clips générés par IA (non signalés à l'écran) : fichiers plans/ia-*.jpg et plans/clip-*.mp4 ; aucun ne représente une personne réelle.

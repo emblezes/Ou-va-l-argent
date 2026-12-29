@@ -17,7 +17,7 @@ def photo(name,src,t,box=None,fx=.5,fy=.5,h=1350,full=False):
 def ia(name,box=None):
     im=Image.open(D+'/images-ia/'+name+'.jpg').convert('RGB'); n=name
     if box: W,H=im.size; im=im.crop((int(box[0]*W),int(box[1]*H),int(box[2]*W),int(box[3]*H))); n+='-2'
-    tag(cover(im,1080,1920),'Illustration IA').save(O+'ia-'+n+'.jpg',quality=92)
+    cover(im,1080,1920).save(O+'ia-'+n+'.jpg',quality=92)
 photo('havane-1950',A+'havane-belascoain-1950s.jpg','La Havane, années 1950',box=(.42,0,1,.8),h=826)
 photo('guisa-1958',A+'garnison-guisa-1958.jpg','Guisa, décembre 1958',h=1000)
 photo('castro-micros-1959',A+'l03.jpg','Fidel Castro, 1959',fy=.55,full=True)
@@ -45,4 +45,3 @@ for f,n,t,k in [('p21b','manif-2021-2','La Havane, juillet 2021',dict(h=1080)),(
     if os.path.exists(A+f+'.jpg'): photo(n,A+f+'.jpg',t,**k)
 for n in 'peloton urne banque usine camp remorqueur salon foule prison depart petrolier'.split(): ia(n)
 ia('camp',(.2,.3,.8,.9)); ia('peloton',(.25,.25,.85,.85))
-im=Image.new('RGBA',(1080,1920));tag(im,'Illustration IA').save(S+'/tag.png')
