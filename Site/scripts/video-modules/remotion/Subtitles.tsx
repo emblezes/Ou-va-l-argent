@@ -40,7 +40,7 @@ function buildGroups(words: Word[]): Group[] {
     buffer.push(w);
 
     const totalChars = buffer.reduce((s, x) => s + x.text.length + 1, 0);
-    const endsWithHardPunct = /[.!?:…]$/.test(w.text);
+    const endsWithHardPunct = /[.!?:…](?:\s*»)?$/.test(w.text);
     const endsWithSoftPunct = /[,;]$/.test(w.text);
 
     if (endsWithHardPunct) {

@@ -35,11 +35,11 @@ if (!process.argv[2] || !fs.existsSync(path.join(workDir, 'plan.json'))) {
 const norm = (s) => s.toLowerCase().replace(/[.,;:!?…]+$/, '');
 const trailing = (s) => (s.match(/[.,;:!?…]+$/) || [''])[0];
 
-// Recolle la ponctuation isolée (« ? », « : ») au mot précédent.
+// Recolle la ponctuation isolée (« ? », « : », guillemet fermant) au mot précédent.
 function mergeLonePunctuation(words) {
   const out = [];
   for (const w of words) {
-    if (/^[?!:;]+$/.test(w.text) && out.length) {
+    if (/^(?:[?!:;]+|».?)$/.test(w.text) && out.length) {
       out[out.length - 1].text += ' ' + w.text;
       out[out.length - 1].end = w.end;
     } else {
