@@ -1,0 +1,2242 @@
+[
+{
+"text": "La",
+"start": 0.299,
+"end": 0.469
+},
+{
+"text": "Havane,",
+"start": 0.512,
+"end": 0.939
+},
+{
+"text": "mille",
+"start": 1.109,
+"end": 1.28
+},
+{
+"text": "neuf",
+"start": 1.323,
+"end": 1.4507
+},
+{
+"text": "cent",
+"start": 1.493,
+"end": 1.536
+},
+{
+"text": "cinquante-huit.",
+"start": 1.579,
+"end": 2.176
+},
+{
+"text": "Cuba",
+"start": 2.389,
+"end": 2.645
+},
+{
+"text": "est",
+"start": 2.731,
+"end": 2.773
+},
+{
+"text": "l'un",
+"start": 2.816,
+"end": 2.944
+},
+{
+"text": "des",
+"start": 2.987,
+"end": 3.029
+},
+{
+"text": "pays",
+"start": 3.072,
+"end": 3.2
+},
+{
+"text": "les",
+"start": 3.243,
+"end": 3.328
+},
+{
+"text": "plus",
+"start": 3.371,
+"end": 3.456
+},
+{
+"text": "prospères",
+"start": 3.499,
+"end": 3.925
+},
+{
+"text": "d'Amérique",
+"start": 3.968,
+"end": 4.2667
+},
+{
+"text": "latine.",
+"start": 4.309,
+"end": 4.757
+},
+{
+"text": "Un",
+"start": 4.949,
+"end": 5.1627
+},
+{
+"text": "Cubain",
+"start": 5.205,
+"end": 5.419
+},
+{
+"text": "est",
+"start": 5.461,
+"end": 5.504
+},
+{
+"text": "près",
+"start": 5.547,
+"end": 5.717
+},
+{
+"text": "de",
+"start": 5.76,
+"end": 5.8027
+},
+{
+"text": "quarante",
+"start": 5.845,
+"end": 6.144
+},
+{
+"text": "pour",
+"start": 6.187,
+"end": 6.3147
+},
+{
+"text": "cent",
+"start": 6.357,
+"end": 6.485
+},
+{
+"text": "plus",
+"start": 6.528,
+"end": 6.656
+},
+{
+"text": "riche",
+"start": 6.699,
+"end": 6.869
+},
+{
+"text": "que",
+"start": 6.912,
+"end": 6.9547
+},
+{
+"text": "son",
+"start": 6.997,
+"end": 7.0827
+},
+{
+"text": "voisin",
+"start": 7.125,
+"end": 7.3387
+},
+{
+"text": "dominicain.",
+"start": 7.381,
+"end": 7.979
+},
+{
+"text": "Puis",
+"start": 8.192,
+"end": 8.405
+},
+{
+"text": "le",
+"start": 8.448,
+"end": 8.4907
+},
+{
+"text": "castrisme",
+"start": 8.533,
+"end": 8.832
+},
+{
+"text": "arrive.",
+"start": 8.917,
+"end": 9.228
+},
+{
+"text": "Janvier",
+"start": 9.508,
+"end": 9.977
+},
+{
+"text": "mille",
+"start": 10.105,
+"end": 10.319
+},
+{
+"text": "neuf",
+"start": 10.361,
+"end": 10.489
+},
+{
+"text": "cent",
+"start": 10.532,
+"end": 10.5745
+},
+{
+"text": "cinquante-neuf.",
+"start": 10.617,
+"end": 11.279
+},
+{
+"text": "Fidel",
+"start": 11.556,
+"end": 11.982
+},
+{
+"text": "Castro",
+"start": 12.025,
+"end": 12.3239
+},
+{
+"text": "prend",
+"start": 12.452,
+"end": 12.623
+},
+{
+"text": "le",
+"start": 12.665,
+"end": 12.7079
+},
+{
+"text": "pouvoir",
+"start": 12.751,
+"end": 13.049
+},
+{
+"text": "et",
+"start": 13.262,
+"end": 13.3479
+},
+{
+"text": "promet",
+"start": 13.39,
+"end": 13.689
+},
+{
+"text": "des",
+"start": 13.732,
+"end": 13.817
+},
+{
+"text": "élections",
+"start": 13.86,
+"end": 14.1585
+},
+{
+"text": "libres",
+"start": 14.244,
+"end": 14.4999
+},
+{
+"text": "dans",
+"start": 14.543,
+"end": 14.628
+},
+{
+"text": "les",
+"start": 14.671,
+"end": 14.713
+},
+{
+"text": "dix-huit",
+"start": 14.756,
+"end": 15.0545
+},
+{
+"text": "mois.",
+"start": 15.097,
+"end": 15.396
+},
+{
+"text": "Elles",
+"start": 15.566,
+"end": 15.737
+},
+{
+"text": "n'auront",
+"start": 15.78,
+"end": 15.95
+},
+{
+"text": "jamais",
+"start": 15.993,
+"end": 16.206
+},
+{
+"text": "lieu.",
+"start": 16.249,
+"end": 16.53
+},
+{
+"text": "À",
+"start": 16.835,
+"end": 16.878
+},
+{
+"text": "la",
+"start": 16.92,
+"end": 17.0057
+},
+{
+"text": "place,",
+"start": 17.048,
+"end": 17.411
+},
+{
+"text": "les",
+"start": 17.603,
+"end": 17.731
+},
+{
+"text": "pelotons",
+"start": 17.774,
+"end": 18.1577
+},
+{
+"text": "d'exécution",
+"start": 18.2,
+"end": 18.712
+},
+{
+"text": ":",
+"start": 18.84,
+"end": 18.926
+},
+{
+"text": "huit",
+"start": 18.968,
+"end": 19.1817
+},
+{
+"text": "cent",
+"start": 19.224,
+"end": 19.3097
+},
+{
+"text": "cinq",
+"start": 19.352,
+"end": 19.5657
+},
+{
+"text": "fusillés",
+"start": 19.608,
+"end": 20.0777
+},
+{
+"text": "dès",
+"start": 20.12,
+"end": 20.376
+},
+{
+"text": "la",
+"start": 20.419,
+"end": 20.4617
+},
+{
+"text": "première",
+"start": 20.504,
+"end": 20.76
+},
+{
+"text": "année,",
+"start": 20.803,
+"end": 21.144
+},
+{
+"text": "selon",
+"start": 21.272,
+"end": 21.528
+},
+{
+"text": "l'ONG",
+"start": 21.571,
+"end": 21.955
+},
+{
+"text": "Archivo",
+"start": 21.998,
+"end": 22.424
+},
+{
+"text": "Cuba.",
+"start": 22.467,
+"end": 22.996
+},
+{
+"text": "En",
+"start": 23.268,
+"end": 23.4387
+},
+{
+"text": "mille",
+"start": 23.481,
+"end": 23.609
+},
+{
+"text": "neuf",
+"start": 23.652,
+"end": 23.78
+},
+{
+"text": "cent",
+"start": 23.823,
+"end": 23.865
+},
+{
+"text": "soixante-quatre,",
+"start": 23.908,
+"end": 24.463
+},
+{
+"text": "Che",
+"start": 24.548,
+"end": 24.7187
+},
+{
+"text": "Guevara",
+"start": 24.761,
+"end": 25.06
+},
+{
+"text": "s'en",
+"start": 25.103,
+"end": 25.273
+},
+{
+"text": "vante",
+"start": 25.316,
+"end": 25.4867
+},
+{
+"text": "à",
+"start": 25.529,
+"end": 25.6147
+},
+{
+"text": "l'ONU",
+"start": 25.657,
+"end": 25.871
+},
+{
+"text": ":",
+"start": 25.913,
+"end": 25.956
+},
+{
+"text": "«",
+"start": 25.999,
+"end": 26.041
+},
+{
+"text": "Nous",
+"start": 26.084,
+"end": 26.169
+},
+{
+"text": "avons",
+"start": 26.212,
+"end": 26.34
+},
+{
+"text": "fusillé,",
+"start": 26.383,
+"end": 26.937
+},
+{
+"text": "nous",
+"start": 27.065,
+"end": 27.151
+},
+{
+"text": "fusillons,",
+"start": 27.193,
+"end": 27.769
+},
+{
+"text": "et",
+"start": 27.919,
+"end": 28.047
+},
+{
+"text": "nous",
+"start": 28.089,
+"end": 28.1747
+},
+{
+"text": "continuerons",
+"start": 28.217,
+"end": 28.729
+},
+{
+"text": "à",
+"start": 28.772,
+"end": 28.8147
+},
+{
+"text": "fusiller",
+"start": 28.857,
+"end": 29.241
+},
+{
+"text": "tant",
+"start": 29.284,
+"end": 29.54
+},
+{
+"text": "que",
+"start": 29.583,
+"end": 29.625
+},
+{
+"text": "ce",
+"start": 29.668,
+"end": 29.7107
+},
+{
+"text": "sera",
+"start": 29.753,
+"end": 29.881
+},
+{
+"text": "nécessaire.",
+"start": 29.924,
+"end": 30.543
+},
+{
+"text": "»",
+"start": 30.735,
+"end": 30.777
+},
+{
+"text": "Puis",
+"start": 30.82,
+"end": 31.033
+},
+{
+"text": "le",
+"start": 31.076,
+"end": 31.1187
+},
+{
+"text": "régime",
+"start": 31.161,
+"end": 31.3747
+},
+{
+"text": "s'empare",
+"start": 31.417,
+"end": 31.716
+},
+{
+"text": "de",
+"start": 31.759,
+"end": 31.801
+},
+{
+"text": "l'économie.",
+"start": 31.844,
+"end": 32.497
+},
+{
+"text": "Les",
+"start": 32.766,
+"end": 32.937
+},
+{
+"text": "grands",
+"start": 32.98,
+"end": 33.15
+},
+{
+"text": "domaines,",
+"start": 33.193,
+"end": 33.62
+},
+{
+"text": "les",
+"start": 33.748,
+"end": 33.833
+},
+{
+"text": "entreprises",
+"start": 33.876,
+"end": 34.2597
+},
+{
+"text": "américaines,",
+"start": 34.302,
+"end": 34.964
+},
+{
+"text": "et",
+"start": 35.113,
+"end": 35.326
+},
+{
+"text": "en",
+"start": 35.369,
+"end": 35.454
+},
+{
+"text": "octobre",
+"start": 35.497,
+"end": 35.881
+},
+{
+"text": "mille",
+"start": 35.966,
+"end": 36.052
+},
+{
+"text": "neuf",
+"start": 36.094,
+"end": 36.222
+},
+{
+"text": "cent",
+"start": 36.265,
+"end": 36.3077
+},
+{
+"text": "soixante,",
+"start": 36.35,
+"end": 36.905
+},
+{
+"text": "en",
+"start": 37.033,
+"end": 37.161
+},
+{
+"text": "un",
+"start": 37.204,
+"end": 37.3317
+},
+{
+"text": "seul",
+"start": 37.374,
+"end": 37.545
+},
+{
+"text": "jour,",
+"start": 37.588,
+"end": 37.993
+},
+{
+"text": "trois",
+"start": 38.185,
+"end": 38.441
+},
+{
+"text": "cent",
+"start": 38.484,
+"end": 38.6117
+},
+{
+"text": "quatre-vingt-deux",
+"start": 38.654,
+"end": 39.166
+},
+{
+"text": "entreprises",
+"start": 39.209,
+"end": 39.6357
+},
+{
+"text": "et",
+"start": 39.764,
+"end": 39.8917
+},
+{
+"text": "presque",
+"start": 39.934,
+"end": 40.19
+},
+{
+"text": "toutes",
+"start": 40.276,
+"end": 40.5317
+},
+{
+"text": "les",
+"start": 40.574,
+"end": 40.6597
+},
+{
+"text": "banques.",
+"start": 40.702,
+"end": 41.129
+},
+{
+"text": "Washington",
+"start": 41.385,
+"end": 41.726
+},
+{
+"text": "répond",
+"start": 41.897,
+"end": 42.1957
+},
+{
+"text": "par",
+"start": 42.238,
+"end": 42.281
+},
+{
+"text": "l'embargo.",
+"start": 42.281,
+"end": 42.842
+},
+{
+"text": "Che",
+"start": 43.197,
+"end": 43.325
+},
+{
+"text": "Guevara",
+"start": 43.368,
+"end": 43.6239
+},
+{
+"text": "prend",
+"start": 43.666,
+"end": 43.837
+},
+{
+"text": "la",
+"start": 43.88,
+"end": 43.922
+},
+{
+"text": "tête",
+"start": 43.965,
+"end": 44.136
+},
+{
+"text": "de",
+"start": 44.178,
+"end": 44.221
+},
+{
+"text": "l'industrie.",
+"start": 44.264,
+"end": 44.904
+},
+{
+"text": "Dès",
+"start": 45.117,
+"end": 45.4159
+},
+{
+"text": "mars",
+"start": 45.459,
+"end": 45.629
+},
+{
+"text": "mille",
+"start": 45.672,
+"end": 45.8
+},
+{
+"text": "neuf",
+"start": 45.843,
+"end": 45.971
+},
+{
+"text": "cent",
+"start": 46.013,
+"end": 46.0559
+},
+{
+"text": "soixante-deux,",
+"start": 46.099,
+"end": 46.653
+},
+{
+"text": "il",
+"start": 46.739,
+"end": 46.9519
+},
+{
+"text": "reconnaît",
+"start": 46.995,
+"end": 47.421
+},
+{
+"text": "l'échec",
+"start": 47.464,
+"end": 47.677
+},
+{
+"text": "de",
+"start": 47.72,
+"end": 47.805
+},
+{
+"text": "son",
+"start": 47.848,
+"end": 47.9759
+},
+{
+"text": "plan.",
+"start": 48.019,
+"end": 48.403
+},
+{
+"text": "Le",
+"start": 48.616,
+"end": 48.701
+},
+{
+"text": "même",
+"start": 48.744,
+"end": 48.957
+},
+{
+"text": "mois,",
+"start": 49.0,
+"end": 49.235
+},
+{
+"text": "Cuba",
+"start": 49.341,
+"end": 49.6399
+},
+{
+"text": "instaure",
+"start": 49.725,
+"end": 50.024
+},
+{
+"text": "le",
+"start": 50.066,
+"end": 50.1519
+},
+{
+"text": "carnet",
+"start": 50.194,
+"end": 50.45
+},
+{
+"text": "de",
+"start": 50.493,
+"end": 50.5359
+},
+{
+"text": "rationnement.",
+"start": 50.578,
+"end": 51.069
+},
+{
+"text": "Il",
+"start": 51.218,
+"end": 51.389
+},
+{
+"text": "durera",
+"start": 51.432,
+"end": 51.6879
+},
+{
+"text": "plus",
+"start": 51.773,
+"end": 51.901
+},
+{
+"text": "de",
+"start": 51.944,
+"end": 51.986
+},
+{
+"text": "soixante",
+"start": 52.029,
+"end": 52.285
+},
+{
+"text": "ans.",
+"start": 52.328,
+"end": 52.621
+},
+{
+"text": "En",
+"start": 52.866,
+"end": 53.036
+},
+{
+"text": "mille",
+"start": 53.079,
+"end": 53.207
+},
+{
+"text": "neuf",
+"start": 53.25,
+"end": 53.378
+},
+{
+"text": "cent",
+"start": 53.42,
+"end": 53.4629
+},
+{
+"text": "soixante-cinq,",
+"start": 53.506,
+"end": 54.124
+},
+{
+"text": "le",
+"start": 54.316,
+"end": 54.444
+},
+{
+"text": "régime",
+"start": 54.487,
+"end": 54.7429
+},
+{
+"text": "ouvre",
+"start": 54.828,
+"end": 55.084
+},
+{
+"text": "des",
+"start": 55.127,
+"end": 55.2549
+},
+{
+"text": "camps",
+"start": 55.298,
+"end": 55.426
+},
+{
+"text": "de",
+"start": 55.468,
+"end": 55.5109
+},
+{
+"text": "travail",
+"start": 55.554,
+"end": 55.6816
+},
+{
+"text": "forcé",
+"start": 55.767,
+"end": 56.1509
+},
+{
+"text": "pour",
+"start": 56.236,
+"end": 56.364
+},
+{
+"text": "les",
+"start": 56.407,
+"end": 56.492
+},
+{
+"text": "homosexuels,",
+"start": 56.535,
+"end": 57.218
+},
+{
+"text": "les",
+"start": 57.346,
+"end": 57.4736
+},
+{
+"text": "prêtres,",
+"start": 57.516,
+"end": 57.943
+},
+{
+"text": "les",
+"start": 58.071,
+"end": 58.156
+},
+{
+"text": "Témoins",
+"start": 58.199,
+"end": 58.412
+},
+{
+"text": "de",
+"start": 58.455,
+"end": 58.498
+},
+{
+"text": "Jéhovah.",
+"start": 58.54,
+"end": 59.026
+},
+{
+"text": "En",
+"start": 59.256,
+"end": 59.4268
+},
+{
+"text": "mille",
+"start": 59.469,
+"end": 59.64
+},
+{
+"text": "neuf",
+"start": 59.683,
+"end": 59.811
+},
+{
+"text": "cent",
+"start": 59.853,
+"end": 59.896
+},
+{
+"text": "soixante-huit,",
+"start": 59.939,
+"end": 60.472
+},
+{
+"text": "il",
+"start": 60.621,
+"end": 60.877
+},
+{
+"text": "confisque",
+"start": 60.92,
+"end": 61.3468
+},
+{
+"text": "les",
+"start": 61.389,
+"end": 61.4748
+},
+{
+"text": "derniers",
+"start": 61.517,
+"end": 61.816
+},
+{
+"text": "petits",
+"start": 61.859,
+"end": 62.029
+},
+{
+"text": "commerces,",
+"start": 62.072,
+"end": 62.627
+},
+{
+"text": "jusqu'aux",
+"start": 62.797,
+"end": 63.096
+},
+{
+"text": "salons",
+"start": 63.139,
+"end": 63.352
+},
+{
+"text": "de",
+"start": 63.395,
+"end": 63.4375
+},
+{
+"text": "coiffure.",
+"start": 63.48,
+"end": 63.935
+},
+{
+"text": "Castro",
+"start": 64.334,
+"end": 64.6748
+},
+{
+"text": "promet",
+"start": 64.718,
+"end": 64.974
+},
+{
+"text": "alors",
+"start": 65.016,
+"end": 65.1868
+},
+{
+"text": "dix",
+"start": 65.272,
+"end": 65.528
+},
+{
+"text": "millions",
+"start": 65.571,
+"end": 65.8695
+},
+{
+"text": "de",
+"start": 65.912,
+"end": 65.9975
+},
+{
+"text": "tonnes",
+"start": 66.04,
+"end": 66.254
+},
+{
+"text": "de",
+"start": 66.296,
+"end": 66.3815
+},
+{
+"text": "sucre",
+"start": 66.424,
+"end": 66.68
+},
+{
+"text": "pour",
+"start": 66.723,
+"end": 66.851
+},
+{
+"text": "mille",
+"start": 66.894,
+"end": 66.979
+},
+{
+"text": "neuf",
+"start": 67.022,
+"end": 67.1495
+},
+{
+"text": "cent",
+"start": 67.192,
+"end": 67.2348
+},
+{
+"text": "soixante-dix.",
+"start": 67.278,
+"end": 68.015
+},
+{
+"text": "Il",
+"start": 68.325,
+"end": 68.41
+},
+{
+"text": "envoie",
+"start": 68.453,
+"end": 68.666
+},
+{
+"text": "le",
+"start": 68.709,
+"end": 68.751
+},
+{
+"text": "pays",
+"start": 68.794,
+"end": 69.007
+},
+{
+"text": "entier",
+"start": 69.05,
+"end": 69.391
+},
+{
+"text": "couper",
+"start": 69.434,
+"end": 69.647
+},
+{
+"text": "la",
+"start": 69.69,
+"end": 69.7329
+},
+{
+"text": "canne.",
+"start": 69.775,
+"end": 70.074
+},
+{
+"text": "C'est",
+"start": 70.202,
+"end": 70.458
+},
+{
+"text": "raté.",
+"start": 70.501,
+"end": 70.97
+},
+{
+"text": "Il",
+"start": 71.183,
+"end": 71.2689
+},
+{
+"text": "l'avoue",
+"start": 71.311,
+"end": 71.5249
+},
+{
+"text": "devant",
+"start": 71.567,
+"end": 71.738
+},
+{
+"text": "la",
+"start": 71.781,
+"end": 71.866
+},
+{
+"text": "foule",
+"start": 71.909,
+"end": 72.079
+},
+{
+"text": ":",
+"start": 72.207,
+"end": 72.335
+},
+{
+"text": "«",
+"start": 72.378,
+"end": 72.421
+},
+{
+"text": "Nous,",
+"start": 72.463,
+"end": 72.975
+},
+{
+"text": "les",
+"start": 73.103,
+"end": 73.231
+},
+{
+"text": "dirigeants",
+"start": 73.274,
+"end": 73.573
+},
+{
+"text": "de",
+"start": 73.615,
+"end": 73.658
+},
+{
+"text": "cette",
+"start": 73.701,
+"end": 73.8289
+},
+{
+"text": "Révolution,",
+"start": 73.871,
+"end": 74.341
+},
+{
+"text": "nous",
+"start": 74.597,
+"end": 74.682
+},
+{
+"text": "avons",
+"start": 74.725,
+"end": 74.895
+},
+{
+"text": "coûté",
+"start": 74.938,
+"end": 75.151
+},
+{
+"text": "trop",
+"start": 75.194,
+"end": 75.407
+},
+{
+"text": "cher",
+"start": 75.45,
+"end": 75.578
+},
+{
+"text": "en",
+"start": 75.621,
+"end": 75.663
+},
+{
+"text": "apprentissage.",
+"start": 75.706,
+"end": 76.453
+},
+{
+"text": "»",
+"start": 76.688,
+"end": 76.73
+},
+{
+"text": "Il",
+"start": 76.773,
+"end": 76.9009
+},
+{
+"text": "s'accrochera",
+"start": 76.944,
+"end": 77.3275
+},
+{
+"text": "au",
+"start": 77.456,
+"end": 77.498
+},
+{
+"text": "pouvoir",
+"start": 77.541,
+"end": 77.7969
+},
+{
+"text": "trente-six",
+"start": 77.882,
+"end": 78.309
+},
+{
+"text": "ans",
+"start": 78.352,
+"end": 78.394
+},
+{
+"text": "de",
+"start": 78.437,
+"end": 78.4795
+},
+{
+"text": "plus.",
+"start": 78.522,
+"end": 78.87
+},
+{
+"text": "Le",
+"start": 79.309,
+"end": 79.437
+},
+{
+"text": "régime",
+"start": 79.48,
+"end": 79.693
+},
+{
+"text": "vit",
+"start": 79.779,
+"end": 79.907
+},
+{
+"text": "sous",
+"start": 79.949,
+"end": 80.0346
+},
+{
+"text": "perfusion",
+"start": 80.077,
+"end": 80.3759
+},
+{
+"text": ":",
+"start": 80.547,
+"end": 80.632
+},
+{
+"text": "Moscou",
+"start": 80.675,
+"end": 81.0159
+},
+{
+"text": "lui",
+"start": 81.059,
+"end": 81.1866
+},
+{
+"text": "apporte",
+"start": 81.229,
+"end": 81.485
+},
+{
+"text": "environ",
+"start": 81.571,
+"end": 81.6986
+},
+{
+"text": "soixante-cinq",
+"start": 81.827,
+"end": 82.4239
+},
+{
+"text": "milliards",
+"start": 82.467,
+"end": 82.765
+},
+{
+"text": "de",
+"start": 82.808,
+"end": 82.893
+},
+{
+"text": "dollars",
+"start": 82.936,
+"end": 83.0639
+},
+{
+"text": "en",
+"start": 83.277,
+"end": 83.3626
+},
+{
+"text": "trente",
+"start": 83.405,
+"end": 83.6186
+},
+{
+"text": "ans.",
+"start": 83.661,
+"end": 83.96
+},
+{
+"text": "Quand",
+"start": 84.173,
+"end": 84.387
+},
+{
+"text": "le",
+"start": 84.429,
+"end": 84.4719
+},
+{
+"text": "bloc",
+"start": 84.515,
+"end": 84.6426
+},
+{
+"text": "soviétique",
+"start": 84.685,
+"end": 85.069
+},
+{
+"text": "s'effondre,",
+"start": 85.155,
+"end": 85.731
+},
+{
+"text": "l'économie",
+"start": 85.88,
+"end": 86.3919
+},
+{
+"text": "perd",
+"start": 86.435,
+"end": 86.691
+},
+{
+"text": "un",
+"start": 86.733,
+"end": 86.9039
+},
+{
+"text": "tiers",
+"start": 86.947,
+"end": 87.1599
+},
+{
+"text": "de",
+"start": 87.245,
+"end": 87.3306
+},
+{
+"text": "sa",
+"start": 87.373,
+"end": 87.4586
+},
+{
+"text": "richesse.",
+"start": 87.459,
+"end": 88.05
+},
+{
+"text": "En",
+"start": 88.343,
+"end": 88.471
+},
+{
+"text": "mille",
+"start": 88.513,
+"end": 88.599
+},
+{
+"text": "neuf",
+"start": 88.641,
+"end": 88.769
+},
+{
+"text": "cent",
+"start": 88.812,
+"end": 88.8548
+},
+{
+"text": "quatre-vingt-treize,",
+"start": 88.897,
+"end": 89.623
+},
+{
+"text": "un",
+"start": 89.793,
+"end": 89.836
+},
+{
+"text": "Cubain",
+"start": 89.879,
+"end": 90.22
+},
+{
+"text": "est",
+"start": 90.263,
+"end": 90.305
+},
+{
+"text": "plus",
+"start": 90.348,
+"end": 90.5188
+},
+{
+"text": "pauvre",
+"start": 90.561,
+"end": 90.86
+},
+{
+"text": "qu'en",
+"start": 90.903,
+"end": 91.031
+},
+{
+"text": "mille",
+"start": 91.073,
+"end": 91.159
+},
+{
+"text": "neuf",
+"start": 91.201,
+"end": 91.329
+},
+{
+"text": "cent",
+"start": 91.372,
+"end": 91.4148
+},
+{
+"text": "cinquante-huit.",
+"start": 91.457,
+"end": 92.097
+},
+{
+"text": "Et",
+"start": 92.353,
+"end": 92.439
+},
+{
+"text": "la",
+"start": 92.481,
+"end": 92.524
+},
+{
+"text": "République",
+"start": 92.567,
+"end": 92.9508
+},
+{
+"text": "dominicaine",
+"start": 92.993,
+"end": 93.505
+},
+{
+"text": "vient",
+"start": 93.676,
+"end": 93.847
+},
+{
+"text": "de",
+"start": 93.889,
+"end": 93.932
+},
+{
+"text": "passer",
+"start": 93.975,
+"end": 94.188
+},
+{
+"text": "devant.",
+"start": 94.231,
+"end": 94.558
+},
+{
+"text": "Ceux",
+"start": 94.871,
+"end": 95.041
+},
+{
+"text": "qui",
+"start": 95.084,
+"end": 95.212
+},
+{
+"text": "fuient",
+"start": 95.255,
+"end": 95.5108
+},
+{
+"text": "risquent",
+"start": 95.681,
+"end": 96.066
+},
+{
+"text": "la",
+"start": 96.108,
+"end": 96.1935
+},
+{
+"text": "mort.",
+"start": 96.236,
+"end": 96.634
+},
+{
+"text": "En",
+"start": 96.904,
+"end": 97.075
+},
+{
+"text": "mille",
+"start": 97.118,
+"end": 97.246
+},
+{
+"text": "neuf",
+"start": 97.288,
+"end": 97.416
+},
+{
+"text": "cent",
+"start": 97.459,
+"end": 97.5018
+},
+{
+"text": "quatre-vingt-quatorze,",
+"start": 97.544,
+"end": 98.312
+},
+{
+"text": "des",
+"start": 98.526,
+"end": 98.6965
+},
+{
+"text": "bateaux",
+"start": 98.739,
+"end": 98.995
+},
+{
+"text": "de",
+"start": 99.038,
+"end": 99.0805
+},
+{
+"text": "l'État",
+"start": 99.123,
+"end": 99.3365
+},
+{
+"text": "coulent",
+"start": 99.422,
+"end": 99.678
+},
+{
+"text": "un",
+"start": 99.721,
+"end": 99.763
+},
+{
+"text": "remorqueur",
+"start": 99.806,
+"end": 100.275
+},
+{
+"text": "chargé",
+"start": 100.403,
+"end": 100.702
+},
+{
+"text": "de",
+"start": 100.745,
+"end": 100.787
+},
+{
+"text": "familles",
+"start": 100.83,
+"end": 101.129
+},
+{
+"text": ":",
+"start": 101.171,
+"end": 101.214
+},
+{
+"text": "quarante",
+"start": 101.257,
+"end": 101.513
+},
+{
+"text": "et",
+"start": 101.598,
+"end": 101.641
+},
+{
+"text": "un",
+"start": 101.683,
+"end": 101.7258
+},
+{
+"text": "morts,",
+"start": 101.769,
+"end": 102.11
+},
+{
+"text": "dont",
+"start": 102.238,
+"end": 102.451
+},
+{
+"text": "dix",
+"start": 102.494,
+"end": 102.6645
+},
+{
+"text": "enfants.",
+"start": 102.707,
+"end": 103.156
+},
+{
+"text": "Le",
+"start": 103.543,
+"end": 103.628
+},
+{
+"text": "Venezuela",
+"start": 103.671,
+"end": 104.055
+},
+{
+"text": "de",
+"start": 104.098,
+"end": 104.14
+},
+{
+"text": "Chavez",
+"start": 104.183,
+"end": 104.396
+},
+{
+"text": "prend",
+"start": 104.567,
+"end": 104.738
+},
+{
+"text": "le",
+"start": 104.78,
+"end": 104.823
+},
+{
+"text": "relais",
+"start": 104.908,
+"end": 105.122
+},
+{
+"text": "avec",
+"start": 105.164,
+"end": 105.2496
+},
+{
+"text": "son",
+"start": 105.292,
+"end": 105.42
+},
+{
+"text": "pétrole,",
+"start": 105.463,
+"end": 105.911
+},
+{
+"text": "puis",
+"start": 106.06,
+"end": 106.188
+},
+{
+"text": "s'effondre",
+"start": 106.231,
+"end": 106.615
+},
+{
+"text": "à",
+"start": 106.658,
+"end": 106.7
+},
+{
+"text": "son",
+"start": 106.743,
+"end": 106.828
+},
+{
+"text": "tour.",
+"start": 106.871,
+"end": 107.383
+},
+{
+"text": "En",
+"start": 107.724,
+"end": 107.852
+},
+{
+"text": "deux",
+"start": 107.895,
+"end": 108.0656
+},
+{
+"text": "mille",
+"start": 108.108,
+"end": 108.1936
+},
+{
+"text": "vingt",
+"start": 108.236,
+"end": 108.364
+},
+{
+"text": "et",
+"start": 108.407,
+"end": 108.492
+},
+{
+"text": "un,",
+"start": 108.535,
+"end": 108.706
+},
+{
+"text": "des",
+"start": 108.791,
+"end": 108.9616
+},
+{
+"text": "milliers",
+"start": 109.004,
+"end": 109.303
+},
+{
+"text": "de",
+"start": 109.346,
+"end": 109.388
+},
+{
+"text": "Cubains",
+"start": 109.431,
+"end": 109.687
+},
+{
+"text": "crient",
+"start": 109.772,
+"end": 110.114
+},
+{
+"text": "«",
+"start": 110.199,
+"end": 110.242
+},
+{
+"text": "Liberté",
+"start": 110.284,
+"end": 110.839
+},
+{
+"text": "».",
+"start": 110.882,
+"end": 111.01
+},
+{
+"text": "Réponse",
+"start": 111.095,
+"end": 111.522
+},
+{
+"text": ":",
+"start": 111.564,
+"end": 111.735
+},
+{
+"text": "jusqu'à",
+"start": 111.778,
+"end": 112.076
+},
+{
+"text": "vingt-cinq",
+"start": 112.119,
+"end": 112.503
+},
+{
+"text": "ans",
+"start": 112.546,
+"end": 112.588
+},
+{
+"text": "de",
+"start": 112.631,
+"end": 112.6736
+},
+{
+"text": "prison.",
+"start": 112.716,
+"end": 113.036
+},
+{
+"text": "Le",
+"start": 113.42,
+"end": 113.548
+},
+{
+"text": "régime",
+"start": 113.591,
+"end": 113.932
+},
+{
+"text": "accuse",
+"start": 113.975,
+"end": 114.188
+},
+{
+"text": "l'embargo.",
+"start": 114.274,
+"end": 114.807
+},
+{
+"text": "Mais",
+"start": 114.999,
+"end": 115.212
+},
+{
+"text": "il",
+"start": 115.255,
+"end": 115.298
+},
+{
+"text": "a",
+"start": 115.34,
+"end": 115.383
+},
+{
+"text": "reçu",
+"start": 115.426,
+"end": 115.596
+},
+{
+"text": "les",
+"start": 115.639,
+"end": 115.724
+},
+{
+"text": "milliards",
+"start": 115.767,
+"end": 116.108
+},
+{
+"text": "de",
+"start": 116.151,
+"end": 116.236
+},
+{
+"text": "Moscou,",
+"start": 116.279,
+"end": 116.706
+},
+{
+"text": "puis",
+"start": 116.834,
+"end": 117.004
+},
+{
+"text": "le",
+"start": 117.047,
+"end": 117.0897
+},
+{
+"text": "pétrole",
+"start": 117.132,
+"end": 117.3457
+},
+{
+"text": "de",
+"start": 117.431,
+"end": 117.516
+},
+{
+"text": "Caracas,",
+"start": 117.559,
+"end": 118.135
+},
+{
+"text": "et",
+"start": 118.327,
+"end": 118.412
+},
+{
+"text": "il",
+"start": 118.455,
+"end": 118.498
+},
+{
+"text": "a",
+"start": 118.54,
+"end": 118.583
+},
+{
+"text": "quand",
+"start": 118.626,
+"end": 118.796
+},
+{
+"text": "même",
+"start": 118.839,
+"end": 119.0097
+},
+{
+"text": "rationné",
+"start": 119.052,
+"end": 119.351
+},
+{
+"text": "son",
+"start": 119.394,
+"end": 119.522
+},
+{
+"text": "peuple.",
+"start": 119.564,
+"end": 119.82
+},
+{
+"text": "Le",
+"start": 120.076,
+"end": 120.1617
+},
+{
+"text": "voisin",
+"start": 120.204,
+"end": 120.46
+},
+{
+"text": "dominicain",
+"start": 120.503,
+"end": 120.972
+},
+{
+"text": "est",
+"start": 121.058,
+"end": 121.143
+},
+{
+"text": "aujourd'hui",
+"start": 121.186,
+"end": 121.527
+},
+{
+"text": "plus",
+"start": 121.57,
+"end": 121.655
+},
+{
+"text": "de",
+"start": 121.698,
+"end": 121.783
+},
+{
+"text": "deux",
+"start": 121.826,
+"end": 122.0817
+},
+{
+"text": "fois",
+"start": 122.124,
+"end": 122.252
+},
+{
+"text": "plus",
+"start": 122.295,
+"end": 122.423
+},
+{
+"text": "riche.",
+"start": 122.466,
+"end": 122.886
+},
+{
+"text": "Et",
+"start": 123.178,
+"end": 123.306
+},
+{
+"text": "en",
+"start": 123.349,
+"end": 123.391
+},
+{
+"text": "cinq",
+"start": 123.434,
+"end": 123.647
+},
+{
+"text": "ans,",
+"start": 123.69,
+"end": 123.988
+},
+{
+"text": "Cuba",
+"start": 124.159,
+"end": 124.415
+},
+{
+"text": "a",
+"start": 124.501,
+"end": 124.543
+},
+{
+"text": "perdu",
+"start": 124.586,
+"end": 124.8845
+},
+{
+"text": "environ",
+"start": 124.927,
+"end": 125.141
+},
+{
+"text": "un",
+"start": 125.226,
+"end": 125.439
+},
+{
+"text": "habitant",
+"start": 125.482,
+"end": 125.823
+},
+{
+"text": "sur",
+"start": 125.866,
+"end": 125.9938
+},
+{
+"text": "sept.",
+"start": 126.037,
+"end": 126.406
+},
+{
+"text": "En",
+"start": 126.805,
+"end": 126.9325
+},
+{
+"text": "mille",
+"start": 126.975,
+"end": 127.146
+},
+{
+"text": "neuf",
+"start": 127.189,
+"end": 127.317
+},
+{
+"text": "cent",
+"start": 127.359,
+"end": 127.4018
+},
+{
+"text": "soixante-dix,",
+"start": 127.445,
+"end": 128.042
+},
+{
+"text": "Castro",
+"start": 128.255,
+"end": 128.596
+},
+{
+"text": "disait",
+"start": 128.682,
+"end": 128.895
+},
+{
+"text": "que",
+"start": 128.938,
+"end": 129.023
+},
+{
+"text": "son",
+"start": 129.066,
+"end": 129.108
+},
+{
+"text": "apprentissage",
+"start": 129.151,
+"end": 129.663
+},
+{
+"text": "avait",
+"start": 129.749,
+"end": 129.876
+},
+{
+"text": "coûté",
+"start": 129.919,
+"end": 130.0898
+},
+{
+"text": "trop",
+"start": 130.132,
+"end": 130.303
+},
+{
+"text": "cher.",
+"start": 130.346,
+"end": 130.836
+},
+{
+"text": "Les",
+"start": 131.114,
+"end": 131.2418
+},
+{
+"text": "Cubains",
+"start": 131.285,
+"end": 131.5405
+},
+{
+"text": "paient",
+"start": 131.583,
+"end": 131.7538
+},
+{
+"text": "encore.",
+"start": 131.797,
+"end": 132.38476190476192
+}
+]
