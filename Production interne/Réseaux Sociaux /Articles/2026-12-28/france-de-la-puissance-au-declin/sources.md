@@ -29,4 +29,19 @@
 | Industrie manufacturière, part de la valeur ajoutée 2025 | France 11,2 %, Allemagne 19,4 % | AMECO |
 | Intérêts de la dette de l'État 2026 | 58,0 Md€ (budgétaire) à 60,4 Md€ (comptabilité générale), prévision | Sénat, rapport sur le PLF 2026, « Engagements financiers de l'État » |
 
+## Version narrative (29/12/2026)
+
+| Affirmation | Source |
+|---|---|
+| Lancement du France, 11 mai 1960, ≈ 100 000 spectateurs, 315,7 m, plus long paquebot de son époque ; phrase de de Gaulle (discours à 16 h 30, après la mise à l'eau) | Wikipédia, « France (paquebot) » |
+| Saint-Nazaire libérée le 11 mai 1945, détruite à plus de 80 % | Wikipédia (poche de Saint-Nazaire) ; France 3 Pays de la Loire ; Nantes Métropole |
+| Désarmé en 1974 (fin de la prise en charge du déficit, 1er juillet 1974), « quai de l'oubli » ; Norway en 1979 ; démantelé à Alang | Wikipédia, Tourmag, Hérodote |
+| « Violente ou pacifique, la révolution, c'est d'abord une rupture » (Épinay, 13 juin 1971) | Fondation Jean-Jaurès |
+| Le SPD reconnaît l'économie de marché en 1959 (Bad Godesberg) | Wikipédia |
+| Ministère du Temps libre, mai 1981 à mars 1983, André Henry | Acteurs publics ; Fondation Jean-Jaurès ; Sénat |
+| Fête à la Bastille sous la pluie, 10 mai 1981 | Universalis, Europe 1 |
+| Chantiers de l'Atlantique : MSC World Asia livré le 25 novembre 2026 (≈ dixième plus gros paquebot) | presse maritime |
+
+Le passage sur la vision socialiste de la richesse et le « plus grand dégât » relève de l'opinion, pas du fait sourcé.
+
 À revérifier avant publication : séries INSEE lues via un site tiers ; emplois publics 1981-1983 ; nombre de banques (36 dans la loi, 39 selon Larousse).
