@@ -1,0 +1,382 @@
+{
+ "slug": "france-de-la-puissance-au-declin",
+ "accent": "#d8452a",
+ "logo": false,
+ "theme": "atlas",
+ "digits": [
+  [
+   "mille neuf cent soixante-treize",
+   "1973"
+  ],
+  [
+   "mille neuf cent cinquante",
+   "1950"
+  ],
+  [
+   "soixante-quatorze",
+   "1974"
+  ],
+  [
+   "soixante et onze",
+   "1971"
+  ],
+  [
+   "soixante-douze",
+   "1972"
+  ],
+  [
+   "cinq cent cinquante mille",
+   "550 000"
+  ],
+  [
+   "cinq pour cent",
+   "5 %"
+  ],
+  [
+   "quatre-vingts pour cent",
+   "80 %"
+  ],
+  [
+   "quarante et un",
+   "41"
+  ],
+  [
+   "quarante-huit pour cent",
+   "48 %"
+  ],
+  [
+   "quatre-vingt-un",
+   "1981"
+  ],
+  [
+   "quatre-vingt-deux",
+   "1982"
+  ],
+  [
+   "quatre-vingt-trois",
+   "1983"
+  ],
+  [
+   "quatre-vingt-dix-huit",
+   "1998"
+  ],
+  [
+   "dix pour cent",
+   "10 %"
+  ],
+  [
+   "vingt-cinq pour cent",
+   "25 %"
+  ],
+  [
+   "vingt-cinq",
+   "25"
+  ],
+  [
+   "trente-six",
+   "36"
+  ],
+  [
+   "trente-neuf",
+   "39"
+  ],
+  [
+   "soixante-cinq",
+   "65"
+  ],
+  [
+   "soixante",
+   "60"
+  ],
+  [
+   "six virgule six",
+   "6,6"
+  ],
+  [
+   "neuf pour cent",
+   "9 %"
+  ],
+  [
+   "trente-cinq",
+   "35"
+  ],
+  [
+   "dix-neuf pour cent",
+   "19 %"
+  ],
+  [
+   "onze pour cent",
+   "11 %"
+  ],
+  [
+   "cinquante-sept pour cent",
+   "57 %"
+  ],
+  [
+   "cent seize pour cent",
+   "116 %"
+  ],
+  [
+   "soixante-quatre pour cent",
+   "64 %"
+  ],
+  [
+   "quatre-vingts",
+   "80"
+  ],
+  [
+   "soixante-sept pour cent",
+   "67 %"
+  ],
+  [
+   "p.i.b",
+   "PIB"
+  ]
+ ],
+ "beats": [
+  [
+   0,
+   "photos/kahn.jpg"
+  ],
+  [
+   2.5,
+   "photos/dauphine.jpg"
+  ],
+  [
+   4.63,
+   "infographies/g01-prevision.mp4"
+  ],
+  [
+   8.6,
+   "photos/vw.jpg"
+  ],
+  [
+   10.69,
+   "photos/ds.jpg"
+  ],
+  [
+   12.34,
+   "photos/havre.jpg"
+  ],
+  [
+   13.99,
+   "infographies/g02-rattrapage.mp4"
+  ],
+  [
+   20.17,
+   "photos/pompidou.jpg"
+  ],
+  [
+   21.43,
+   "infographies/g03-croissance.mp4"
+  ],
+  [
+   23.71,
+   "infographies/g04-royaume-uni.mp4"
+  ],
+  [
+   26.46,
+   "photos/caravelle.jpg"
+  ],
+  [
+   27.99,
+   "photos/concorde.jpg"
+  ],
+  [
+   28.81,
+   "photos/airbus.jpg"
+  ],
+  [
+   29.51,
+   "photos/nucleaire.jpg"
+  ],
+  [
+   31.5,
+   "images-ia/chantier.jpg"
+  ],
+  [
+   32.97,
+   "infographies/g05-logements.mp4"
+  ],
+  [
+   35.33,
+   "images-ia/sortie.jpg"
+  ],
+  [
+   37.49,
+   "photos/barrage.jpg"
+  ],
+  [
+   38.83,
+   "infographies/g06-investissement.mp4"
+  ],
+  [
+   42.49,
+   "images-ia/chaine.jpg"
+  ],
+  [
+   44.47,
+   "photos/paquebot.jpg"
+  ],
+  [
+   45.92,
+   "photos/giscard.jpg"
+  ],
+  [
+   48.41,
+   "images-ia/essence.jpg"
+  ],
+  [
+   49.38,
+   "infographies/g07-choc.mp4"
+  ],
+  [
+   50.6,
+   "photos/giscard2.jpg"
+  ],
+  [
+   51.57,
+   "infographies/g08-depense.mp4"
+  ],
+  [
+   55.2,
+   "photos/hayange.jpg"
+  ],
+  [
+   56.51,
+   "photos/mitt81b.jpg"
+  ],
+  [
+   59.26,
+   "photos/mitt81.jpg"
+  ],
+  [
+   61.28,
+   "images-ia/conges.jpg"
+  ],
+  [
+   66.11,
+   "infographies/g09-hausses.mp4"
+  ],
+  [
+   70.29,
+   "infographies/g10-nationalisations.mp4"
+  ],
+  [
+   73.62,
+   "infographies/g11-temps.mp4"
+  ],
+  [
+   78.24,
+   "photos/schmidt.jpg"
+  ],
+  [
+   81.03,
+   "photos/bruxelles82.jpg"
+  ],
+  [
+   82.36,
+   "infographies/g12-marges.mp4"
+  ],
+  [
+   84.86,
+   "images-ia/imports.jpg"
+  ],
+  [
+   86.57,
+   "infographies/g13-deficit.mp4"
+  ],
+  [
+   88.7,
+   "infographies/g14-devaluations.mp4"
+  ],
+  [
+   90.08,
+   "infographies/g15-chomage.mp4"
+  ],
+  [
+   94.83,
+   "photos/mitt83.jpg"
+  ],
+  [
+   96.56,
+   "photos/kohl.jpg"
+  ],
+  [
+   98.43,
+   "photos/mitt81.jpg"
+  ],
+  [
+   100.58,
+   "photos/jospin.jpg"
+  ],
+  [
+   102.12,
+   "photos/aubry.jpg"
+  ],
+  [
+   103.48,
+   "photos/chirac.jpg"
+  ],
+  [
+   105.59,
+   "images-ia/chaine.jpg"
+  ],
+  [
+   108.65,
+   "photos/uckange.jpg"
+  ],
+  [
+   110.04,
+   "photos/friche.jpg"
+  ],
+  [
+   112.03,
+   "infographies/g16-industrie.mp4"
+  ],
+  [
+   117.03,
+   "photos/bercy.jpg"
+  ],
+  [
+   117.98,
+   "infographies/g17-depense2025.mp4"
+  ],
+  [
+   121.08,
+   "infographies/g18-dette.mp4"
+  ],
+  [
+   124.74,
+   "infographies/g19-decrochage.mp4"
+  ],
+  [
+   129.79,
+   "photos/mitt81b.jpg"
+  ],
+  [
+   131.4,
+   "photos/bercy.jpg"
+  ],
+  [
+   133.82,
+   "images-ia/vide.jpg"
+  ],
+  [
+   136.0,
+   "photos/vwaer.jpg"
+  ],
+  [
+   138.26,
+   "photos/kahn2.jpg"
+  ],
+  [
+   141.5,
+   "photos/concorde.jpg"
+  ],
+  [
+   143.32,
+   "images-ia/avenir.jpg"
+  ]
+ ]
+}

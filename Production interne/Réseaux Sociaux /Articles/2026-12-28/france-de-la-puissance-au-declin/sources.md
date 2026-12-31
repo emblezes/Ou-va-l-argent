@@ -59,7 +59,7 @@ Le passage sur la vision socialiste de la richesse et le « plus grand dégât �
 | « La France peut espérer être, d'ici dix ans, l'économie européenne la plus puissante en termes de production totale » | Hudson Institute, L'Envol de la France dans les années 80 (Hachette, 1973), p. 17, cité par France Forum n° 129-130, 1974. Étude réalisée pour le gouvernement français (Futuribles) |
 | PIB total supérieur à celui du Royaume-Uni à partir de 1971 (101 % en 1973) ; PIB/hab. 54 % des É.-U. en 1950, 80 % en 1974 | Maddison Project 2023 (Our World in Data) |
 | Investissement : 26 à 27 % du PIB de 1965 à 1974, États-Unis 20 à 22 % (1970-1974) | Banque mondiale, NE.GDI.FTOT.ZS |
-| Plus de 550 000 logements construits en 1972 | documentation du ministère de l'Environnement (Temis), lu en extrait |
+| Près de 550 000 logements en 1972 (546 000 achevés, 555 400 mis en chantier) | INSEE, Données sociales ; Sénat ; Larousse 1973 |
 | SMIC +10 %, allocations familiales +25 %, été 1981 | Larousse ; Universalis |
 | Dette 2025 : France 115,6 %, Allemagne 63,5 % | INSEE / Eurostat |
 

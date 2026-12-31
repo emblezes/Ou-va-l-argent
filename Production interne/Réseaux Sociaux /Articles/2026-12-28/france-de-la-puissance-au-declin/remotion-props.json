@@ -1,0 +1,2714 @@
+{
+  "beats": [
+    {
+      "startFrame": 0,
+      "endFrame": 75,
+      "imagePath": "img-0.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 75,
+      "endFrame": 139,
+      "imagePath": "img-1.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 139,
+      "endFrame": 258,
+      "clipPath": "clip-2.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 258,
+      "endFrame": 321,
+      "imagePath": "img-3.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 321,
+      "endFrame": 370,
+      "imagePath": "img-4.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 370,
+      "endFrame": 420,
+      "imagePath": "img-5.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 420,
+      "endFrame": 605,
+      "clipPath": "clip-6.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 605,
+      "endFrame": 643,
+      "imagePath": "img-7.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 643,
+      "endFrame": 711,
+      "clipPath": "clip-8.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 711,
+      "endFrame": 794,
+      "clipPath": "clip-9.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 794,
+      "endFrame": 840,
+      "imagePath": "img-10.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 840,
+      "endFrame": 864,
+      "imagePath": "img-11.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 864,
+      "endFrame": 885,
+      "imagePath": "img-12.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 885,
+      "endFrame": 945,
+      "imagePath": "img-13.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 945,
+      "endFrame": 989,
+      "imagePath": "img-14.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 989,
+      "endFrame": 1060,
+      "clipPath": "clip-15.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1060,
+      "endFrame": 1125,
+      "imagePath": "img-16.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1125,
+      "endFrame": 1165,
+      "imagePath": "img-17.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1165,
+      "endFrame": 1275,
+      "clipPath": "clip-18.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1275,
+      "endFrame": 1334,
+      "imagePath": "img-19.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1334,
+      "endFrame": 1378,
+      "imagePath": "img-20.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1378,
+      "endFrame": 1452,
+      "imagePath": "img-21.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1452,
+      "endFrame": 1481,
+      "imagePath": "img-22.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1481,
+      "endFrame": 1518,
+      "clipPath": "clip-23.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1518,
+      "endFrame": 1547,
+      "imagePath": "img-24.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1547,
+      "endFrame": 1656,
+      "clipPath": "clip-25.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 1656,
+      "endFrame": 1695,
+      "imagePath": "img-26.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1695,
+      "endFrame": 1778,
+      "imagePath": "img-27.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1778,
+      "endFrame": 1838,
+      "imagePath": "img-28.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1838,
+      "endFrame": 1983,
+      "imagePath": "img-29.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 1983,
+      "endFrame": 2109,
+      "clipPath": "clip-30.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2109,
+      "endFrame": 2209,
+      "clipPath": "clip-31.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2209,
+      "endFrame": 2347,
+      "clipPath": "clip-32.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2347,
+      "endFrame": 2431,
+      "imagePath": "img-33.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 2431,
+      "endFrame": 2471,
+      "imagePath": "img-34.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 2471,
+      "endFrame": 2546,
+      "clipPath": "clip-35.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2546,
+      "endFrame": 2597,
+      "imagePath": "img-36.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 2597,
+      "endFrame": 2661,
+      "clipPath": "clip-37.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2661,
+      "endFrame": 2702,
+      "clipPath": "clip-38.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2702,
+      "endFrame": 2845,
+      "clipPath": "clip-39.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 2845,
+      "endFrame": 2897,
+      "imagePath": "img-40.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 2897,
+      "endFrame": 2953,
+      "imagePath": "img-41.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 2953,
+      "endFrame": 3017,
+      "imagePath": "img-42.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3017,
+      "endFrame": 3064,
+      "imagePath": "img-43.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3064,
+      "endFrame": 3104,
+      "imagePath": "img-44.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3104,
+      "endFrame": 3168,
+      "imagePath": "img-45.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3168,
+      "endFrame": 3260,
+      "imagePath": "img-46.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3260,
+      "endFrame": 3301,
+      "imagePath": "img-47.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3301,
+      "endFrame": 3361,
+      "imagePath": "img-48.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3361,
+      "endFrame": 3511,
+      "clipPath": "clip-49.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3511,
+      "endFrame": 3539,
+      "imagePath": "img-50.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3539,
+      "endFrame": 3632,
+      "clipPath": "clip-51.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3632,
+      "endFrame": 3742,
+      "clipPath": "clip-52.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3742,
+      "endFrame": 3894,
+      "clipPath": "clip-53.mp4",
+      "source": "stock-video"
+    },
+    {
+      "startFrame": 3894,
+      "endFrame": 3942,
+      "imagePath": "img-54.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 3942,
+      "endFrame": 4015,
+      "imagePath": "img-55.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 4015,
+      "endFrame": 4080,
+      "imagePath": "img-56.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 4080,
+      "endFrame": 4148,
+      "imagePath": "img-57.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 4148,
+      "endFrame": 4245,
+      "imagePath": "img-58.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 4245,
+      "endFrame": 4300,
+      "imagePath": "img-59.jpg",
+      "source": "real-image"
+    },
+    {
+      "startFrame": 4300,
+      "endFrame": 4341,
+      "imagePath": "img-60.jpg",
+      "source": "real-image"
+    }
+  ],
+  "audioPath": "audio.mp3",
+  "musicPath": "music.mp3",
+  "musicVolume": 0.07,
+  "words": [
+    {
+      "text": "En",
+      "startFrame": 0,
+      "endFrame": 4
+    },
+    {
+      "text": "1973,",
+      "startFrame": 5,
+      "endFrame": 45
+    },
+    {
+      "text": "des",
+      "startFrame": 49,
+      "endFrame": 54
+    },
+    {
+      "text": "experts",
+      "startFrame": 55,
+      "endFrame": 64
+    },
+    {
+      "text": "américains",
+      "startFrame": 65,
+      "endFrame": 77
+    },
+    {
+      "text": "publient",
+      "startFrame": 77,
+      "endFrame": 87
+    },
+    {
+      "text": "un",
+      "startFrame": 90,
+      "endFrame": 91
+    },
+    {
+      "text": "rapport",
+      "startFrame": 92,
+      "endFrame": 101
+    },
+    {
+      "text": "sur",
+      "startFrame": 102,
+      "endFrame": 105
+    },
+    {
+      "text": "la",
+      "startFrame": 106,
+      "endFrame": 107
+    },
+    {
+      "text": "France.",
+      "startFrame": 108,
+      "endFrame": 121
+    },
+    {
+      "text": "Leur",
+      "startFrame": 141,
+      "endFrame": 145
+    },
+    {
+      "text": "conclusion :",
+      "startFrame": 146,
+      "endFrame": 163
+    },
+    {
+      "text": "d'ici",
+      "startFrame": 167,
+      "endFrame": 174
+    },
+    {
+      "text": "dix",
+      "startFrame": 175,
+      "endFrame": 178
+    },
+    {
+      "text": "ans,",
+      "startFrame": 180,
+      "endFrame": 186
+    },
+    {
+      "text": "elle",
+      "startFrame": 188,
+      "endFrame": 193
+    },
+    {
+      "text": "peut",
+      "startFrame": 194,
+      "endFrame": 197
+    },
+    {
+      "text": "devenir",
+      "startFrame": 198,
+      "endFrame": 207
+    },
+    {
+      "text": "l'économie",
+      "startFrame": 209,
+      "endFrame": 223
+    },
+    {
+      "text": "la",
+      "startFrame": 224,
+      "endFrame": 225
+    },
+    {
+      "text": "plus",
+      "startFrame": 227,
+      "endFrame": 230
+    },
+    {
+      "text": "puissante",
+      "startFrame": 231,
+      "endFrame": 243
+    },
+    {
+      "text": "d'Europe.",
+      "startFrame": 244,
+      "endFrame": 256
+    },
+    {
+      "text": "Devant",
+      "startFrame": 261,
+      "endFrame": 269
+    },
+    {
+      "text": "l'Allemagne.",
+      "startFrame": 269,
+      "endFrame": 286
+    },
+    {
+      "text": "À",
+      "startFrame": 323,
+      "endFrame": 325
+    },
+    {
+      "text": "l'époque,",
+      "startFrame": 327,
+      "endFrame": 343
+    },
+    {
+      "text": "ça",
+      "startFrame": 345,
+      "endFrame": 347
+    },
+    {
+      "text": "n'a",
+      "startFrame": 348,
+      "endFrame": 350
+    },
+    {
+      "text": "rien",
+      "startFrame": 351,
+      "endFrame": 357
+    },
+    {
+      "text": "de",
+      "startFrame": 358,
+      "endFrame": 359
+    },
+    {
+      "text": "fou.",
+      "startFrame": 361,
+      "endFrame": 370
+    },
+    {
+      "text": "La",
+      "startFrame": 373,
+      "endFrame": 375
+    },
+    {
+      "text": "France",
+      "startFrame": 377,
+      "endFrame": 385
+    },
+    {
+      "text": "est",
+      "startFrame": 385,
+      "endFrame": 387
+    },
+    {
+      "text": "sortie",
+      "startFrame": 388,
+      "endFrame": 397
+    },
+    {
+      "text": "ruinée",
+      "startFrame": 398,
+      "endFrame": 406
+    },
+    {
+      "text": "de",
+      "startFrame": 407,
+      "endFrame": 408
+    },
+    {
+      "text": "la",
+      "startFrame": 409,
+      "endFrame": 410
+    },
+    {
+      "text": "guerre.",
+      "startFrame": 412,
+      "endFrame": 421
+    },
+    {
+      "text": "En",
+      "startFrame": 422,
+      "endFrame": 426
+    },
+    {
+      "text": "1950,",
+      "startFrame": 428,
+      "endFrame": 457
+    },
+    {
+      "text": "un",
+      "startFrame": 458,
+      "endFrame": 460
+    },
+    {
+      "text": "Français",
+      "startFrame": 461,
+      "endFrame": 469
+    },
+    {
+      "text": "produit",
+      "startFrame": 470,
+      "endFrame": 477
+    },
+    {
+      "text": "la",
+      "startFrame": 478,
+      "endFrame": 479
+    },
+    {
+      "text": "moitié",
+      "startFrame": 481,
+      "endFrame": 489
+    },
+    {
+      "text": "de",
+      "startFrame": 490,
+      "endFrame": 491
+    },
+    {
+      "text": "ce",
+      "startFrame": 492,
+      "endFrame": 494
+    },
+    {
+      "text": "que",
+      "startFrame": 494,
+      "endFrame": 496
+    },
+    {
+      "text": "produit",
+      "startFrame": 497,
+      "endFrame": 505
+    },
+    {
+      "text": "un",
+      "startFrame": 505,
+      "endFrame": 507
+    },
+    {
+      "text": "Américain.",
+      "startFrame": 509,
+      "endFrame": 524
+    },
+    {
+      "text": "En",
+      "startFrame": 530,
+      "endFrame": 534
+    },
+    {
+      "text": "1974,",
+      "startFrame": 535,
+      "endFrame": 559
+    },
+    {
+      "text": "il",
+      "startFrame": 563,
+      "endFrame": 566
+    },
+    {
+      "text": "est",
+      "startFrame": 568,
+      "endFrame": 570
+    },
+    {
+      "text": "à",
+      "startFrame": 572,
+      "endFrame": 572
+    },
+    {
+      "text": "80 %.",
+      "startFrame": 574,
+      "endFrame": 599
+    },
+    {
+      "text": "Entre-temps,",
+      "startFrame": 607,
+      "endFrame": 623
+    },
+    {
+      "text": "l'économie",
+      "startFrame": 631,
+      "endFrame": 643
+    },
+    {
+      "text": "a",
+      "startFrame": 643,
+      "endFrame": 644
+    },
+    {
+      "text": "grandi",
+      "startFrame": 645,
+      "endFrame": 652
+    },
+    {
+      "text": "de",
+      "startFrame": 653,
+      "endFrame": 655
+    },
+    {
+      "text": "plus",
+      "startFrame": 656,
+      "endFrame": 659
+    },
+    {
+      "text": "de",
+      "startFrame": 660,
+      "endFrame": 662
+    },
+    {
+      "text": "5 %",
+      "startFrame": 664,
+      "endFrame": 678
+    },
+    {
+      "text": "par",
+      "startFrame": 679,
+      "endFrame": 682
+    },
+    {
+      "text": "an",
+      "startFrame": 683,
+      "endFrame": 684
+    },
+    {
+      "text": "pendant",
+      "startFrame": 685,
+      "endFrame": 691
+    },
+    {
+      "text": "25",
+      "startFrame": 692,
+      "endFrame": 701
+    },
+    {
+      "text": "ans.",
+      "startFrame": 703,
+      "endFrame": 708
+    },
+    {
+      "text": "En",
+      "startFrame": 714,
+      "endFrame": 718
+    },
+    {
+      "text": "1971,",
+      "startFrame": 719,
+      "endFrame": 738
+    },
+    {
+      "text": "elle",
+      "startFrame": 744,
+      "endFrame": 748
+    },
+    {
+      "text": "a",
+      "startFrame": 749,
+      "endFrame": 749
+    },
+    {
+      "text": "dépassé",
+      "startFrame": 751,
+      "endFrame": 761
+    },
+    {
+      "text": "celle",
+      "startFrame": 763,
+      "endFrame": 768
+    },
+    {
+      "text": "du",
+      "startFrame": 769,
+      "endFrame": 771
+    },
+    {
+      "text": "Royaume-Uni.",
+      "startFrame": 772,
+      "endFrame": 788
+    },
+    {
+      "text": "Le",
+      "startFrame": 796,
+      "endFrame": 799
+    },
+    {
+      "text": "pays",
+      "startFrame": 800,
+      "endFrame": 806
+    },
+    {
+      "text": "lance",
+      "startFrame": 806,
+      "endFrame": 812
+    },
+    {
+      "text": "la",
+      "startFrame": 813,
+      "endFrame": 814
+    },
+    {
+      "text": "Caravelle,",
+      "startFrame": 816,
+      "endFrame": 834
+    },
+    {
+      "text": "le",
+      "startFrame": 842,
+      "endFrame": 845
+    },
+    {
+      "text": "Concorde,",
+      "startFrame": 846,
+      "endFrame": 861
+    },
+    {
+      "text": "Airbus,",
+      "startFrame": 867,
+      "endFrame": 884
+    },
+    {
+      "text": "puis",
+      "startFrame": 888,
+      "endFrame": 892
+    },
+    {
+      "text": "le",
+      "startFrame": 893,
+      "endFrame": 894
+    },
+    {
+      "text": "plus",
+      "startFrame": 896,
+      "endFrame": 899
+    },
+    {
+      "text": "grand",
+      "startFrame": 900,
+      "endFrame": 906
+    },
+    {
+      "text": "programme",
+      "startFrame": 906,
+      "endFrame": 915
+    },
+    {
+      "text": "nucléaire",
+      "startFrame": 916,
+      "endFrame": 925
+    },
+    {
+      "text": "d'Europe.",
+      "startFrame": 926,
+      "endFrame": 938
+    },
+    {
+      "text": "En",
+      "startFrame": 947,
+      "endFrame": 951
+    },
+    {
+      "text": "1972,",
+      "startFrame": 952,
+      "endFrame": 970
+    },
+    {
+      "text": "il",
+      "startFrame": 978,
+      "endFrame": 980
+    },
+    {
+      "text": "construit",
+      "startFrame": 982,
+      "endFrame": 991
+    },
+    {
+      "text": "près",
+      "startFrame": 992,
+      "endFrame": 995
+    },
+    {
+      "text": "de",
+      "startFrame": 996,
+      "endFrame": 998
+    },
+    {
+      "text": "550 000",
+      "startFrame": 999,
+      "endFrame": 1026
+    },
+    {
+      "text": "logements",
+      "startFrame": 1027,
+      "endFrame": 1038
+    },
+    {
+      "text": "en",
+      "startFrame": 1038,
+      "endFrame": 1042
+    },
+    {
+      "text": "un",
+      "startFrame": 1044,
+      "endFrame": 1046
+    },
+    {
+      "text": "an.",
+      "startFrame": 1047,
+      "endFrame": 1053
+    },
+    {
+      "text": "L'industrie",
+      "startFrame": 1062,
+      "endFrame": 1073
+    },
+    {
+      "text": "emploie",
+      "startFrame": 1074,
+      "endFrame": 1081
+    },
+    {
+      "text": "près",
+      "startFrame": 1081,
+      "endFrame": 1085
+    },
+    {
+      "text": "de",
+      "startFrame": 1086,
+      "endFrame": 1088
+    },
+    {
+      "text": "six",
+      "startFrame": 1090,
+      "endFrame": 1096
+    },
+    {
+      "text": "millions",
+      "startFrame": 1096,
+      "endFrame": 1104
+    },
+    {
+      "text": "de",
+      "startFrame": 1105,
+      "endFrame": 1106
+    },
+    {
+      "text": "personnes.",
+      "startFrame": 1107,
+      "endFrame": 1120
+    },
+    {
+      "text": "Le",
+      "startFrame": 1127,
+      "endFrame": 1129
+    },
+    {
+      "text": "moteur,",
+      "startFrame": 1130,
+      "endFrame": 1138
+    },
+    {
+      "text": "c'est",
+      "startFrame": 1138,
+      "endFrame": 1142
+    },
+    {
+      "text": "l'investissement.",
+      "startFrame": 1142,
+      "endFrame": 1160
+    },
+    {
+      "text": "La",
+      "startFrame": 1167,
+      "endFrame": 1170
+    },
+    {
+      "text": "France",
+      "startFrame": 1171,
+      "endFrame": 1179
+    },
+    {
+      "text": "y",
+      "startFrame": 1179,
+      "endFrame": 1180
+    },
+    {
+      "text": "consacre",
+      "startFrame": 1181,
+      "endFrame": 1193
+    },
+    {
+      "text": "plus",
+      "startFrame": 1194,
+      "endFrame": 1199
+    },
+    {
+      "text": "d'un",
+      "startFrame": 1200,
+      "endFrame": 1203
+    },
+    {
+      "text": "quart",
+      "startFrame": 1205,
+      "endFrame": 1209
+    },
+    {
+      "text": "de",
+      "startFrame": 1210,
+      "endFrame": 1211
+    },
+    {
+      "text": "sa",
+      "startFrame": 1212,
+      "endFrame": 1214
+    },
+    {
+      "text": "richesse,",
+      "startFrame": 1215,
+      "endFrame": 1228
+    },
+    {
+      "text": "davantage",
+      "startFrame": 1235,
+      "endFrame": 1247
+    },
+    {
+      "text": "que",
+      "startFrame": 1248,
+      "endFrame": 1250
+    },
+    {
+      "text": "les",
+      "startFrame": 1251,
+      "endFrame": 1253
+    },
+    {
+      "text": "États-Unis.",
+      "startFrame": 1255,
+      "endFrame": 1269
+    },
+    {
+      "text": "On",
+      "startFrame": 1277,
+      "endFrame": 1281
+    },
+    {
+      "text": "investit,",
+      "startFrame": 1282,
+      "endFrame": 1299
+    },
+    {
+      "text": "on",
+      "startFrame": 1307,
+      "endFrame": 1309
+    },
+    {
+      "text": "produit",
+      "startFrame": 1311,
+      "endFrame": 1318
+    },
+    {
+      "text": "plus,",
+      "startFrame": 1319,
+      "endFrame": 1333
+    },
+    {
+      "text": "et",
+      "startFrame": 1336,
+      "endFrame": 1340
+    },
+    {
+      "text": "on",
+      "startFrame": 1340,
+      "endFrame": 1342
+    },
+    {
+      "text": "distribue",
+      "startFrame": 1343,
+      "endFrame": 1355
+    },
+    {
+      "text": "ce",
+      "startFrame": 1355,
+      "endFrame": 1357
+    },
+    {
+      "text": "qu'on",
+      "startFrame": 1358,
+      "endFrame": 1361
+    },
+    {
+      "text": "a",
+      "startFrame": 1363,
+      "endFrame": 1364
+    },
+    {
+      "text": "gagné.",
+      "startFrame": 1365,
+      "endFrame": 1374
+    },
+    {
+      "text": "En",
+      "startFrame": 1380,
+      "endFrame": 1384
+    },
+    {
+      "text": "1974,",
+      "startFrame": 1384,
+      "endFrame": 1407
+    },
+    {
+      "text": "les",
+      "startFrame": 1410,
+      "endFrame": 1412
+    },
+    {
+      "text": "comptes",
+      "startFrame": 1413,
+      "endFrame": 1419
+    },
+    {
+      "text": "publics",
+      "startFrame": 1419,
+      "endFrame": 1428
+    },
+    {
+      "text": "sont",
+      "startFrame": 1429,
+      "endFrame": 1433
+    },
+    {
+      "text": "à",
+      "startFrame": 1434,
+      "endFrame": 1435
+    },
+    {
+      "text": "l'équilibre.",
+      "startFrame": 1435,
+      "endFrame": 1449
+    },
+    {
+      "text": "Puis",
+      "startFrame": 1455,
+      "endFrame": 1463
+    },
+    {
+      "text": "le",
+      "startFrame": 1463,
+      "endFrame": 1465
+    },
+    {
+      "text": "choc",
+      "startFrame": 1466,
+      "endFrame": 1471
+    },
+    {
+      "text": "pétrolier",
+      "startFrame": 1472,
+      "endFrame": 1482
+    },
+    {
+      "text": "coupe",
+      "startFrame": 1484,
+      "endFrame": 1489
+    },
+    {
+      "text": "la",
+      "startFrame": 1489,
+      "endFrame": 1491
+    },
+    {
+      "text": "croissance",
+      "startFrame": 1491,
+      "endFrame": 1502
+    },
+    {
+      "text": "en",
+      "startFrame": 1503,
+      "endFrame": 1504
+    },
+    {
+      "text": "deux.",
+      "startFrame": 1505,
+      "endFrame": 1511
+    },
+    {
+      "text": "Giscard",
+      "startFrame": 1520,
+      "endFrame": 1532
+    },
+    {
+      "text": "amortit",
+      "startFrame": 1532,
+      "endFrame": 1543
+    },
+    {
+      "text": "par",
+      "startFrame": 1544,
+      "endFrame": 1546
+    },
+    {
+      "text": "la",
+      "startFrame": 1547,
+      "endFrame": 1549
+    },
+    {
+      "text": "dépense",
+      "startFrame": 1550,
+      "endFrame": 1557
+    },
+    {
+      "text": "publique,",
+      "startFrame": 1558,
+      "endFrame": 1569
+    },
+    {
+      "text": "qui",
+      "startFrame": 1573,
+      "endFrame": 1576
+    },
+    {
+      "text": "passe",
+      "startFrame": 1577,
+      "endFrame": 1582
+    },
+    {
+      "text": "de",
+      "startFrame": 1583,
+      "endFrame": 1584
+    },
+    {
+      "text": "41",
+      "startFrame": 1585,
+      "endFrame": 1603
+    },
+    {
+      "text": "à",
+      "startFrame": 1605,
+      "endFrame": 1607
+    },
+    {
+      "text": "48 %",
+      "startFrame": 1609,
+      "endFrame": 1631
+    },
+    {
+      "text": "du",
+      "startFrame": 1631,
+      "endFrame": 1633
+    },
+    {
+      "text": "PIB.",
+      "startFrame": 1634,
+      "endFrame": 1645
+    },
+    {
+      "text": "Les",
+      "startFrame": 1658,
+      "endFrame": 1662
+    },
+    {
+      "text": "marges",
+      "startFrame": 1663,
+      "endFrame": 1670
+    },
+    {
+      "text": "des",
+      "startFrame": 1671,
+      "endFrame": 1673
+    },
+    {
+      "text": "entreprises",
+      "startFrame": 1674,
+      "endFrame": 1687
+    },
+    {
+      "text": "fondent.",
+      "startFrame": 1688,
+      "endFrame": 1697
+    },
+    {
+      "text": "En",
+      "startFrame": 1698,
+      "endFrame": 1701
+    },
+    {
+      "text": "1981,",
+      "startFrame": 1702,
+      "endFrame": 1719
+    },
+    {
+      "text": "le",
+      "startFrame": 1720,
+      "endFrame": 1721
+    },
+    {
+      "text": "moteur",
+      "startFrame": 1722,
+      "endFrame": 1729
+    },
+    {
+      "text": "est",
+      "startFrame": 1731,
+      "endFrame": 1733
+    },
+    {
+      "text": "fragile.",
+      "startFrame": 1734,
+      "endFrame": 1747
+    },
+    {
+      "text": "Il",
+      "startFrame": 1748,
+      "endFrame": 1751
+    },
+    {
+      "text": "faut",
+      "startFrame": 1752,
+      "endFrame": 1755
+    },
+    {
+      "text": "le",
+      "startFrame": 1756,
+      "endFrame": 1758
+    },
+    {
+      "text": "réparer.",
+      "startFrame": 1759,
+      "endFrame": 1770
+    },
+    {
+      "text": "C'est",
+      "startFrame": 1780,
+      "endFrame": 1785
+    },
+    {
+      "text": "là",
+      "startFrame": 1786,
+      "endFrame": 1788
+    },
+    {
+      "text": "que",
+      "startFrame": 1790,
+      "endFrame": 1792
+    },
+    {
+      "text": "les",
+      "startFrame": 1793,
+      "endFrame": 1795
+    },
+    {
+      "text": "socialistes",
+      "startFrame": 1795,
+      "endFrame": 1808
+    },
+    {
+      "text": "arrivent",
+      "startFrame": 1809,
+      "endFrame": 1818
+    },
+    {
+      "text": "au",
+      "startFrame": 1819,
+      "endFrame": 1821
+    },
+    {
+      "text": "pouvoir,",
+      "startFrame": 1821,
+      "endFrame": 1837
+    },
+    {
+      "text": "avec",
+      "startFrame": 1841,
+      "endFrame": 1847
+    },
+    {
+      "text": "la",
+      "startFrame": 1848,
+      "endFrame": 1849
+    },
+    {
+      "text": "logique",
+      "startFrame": 1851,
+      "endFrame": 1861
+    },
+    {
+      "text": "inverse :",
+      "startFrame": 1861,
+      "endFrame": 1876
+    },
+    {
+      "text": "distribuer",
+      "startFrame": 1881,
+      "endFrame": 1894
+    },
+    {
+      "text": "d'abord,",
+      "startFrame": 1894,
+      "endFrame": 1907
+    },
+    {
+      "text": "et",
+      "startFrame": 1911,
+      "endFrame": 1914
+    },
+    {
+      "text": "compter",
+      "startFrame": 1915,
+      "endFrame": 1921
+    },
+    {
+      "text": "sur",
+      "startFrame": 1922,
+      "endFrame": 1925
+    },
+    {
+      "text": "la",
+      "startFrame": 1925,
+      "endFrame": 1927
+    },
+    {
+      "text": "consommation",
+      "startFrame": 1929,
+      "endFrame": 1943
+    },
+    {
+      "text": "pour",
+      "startFrame": 1944,
+      "endFrame": 1947
+    },
+    {
+      "text": "relancer",
+      "startFrame": 1948,
+      "endFrame": 1958
+    },
+    {
+      "text": "la",
+      "startFrame": 1959,
+      "endFrame": 1961
+    },
+    {
+      "text": "production.",
+      "startFrame": 1962,
+      "endFrame": 1976
+    },
+    {
+      "text": "Le",
+      "startFrame": 1986,
+      "endFrame": 1990
+    },
+    {
+      "text": "Smic",
+      "startFrame": 1991,
+      "endFrame": 1999
+    },
+    {
+      "text": "augmente",
+      "startFrame": 2001,
+      "endFrame": 2014
+    },
+    {
+      "text": "de",
+      "startFrame": 2016,
+      "endFrame": 2018
+    },
+    {
+      "text": "10 %,",
+      "startFrame": 2020,
+      "endFrame": 2041
+    },
+    {
+      "text": "les",
+      "startFrame": 2044,
+      "endFrame": 2047
+    },
+    {
+      "text": "allocations",
+      "startFrame": 2049,
+      "endFrame": 2060
+    },
+    {
+      "text": "familiales",
+      "startFrame": 2060,
+      "endFrame": 2071
+    },
+    {
+      "text": "de",
+      "startFrame": 2072,
+      "endFrame": 2074
+    },
+    {
+      "text": "25 %.",
+      "startFrame": 2076,
+      "endFrame": 2103
+    },
+    {
+      "text": "L'État",
+      "startFrame": 2111,
+      "endFrame": 2119
+    },
+    {
+      "text": "nationalise",
+      "startFrame": 2120,
+      "endFrame": 2134
+    },
+    {
+      "text": "cinq",
+      "startFrame": 2135,
+      "endFrame": 2140
+    },
+    {
+      "text": "grands",
+      "startFrame": 2141,
+      "endFrame": 2147
+    },
+    {
+      "text": "groupes",
+      "startFrame": 2147,
+      "endFrame": 2153
+    },
+    {
+      "text": "industriels",
+      "startFrame": 2154,
+      "endFrame": 2172
+    },
+    {
+      "text": "et",
+      "startFrame": 2179,
+      "endFrame": 2183
+    },
+    {
+      "text": "36",
+      "startFrame": 2185,
+      "endFrame": 2194
+    },
+    {
+      "text": "banques.",
+      "startFrame": 2194,
+      "endFrame": 2205
+    },
+    {
+      "text": "On",
+      "startFrame": 2211,
+      "endFrame": 2214
+    },
+    {
+      "text": "passe",
+      "startFrame": 2215,
+      "endFrame": 2220
+    },
+    {
+      "text": "à",
+      "startFrame": 2220,
+      "endFrame": 2221
+    },
+    {
+      "text": "39",
+      "startFrame": 2223,
+      "endFrame": 2233
+    },
+    {
+      "text": "heures,",
+      "startFrame": 2234,
+      "endFrame": 2241
+    },
+    {
+      "text": "à",
+      "startFrame": 2246,
+      "endFrame": 2247
+    },
+    {
+      "text": "cinq",
+      "startFrame": 2249,
+      "endFrame": 2254
+    },
+    {
+      "text": "semaines",
+      "startFrame": 2255,
+      "endFrame": 2262
+    },
+    {
+      "text": "de",
+      "startFrame": 2263,
+      "endFrame": 2265
+    },
+    {
+      "text": "congés,",
+      "startFrame": 2266,
+      "endFrame": 2276
+    },
+    {
+      "text": "et",
+      "startFrame": 2283,
+      "endFrame": 2286
+    },
+    {
+      "text": "la",
+      "startFrame": 2286,
+      "endFrame": 2288
+    },
+    {
+      "text": "retraite",
+      "startFrame": 2289,
+      "endFrame": 2296
+    },
+    {
+      "text": "passe",
+      "startFrame": 2297,
+      "endFrame": 2302
+    },
+    {
+      "text": "de",
+      "startFrame": 2303,
+      "endFrame": 2304
+    },
+    {
+      "text": "65",
+      "startFrame": 2306,
+      "endFrame": 2320
+    },
+    {
+      "text": "à",
+      "startFrame": 2321,
+      "endFrame": 2322
+    },
+    {
+      "text": "60",
+      "startFrame": 2323,
+      "endFrame": 2333
+    },
+    {
+      "text": "ans.",
+      "startFrame": 2334,
+      "endFrame": 2340
+    },
+    {
+      "text": "Sauf",
+      "startFrame": 2350,
+      "endFrame": 2355
+    },
+    {
+      "text": "que",
+      "startFrame": 2356,
+      "endFrame": 2358
+    },
+    {
+      "text": "nos",
+      "startFrame": 2359,
+      "endFrame": 2361
+    },
+    {
+      "text": "voisins,",
+      "startFrame": 2362,
+      "endFrame": 2372
+    },
+    {
+      "text": "au",
+      "startFrame": 2372,
+      "endFrame": 2375
+    },
+    {
+      "text": "même",
+      "startFrame": 2376,
+      "endFrame": 2382
+    },
+    {
+      "text": "moment,",
+      "startFrame": 2382,
+      "endFrame": 2391
+    },
+    {
+      "text": "combattent",
+      "startFrame": 2392,
+      "endFrame": 2402
+    },
+    {
+      "text": "d'abord",
+      "startFrame": 2402,
+      "endFrame": 2410
+    },
+    {
+      "text": "l'inflation.",
+      "startFrame": 2410,
+      "endFrame": 2426
+    },
+    {
+      "text": "Chez",
+      "startFrame": 2433,
+      "endFrame": 2437
+    },
+    {
+      "text": "nous,",
+      "startFrame": 2438,
+      "endFrame": 2442
+    },
+    {
+      "text": "les",
+      "startFrame": 2445,
+      "endFrame": 2447
+    },
+    {
+      "text": "coûts",
+      "startFrame": 2448,
+      "endFrame": 2452
+    },
+    {
+      "text": "montent,",
+      "startFrame": 2456,
+      "endFrame": 2465
+    },
+    {
+      "text": "et",
+      "startFrame": 2471,
+      "endFrame": 2473
+    },
+    {
+      "text": "en",
+      "startFrame": 2473,
+      "endFrame": 2475
+    },
+    {
+      "text": "1982",
+      "startFrame": 2476,
+      "endFrame": 2491
+    },
+    {
+      "text": "les",
+      "startFrame": 2492,
+      "endFrame": 2494
+    },
+    {
+      "text": "marges",
+      "startFrame": 2495,
+      "endFrame": 2501
+    },
+    {
+      "text": "des",
+      "startFrame": 2501,
+      "endFrame": 2504
+    },
+    {
+      "text": "entreprises",
+      "startFrame": 2505,
+      "endFrame": 2518
+    },
+    {
+      "text": "touchent",
+      "startFrame": 2518,
+      "endFrame": 2525
+    },
+    {
+      "text": "leur",
+      "startFrame": 2526,
+      "endFrame": 2529
+    },
+    {
+      "text": "plancher.",
+      "startFrame": 2529,
+      "endFrame": 2540
+    },
+    {
+      "text": "La",
+      "startFrame": 2548,
+      "endFrame": 2550
+    },
+    {
+      "text": "demande",
+      "startFrame": 2551,
+      "endFrame": 2558
+    },
+    {
+      "text": "part",
+      "startFrame": 2559,
+      "endFrame": 2564
+    },
+    {
+      "text": "vers",
+      "startFrame": 2564,
+      "endFrame": 2568
+    },
+    {
+      "text": "les",
+      "startFrame": 2568,
+      "endFrame": 2570
+    },
+    {
+      "text": "produits",
+      "startFrame": 2571,
+      "endFrame": 2579
+    },
+    {
+      "text": "importés :",
+      "startFrame": 2580,
+      "endFrame": 2593
+    },
+    {
+      "text": "le",
+      "startFrame": 2599,
+      "endFrame": 2601
+    },
+    {
+      "text": "déficit",
+      "startFrame": 2603,
+      "endFrame": 2613
+    },
+    {
+      "text": "commercial",
+      "startFrame": 2614,
+      "endFrame": 2625
+    },
+    {
+      "text": "double",
+      "startFrame": 2627,
+      "endFrame": 2632
+    },
+    {
+      "text": "presque",
+      "startFrame": 2633,
+      "endFrame": 2641
+    },
+    {
+      "text": "en",
+      "startFrame": 2642,
+      "endFrame": 2645
+    },
+    {
+      "text": "un",
+      "startFrame": 2647,
+      "endFrame": 2648
+    },
+    {
+      "text": "an.",
+      "startFrame": 2650,
+      "endFrame": 2655
+    },
+    {
+      "text": "Le",
+      "startFrame": 2663,
+      "endFrame": 2666
+    },
+    {
+      "text": "franc",
+      "startFrame": 2667,
+      "endFrame": 2674
+    },
+    {
+      "text": "est",
+      "startFrame": 2675,
+      "endFrame": 2678
+    },
+    {
+      "text": "dévalué",
+      "startFrame": 2678,
+      "endFrame": 2688
+    },
+    {
+      "text": "trois",
+      "startFrame": 2689,
+      "endFrame": 2694
+    },
+    {
+      "text": "fois.",
+      "startFrame": 2695,
+      "endFrame": 2703
+    },
+    {
+      "text": "Et",
+      "startFrame": 2705,
+      "endFrame": 2707
+    },
+    {
+      "text": "le",
+      "startFrame": 2708,
+      "endFrame": 2709
+    },
+    {
+      "text": "chômage,",
+      "startFrame": 2710,
+      "endFrame": 2720
+    },
+    {
+      "text": "qu'on",
+      "startFrame": 2720,
+      "endFrame": 2724
+    },
+    {
+      "text": "voulait",
+      "startFrame": 2725,
+      "endFrame": 2731
+    },
+    {
+      "text": "réduire,",
+      "startFrame": 2732,
+      "endFrame": 2743
+    },
+    {
+      "text": "passe",
+      "startFrame": 2743,
+      "endFrame": 2749
+    },
+    {
+      "text": "de",
+      "startFrame": 2750,
+      "endFrame": 2752
+    },
+    {
+      "text": "6,6",
+      "startFrame": 2754,
+      "endFrame": 2797
+    },
+    {
+      "text": "à",
+      "startFrame": 2803,
+      "endFrame": 2805
+    },
+    {
+      "text": "9 %",
+      "startFrame": 2807,
+      "endFrame": 2823
+    },
+    {
+      "text": "en",
+      "startFrame": 2824,
+      "endFrame": 2826
+    },
+    {
+      "text": "quatre",
+      "startFrame": 2828,
+      "endFrame": 2834
+    },
+    {
+      "text": "ans.",
+      "startFrame": 2835,
+      "endFrame": 2845
+    },
+    {
+      "text": "En",
+      "startFrame": 2847,
+      "endFrame": 2851
+    },
+    {
+      "text": "1983,",
+      "startFrame": 2853,
+      "endFrame": 2872
+    },
+    {
+      "text": "Mitterrand",
+      "startFrame": 2872,
+      "endFrame": 2882
+    },
+    {
+      "text": "change",
+      "startFrame": 2882,
+      "endFrame": 2887
+    },
+    {
+      "text": "de",
+      "startFrame": 2888,
+      "endFrame": 2889
+    },
+    {
+      "text": "cap.",
+      "startFrame": 2890,
+      "endFrame": 2898
+    },
+    {
+      "text": "L'inflation",
+      "startFrame": 2899,
+      "endFrame": 2910
+    },
+    {
+      "text": "baisse,",
+      "startFrame": 2911,
+      "endFrame": 2923
+    },
+    {
+      "text": "les",
+      "startFrame": 2928,
+      "endFrame": 2930
+    },
+    {
+      "text": "marges",
+      "startFrame": 2931,
+      "endFrame": 2938
+    },
+    {
+      "text": "remontent.",
+      "startFrame": 2938,
+      "endFrame": 2950
+    },
+    {
+      "text": "Mais",
+      "startFrame": 2955,
+      "endFrame": 2958
+    },
+    {
+      "text": "la",
+      "startFrame": 2959,
+      "endFrame": 2961
+    },
+    {
+      "text": "retraite",
+      "startFrame": 2962,
+      "endFrame": 2970
+    },
+    {
+      "text": "à",
+      "startFrame": 2971,
+      "endFrame": 2972
+    },
+    {
+      "text": "60",
+      "startFrame": 2973,
+      "endFrame": 2982
+    },
+    {
+      "text": "ans",
+      "startFrame": 2983,
+      "endFrame": 2985
+    },
+    {
+      "text": "reste,",
+      "startFrame": 2986,
+      "endFrame": 2994
+    },
+    {
+      "text": "les",
+      "startFrame": 2997,
+      "endFrame": 3000
+    },
+    {
+      "text": "dépenses",
+      "startFrame": 3000,
+      "endFrame": 3009
+    },
+    {
+      "text": "aussi.",
+      "startFrame": 3010,
+      "endFrame": 3019
+    },
+    {
+      "text": "En",
+      "startFrame": 3020,
+      "endFrame": 3024
+    },
+    {
+      "text": "1998,",
+      "startFrame": 3026,
+      "endFrame": 3051
+    },
+    {
+      "text": "la",
+      "startFrame": 3054,
+      "endFrame": 3056
+    },
+    {
+      "text": "gauche",
+      "startFrame": 3059,
+      "endFrame": 3065
+    },
+    {
+      "text": "ajoute",
+      "startFrame": 3066,
+      "endFrame": 3072
+    },
+    {
+      "text": "les",
+      "startFrame": 3073,
+      "endFrame": 3075
+    },
+    {
+      "text": "35",
+      "startFrame": 3076,
+      "endFrame": 3087
+    },
+    {
+      "text": "heures.",
+      "startFrame": 3088,
+      "endFrame": 3096
+    },
+    {
+      "text": "La",
+      "startFrame": 3107,
+      "endFrame": 3109
+    },
+    {
+      "text": "droite",
+      "startFrame": 3110,
+      "endFrame": 3118
+    },
+    {
+      "text": "corrige,",
+      "startFrame": 3118,
+      "endFrame": 3132
+    },
+    {
+      "text": "sans",
+      "startFrame": 3136,
+      "endFrame": 3141
+    },
+    {
+      "text": "changer",
+      "startFrame": 3141,
+      "endFrame": 3148
+    },
+    {
+      "text": "de",
+      "startFrame": 3148,
+      "endFrame": 3150
+    },
+    {
+      "text": "modèle.",
+      "startFrame": 3150,
+      "endFrame": 3162
+    },
+    {
+      "text": "Or",
+      "startFrame": 3170,
+      "endFrame": 3174
+    },
+    {
+      "text": "ce",
+      "startFrame": 3175,
+      "endFrame": 3177
+    },
+    {
+      "text": "modèle",
+      "startFrame": 3178,
+      "endFrame": 3185
+    },
+    {
+      "text": "est",
+      "startFrame": 3186,
+      "endFrame": 3188
+    },
+    {
+      "text": "surtout",
+      "startFrame": 3189,
+      "endFrame": 3199
+    },
+    {
+      "text": "financé",
+      "startFrame": 3200,
+      "endFrame": 3209
+    },
+    {
+      "text": "par",
+      "startFrame": 3210,
+      "endFrame": 3212
+    },
+    {
+      "text": "le",
+      "startFrame": 3212,
+      "endFrame": 3214
+    },
+    {
+      "text": "travail",
+      "startFrame": 3215,
+      "endFrame": 3225
+    },
+    {
+      "text": "et",
+      "startFrame": 3226,
+      "endFrame": 3230
+    },
+    {
+      "text": "par",
+      "startFrame": 3231,
+      "endFrame": 3234
+    },
+    {
+      "text": "les",
+      "startFrame": 3235,
+      "endFrame": 3237
+    },
+    {
+      "text": "entreprises.",
+      "startFrame": 3238,
+      "endFrame": 3254
+    },
+    {
+      "text": "Produire",
+      "startFrame": 3262,
+      "endFrame": 3271
+    },
+    {
+      "text": "ici",
+      "startFrame": 3272,
+      "endFrame": 3276
+    },
+    {
+      "text": "coûte",
+      "startFrame": 3277,
+      "endFrame": 3281
+    },
+    {
+      "text": "plus",
+      "startFrame": 3282,
+      "endFrame": 3285
+    },
+    {
+      "text": "cher.",
+      "startFrame": 3286,
+      "endFrame": 3296
+    },
+    {
+      "text": "L'industrie",
+      "startFrame": 3304,
+      "endFrame": 3316
+    },
+    {
+      "text": "recule",
+      "startFrame": 3318,
+      "endFrame": 3326
+    },
+    {
+      "text": "dans",
+      "startFrame": 3327,
+      "endFrame": 3330
+    },
+    {
+      "text": "tous",
+      "startFrame": 3331,
+      "endFrame": 3335
+    },
+    {
+      "text": "les",
+      "startFrame": 3336,
+      "endFrame": 3338
+    },
+    {
+      "text": "pays",
+      "startFrame": 3338,
+      "endFrame": 3343
+    },
+    {
+      "text": "riches,",
+      "startFrame": 3344,
+      "endFrame": 3356
+    },
+    {
+      "text": "mais",
+      "startFrame": 3363,
+      "endFrame": 3366
+    },
+    {
+      "text": "l'industrie",
+      "startFrame": 3367,
+      "endFrame": 3377
+    },
+    {
+      "text": "manufacturière",
+      "startFrame": 3378,
+      "endFrame": 3395
+    },
+    {
+      "text": "pèse",
+      "startFrame": 3396,
+      "endFrame": 3401
+    },
+    {
+      "text": "encore",
+      "startFrame": 3402,
+      "endFrame": 3410
+    },
+    {
+      "text": "19 %",
+      "startFrame": 3410,
+      "endFrame": 3428
+    },
+    {
+      "text": "de",
+      "startFrame": 3428,
+      "endFrame": 3430
+    },
+    {
+      "text": "l'économie",
+      "startFrame": 3430,
+      "endFrame": 3442
+    },
+    {
+      "text": "en",
+      "startFrame": 3443,
+      "endFrame": 3444
+    },
+    {
+      "text": "Allemagne,",
+      "startFrame": 3447,
+      "endFrame": 3461
+    },
+    {
+      "text": "contre",
+      "startFrame": 3466,
+      "endFrame": 3473
+    },
+    {
+      "text": "11 %",
+      "startFrame": 3476,
+      "endFrame": 3492
+    },
+    {
+      "text": "en",
+      "startFrame": 3493,
+      "endFrame": 3495
+    },
+    {
+      "text": "France.",
+      "startFrame": 3497,
+      "endFrame": 3509
+    },
+    {
+      "text": "Aujourd'hui,",
+      "startFrame": 3513,
+      "endFrame": 3534
+    },
+    {
+      "text": "la",
+      "startFrame": 3539,
+      "endFrame": 3541
+    },
+    {
+      "text": "dépense",
+      "startFrame": 3542,
+      "endFrame": 3549
+    },
+    {
+      "text": "publique",
+      "startFrame": 3550,
+      "endFrame": 3560
+    },
+    {
+      "text": "atteint",
+      "startFrame": 3560,
+      "endFrame": 3568
+    },
+    {
+      "text": "57 %",
+      "startFrame": 3568,
+      "endFrame": 3597
+    },
+    {
+      "text": "du",
+      "startFrame": 3598,
+      "endFrame": 3601
+    },
+    {
+      "text": "PIB.",
+      "startFrame": 3604,
+      "endFrame": 3624
+    },
+    {
+      "text": "La",
+      "startFrame": 3635,
+      "endFrame": 3639
+    },
+    {
+      "text": "dette,",
+      "startFrame": 3640,
+      "endFrame": 3651
+    },
+    {
+      "text": "116 %,",
+      "startFrame": 3653,
+      "endFrame": 3682
+    },
+    {
+      "text": "contre",
+      "startFrame": 3686,
+      "endFrame": 3694
+    },
+    {
+      "text": "64 %",
+      "startFrame": 3695,
+      "endFrame": 3719
+    },
+    {
+      "text": "en",
+      "startFrame": 3720,
+      "endFrame": 3722
+    },
+    {
+      "text": "Allemagne.",
+      "startFrame": 3724,
+      "endFrame": 3737
+    },
+    {
+      "text": "Et",
+      "startFrame": 3745,
+      "endFrame": 3748
+    },
+    {
+      "text": "face",
+      "startFrame": 3748,
+      "endFrame": 3753
+    },
+    {
+      "text": "à",
+      "startFrame": 3754,
+      "endFrame": 3755
+    },
+    {
+      "text": "l'Américain,",
+      "startFrame": 3755,
+      "endFrame": 3773
+    },
+    {
+      "text": "le",
+      "startFrame": 3778,
+      "endFrame": 3780
+    },
+    {
+      "text": "Français",
+      "startFrame": 3781,
+      "endFrame": 3790
+    },
+    {
+      "text": "est",
+      "startFrame": 3791,
+      "endFrame": 3793
+    },
+    {
+      "text": "retombé",
+      "startFrame": 3795,
+      "endFrame": 3806
+    },
+    {
+      "text": "de",
+      "startFrame": 3806,
+      "endFrame": 3808
+    },
+    {
+      "text": "80",
+      "startFrame": 3810,
+      "endFrame": 3824
+    },
+    {
+      "text": "à",
+      "startFrame": 3826,
+      "endFrame": 3828
+    },
+    {
+      "text": "67 %.",
+      "startFrame": 3831,
+      "endFrame": 3858
+    },
+    {
+      "text": "Le",
+      "startFrame": 3896,
+      "endFrame": 3900
+    },
+    {
+      "text": "socialisme",
+      "startFrame": 3900,
+      "endFrame": 3914
+    },
+    {
+      "text": "n'explique",
+      "startFrame": 3915,
+      "endFrame": 3925
+    },
+    {
+      "text": "pas",
+      "startFrame": 3926,
+      "endFrame": 3928
+    },
+    {
+      "text": "tout.",
+      "startFrame": 3929,
+      "endFrame": 3937
+    },
+    {
+      "text": "Mais",
+      "startFrame": 3945,
+      "endFrame": 3948
+    },
+    {
+      "text": "il",
+      "startFrame": 3949,
+      "endFrame": 3950
+    },
+    {
+      "text": "a",
+      "startFrame": 3951,
+      "endFrame": 3952
+    },
+    {
+      "text": "installé",
+      "startFrame": 3953,
+      "endFrame": 3961
+    },
+    {
+      "text": "une",
+      "startFrame": 3962,
+      "endFrame": 3965
+    },
+    {
+      "text": "habitude",
+      "startFrame": 3966,
+      "endFrame": 3977
+    },
+    {
+      "text": "dont",
+      "startFrame": 3978,
+      "endFrame": 3982
+    },
+    {
+      "text": "personne",
+      "startFrame": 3983,
+      "endFrame": 3994
+    },
+    {
+      "text": "n'est",
+      "startFrame": 3995,
+      "endFrame": 3998
+    },
+    {
+      "text": "sorti :",
+      "startFrame": 3999,
+      "endFrame": 4013
+    },
+    {
+      "text": "partager",
+      "startFrame": 4017,
+      "endFrame": 4029
+    },
+    {
+      "text": "une",
+      "startFrame": 4030,
+      "endFrame": 4032
+    },
+    {
+      "text": "richesse",
+      "startFrame": 4033,
+      "endFrame": 4043
+    },
+    {
+      "text": "avant",
+      "startFrame": 4045,
+      "endFrame": 4054
+    },
+    {
+      "text": "de",
+      "startFrame": 4054,
+      "endFrame": 4056
+    },
+    {
+      "text": "l'avoir",
+      "startFrame": 4056,
+      "endFrame": 4062
+    },
+    {
+      "text": "produite.",
+      "startFrame": 4063,
+      "endFrame": 4074
+    },
+    {
+      "text": "La",
+      "startFrame": 4082,
+      "endFrame": 4085
+    },
+    {
+      "text": "première",
+      "startFrame": 4086,
+      "endFrame": 4093
+    },
+    {
+      "text": "économie",
+      "startFrame": 4094,
+      "endFrame": 4102
+    },
+    {
+      "text": "d'Europe,",
+      "startFrame": 4103,
+      "endFrame": 4113
+    },
+    {
+      "text": "finalement,",
+      "startFrame": 4113,
+      "endFrame": 4126
+    },
+    {
+      "text": "c'est",
+      "startFrame": 4127,
+      "endFrame": 4130
+    },
+    {
+      "text": "l'Allemagne.",
+      "startFrame": 4131,
+      "endFrame": 4145
+    },
+    {
+      "text": "En",
+      "startFrame": 4150,
+      "endFrame": 4154
+    },
+    {
+      "text": "1973,",
+      "startFrame": 4155,
+      "endFrame": 4190
+    },
+    {
+      "text": "des",
+      "startFrame": 4197,
+      "endFrame": 4200
+    },
+    {
+      "text": "Américains",
+      "startFrame": 4202,
+      "endFrame": 4213
+    },
+    {
+      "text": "pensaient",
+      "startFrame": 4213,
+      "endFrame": 4221
+    },
+    {
+      "text": "que",
+      "startFrame": 4221,
+      "endFrame": 4223
+    },
+    {
+      "text": "ce",
+      "startFrame": 4224,
+      "endFrame": 4226
+    },
+    {
+      "text": "serait",
+      "startFrame": 4227,
+      "endFrame": 4232
+    },
+    {
+      "text": "nous.",
+      "startFrame": 4233,
+      "endFrame": 4241
+    },
+    {
+      "text": "Ils",
+      "startFrame": 4248,
+      "endFrame": 4251
+    },
+    {
+      "text": "avaient",
+      "startFrame": 4252,
+      "endFrame": 4258
+    },
+    {
+      "text": "vu",
+      "startFrame": 4258,
+      "endFrame": 4262
+    },
+    {
+      "text": "ce",
+      "startFrame": 4263,
+      "endFrame": 4265
+    },
+    {
+      "text": "dont",
+      "startFrame": 4265,
+      "endFrame": 4269
+    },
+    {
+      "text": "ce",
+      "startFrame": 4269,
+      "endFrame": 4272
+    },
+    {
+      "text": "pays",
+      "startFrame": 4273,
+      "endFrame": 4279
+    },
+    {
+      "text": "était",
+      "startFrame": 4280,
+      "endFrame": 4285
+    },
+    {
+      "text": "capable.",
+      "startFrame": 4286,
+      "endFrame": 4298
+    },
+    {
+      "text": "Ça,",
+      "startFrame": 4302,
+      "endFrame": 4311
+    },
+    {
+      "text": "ça",
+      "startFrame": 4313,
+      "endFrame": 4316
+    },
+    {
+      "text": "n'a",
+      "startFrame": 4317,
+      "endFrame": 4319
+    },
+    {
+      "text": "pas",
+      "startFrame": 4320,
+      "endFrame": 4322
+    },
+    {
+      "text": "disparu.",
+      "startFrame": 4323,
+      "endFrame": 4341
+    }
+  ],
+  "durationInFrames": 4401,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "accent": "#d8452a",
+  "ctaStartFrame": 4341,
+  "ctaDurationFrames": 60,
+  "showLogo": false,
+  "theme": "atlas"
+}
