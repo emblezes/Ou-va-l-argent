@@ -40,3 +40,14 @@
 | R&D 2024 : France 2,18 % du PIB, Corée 5,1 % | INSEE ; OCDE |
 | Manque de 20 000 ingénieurs par an, selon les entreprises | L'Étudiant |
 | 1 point de PIB = environ 30 Md€ | calcul |
+
+# Version 3 : récit
+
+| Affirmation | Source |
+|---|---|
+| Ballon de toile et de papier, feu de paille, Pilâtre de Rozier et d'Arlandes | Hérodote ; APS. Matériaux à confirmer dans une source écrite |
+| Becquerel né en mars 1820, 19 ans en 1839 | Universalis ; Physics Today |
+| Joseph Meister, 9 ans, juillet 1885 | Institut Pasteur |
+| Blériot, traversée de la Manche, 25 juillet 1909 | connaissance générale, à sourcer |
+| Le Havre en ruines en septembre 1944 ; Astérix en novembre 1965 | photo d'époque (Commons) ; CNES |
+| « Nos petits-enfants le verraient » | horizon 2093 du calcul de la version 2 |
