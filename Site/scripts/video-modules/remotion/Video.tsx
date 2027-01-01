@@ -89,7 +89,7 @@ export const OvlaVideo: React.FC<{
       })}
 
       {audioPath ? <Audio src={resolveAsset(audioPath)} /> : null}
-      {musicPath ? <Audio src={resolveAsset(musicPath)} volume={musicVolume} /> : null}
+      {musicPath ? <Audio src={resolveAsset(musicPath)} volume={musicVolume} loop /> : null}
 
       <Subtitles words={words} endFrame={subtitlesEndFrame} theme={theme} />
 

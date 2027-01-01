@@ -66,3 +66,6 @@ Le passage sur la vision socialiste de la richesse et le « plus grand dégât �
 Écarté : la baisse de l'investissement 1980-1985 (France 24,8 → 21,3 % ; Allemagne 25,9 → 22,6 %) n'est pas propre à la France.
 
 À revérifier avant publication : séries INSEE lues via un site tiers ; emplois publics 1981-1983 ; nombre de banques (36 dans la loi, 39 selon Larousse).
+
+
+Musique : « La Citadelle », FreePD (domaine public), copie lue sur archive.org/details/freepd (dossier romantic). Mixage final fait avec ffmpeg, hors Remotion.
