@@ -18,5 +18,5 @@
 | Femmes sans voile à Téhéran | CNN, 22 août 2026. La loi reste en vigueur |
 
 ## Archives repérées
-- Wikimedia Commons : 18 vidéos de la révolution ; catégories Téhéran années 1960 et 1970, Farrokhroo Parsa, Khomeini à Neauphle-le-Château, fêtes de Persépolis (1971).
+- Wikimedia Commons : une dizaine de vidéos de la révolution ; catégories Téhéran années 1960 et 1970, Farrokhroo Parsa, Khomeini à Neauphle-le-Château, fêtes de Persépolis (1971).
 - archive.org : « Teherán » (télévision hongroise, 1974), « Tehran Computer Center » (1977, domaine public), « Flame of Persia » (1971), « Iran, l'utopie en marche » (Jocelyne Saab, 1980), « Revolution in Iran » (1979). Droits à vérifier film par film.
