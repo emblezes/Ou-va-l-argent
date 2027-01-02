@@ -18,7 +18,6 @@
 | Femmes sans voile à Téhéran | CNN, 22 août 2026. La loi reste en vigueur |
 | 8 et 9 janvier 2026 : au moins 3 356 morts sur ces deux jours | Iran Human Rights (IHRNGO), septembre 2026 ; l'État annonce 3 117 morts au total ; autres estimations jusqu'à 36 500 |
 | Au moins 1 303 exécutions en 2026, dont 41 liées aux manifestations | HRA, rapport annuel, décembre 2026 |
-| Forces armées dans les cimetières avant l'anniversaire | Iran International, 1er janvier 2027 : source unique, média d'opposition, à recouper |
 
 Retirés à la demande de l'utilisateur : référendum de mars 1979 (98,2 %), comparaison finale avec la Corée.
 
