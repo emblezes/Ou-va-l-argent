@@ -8,7 +8,7 @@
 | Croissance 1960-1976 : 10,5 % par an | calcul, Maddison Project 2023 (Banque mondiale : 9,6 % de 1959 à 1972) |
 | PIB/hab. 1976 : Iran 10 665, Portugal 10 861, Corée du Sud 4 856 ; 2022 : Iran 18 473, Corée 41 321 | Maddison Project 2023. 1976 est un sommet pétrolier |
 | Parti unique Rastakhiz (1975), torture par la Savak | Amnesty International, 1975-1976 ; Commission internationale de juristes, 1976 |
-| Promesse de Khomeini sur le vêtement des femmes | essai de Fariba Amini (Informed Comment, 2025) : source secondaire, à recouper ; déclarations contradictoires dès mars 1978 |
+| Khomeini, 28 décembre 1978 : personne n'est forcé de porter le tchador | IranWire, fact-checking |
 | Voile imposé le 7 mars 1979 ; manifestations du 8 au 14 mars, « dizaines de milliers » | CBC ; Wilson Center (autres estimations : milliers à 100 000) |
 | Référendum des 30 et 31 mars 1979 : 98,2 % | Iran Data Portal (Syracuse) ; Wikipédia |
 | Loi de protection de la famille suspendue ; mariage à 13 ans (1979) puis 9 ans (1982) ; relevé à 13 ans en 2002 | USIP Iran Primer |
