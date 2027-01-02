@@ -8,7 +8,7 @@ FILMS
 PHOTOS
 teheran60.jpg : Plasco_tower,_old_01.jpg : https://commons.wikimedia.org/wiki/File:Plasco_tower%2C_old_01.jpg
 parsa1968.jpg : Farrokhroo_Parsa_1968.jpg : https://commons.wikimedia.org/wiki/File:Farrokhroo_Parsa_1968.jpg
-parsa-gouv.jpg : Hoveyda71.jpg : https://commons.wikimedia.org/wiki/File:Hoveyda71.jpg
+parsa-pied.jpg : Farrokh-rou_parsa.jpg : https://commons.wikimedia.org/wiki/File:Farrokh-rou_parsa.jpg
 parsa-portrait.jpg : فرخ‌رو_پارسا.jpg : https://commons.wikimedia.org/wiki/File:%D9%81%D8%B1%D8%AE%E2%80%8C%D8%B1%D9%88_%D9%BE%D8%A7%D8%B1%D8%B3%D8%A7.jpg
 boulevard.jpg : Elizabeth_(Keshavarz)_Blvd-Tehran-1970s.jpg : https://commons.wikimedia.org/wiki/File:Elizabeth_%28Keshavarz%29_Blvd-Tehran-1970s.jpg
 cinema.jpg : Atlantic_Cinema.jpg : https://commons.wikimedia.org/wiki/File:Atlantic_Cinema.jpg
