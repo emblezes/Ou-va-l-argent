@@ -47,7 +47,7 @@ feu26.jpg : Kashmar,_2026_Iranian_protests2026-01-09_5.jpg : https://commons.wik
 guide-b.jpg : Ali_Khamenei_Nowruz_message_official_portrait_1397_02.jpg : https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02.jpg
 mojtaba.jpg : Portrait_of_Mojtaba_Khamenei.jpg : https://commons.wikimedia.org/wiki/File:Portrait_of_Mojtaba_Khamenei.jpg
 evin.jpg : EvinHouseofDetention.jpg : https://commons.wikimedia.org/wiki/File:EvinHouseofDetention.jpg
-montagnes.jpg : Tehran_in_a_clean_day.jpg : https://commons.wikimedia.org/wiki/File:Tehran_in_a_clean_day.jpg
+montagnes.jpg : Plasco_tower,_old_01.jpg : https://commons.wikimedia.org/wiki/File:Plasco_tower%2C_old_01.jpg
 boulevard2.jpg : Keshavarz_Boulevard.jpg : https://commons.wikimedia.org/wiki/File:Keshavarz_Boulevard.jpg
 hilton.jpg : Royal_Hilton_Hotel,_Tehran_(1970s).jpg : https://commons.wikimedia.org/wiki/File:Royal_Hilton_Hotel%2C_Tehran_%281970s%29.jpg
 parade.jpg : Nixontehran.jpg : https://commons.wikimedia.org/wiki/File:Nixontehran.jpg
